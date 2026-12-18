@@ -1,0 +1,583 @@
+# Doksan · elle yazılmış: oyuncuların forma giydiği kulüpler, hocaların çalıştırdığı takımlar, efsane kadrolar
+# Biçim: ## id | soru | not   ·   Cevap|takma ad = puan (10 çok bilinen … 100 çok sürpriz)
+# Kulüpler: kiralık dönemler dahil, resmi maça çıktığı A takımlar. Altyapı takımları sayılmaz.
+
+## kr-zlatan | Zlatan İbrahimović'in forma giydiği bir kulüp | kiralıklar dahil
+Milan|ac milan = 18
+PSG|paris saint germain|paris = 20
+Inter|internazionale|inter milan = 25
+Barcelona|barca = 25
+Juventus|juve = 30
+Manchester United|man united|man utd|united = 30
+Ajax = 40
+LA Galaxy|galaxy|los angeles galaxy = 50
+Malmö|malmo ff|malmö ff = 60
+
+## kr-anelka | Nicolas Anelka'nın forma giydiği bir kulüp | kiralıklar dahil
+Chelsea = 20
+Arsenal = 22
+Fenerbahçe = 25
+Real Madrid|real = 30
+PSG|paris saint germain|paris = 35
+Liverpool = 45
+Manchester City|man city|city = 50
+Bolton Wanderers|bolton = 55
+Juventus|juve = 65
+West Bromwich Albion|west brom|wba = 65
+Shanghai Shenhua|shenhua = 75
+Mumbai City = 85
+
+## kr-quaresma | Ricardo Quaresma'nın forma giydiği bir kulüp | kiralıklar dahil
+Beşiktaş|bjk = 10
+Porto|fc porto = 25
+Inter|internazionale|inter milan = 35
+Barcelona|barca = 35
+Sporting|sporting lizbon|sporting cp|sporting lisbon = 45
+Chelsea = 45
+Kasımpaşa = 60
+Vitória Guimarães|vitoria guimaraes|vitoria = 75
+Al-Ahli|al ahli|al ahli dubai = 80
+
+## kr-balotelli | Mario Balotelli'nin forma giydiği bir kulüp | kiralıklar dahil
+Manchester City|man city|city = 15
+Inter|internazionale|inter milan = 22
+Milan|ac milan = 25
+Liverpool = 30
+Adana Demirspor|adana = 30
+Nice|ogc nice = 50
+Marseille|olympique marseille|om = 55
+Brescia = 60
+Monza = 70
+Genoa = 75
+Sion|fc sion = 80
+Lumezzane = 92
+
+## kr-arda | Arda Turan'ın forma giydiği bir kulüp | kiralıklar dahil
+Galatasaray|cimbom = 10
+Atlético Madrid|atletico|atleti = 18
+Barcelona|barca = 25
+Başakşehir|istanbul basaksehir|medipol basaksehir = 50
+Manisaspor|vestel manisaspor = 85
+
+## kr-hakan | Hakan Şükür'ün forma giydiği bir kulüp | kiralıklar dahil
+Galatasaray|cimbom = 10
+Inter|internazionale|inter milan = 35
+Parma = 50
+Blackburn Rovers|blackburn = 55
+Torino = 55
+Bursaspor = 60
+Sakaryaspor = 70
+
+## kr-emre | Emre Belözoğlu'nun forma giydiği bir kulüp | kiralıklar dahil
+Fenerbahçe = 15
+Galatasaray|cimbom = 20
+Inter|internazionale|inter milan = 30
+Newcastle United|newcastle = 45
+Atlético Madrid|atletico|atleti = 50
+Başakşehir|istanbul basaksehir|medipol basaksehir = 50
+
+## kr-burak | Burak Yılmaz'ın forma giydiği bir kulüp | kiralıklar dahil
+Galatasaray|cimbom = 15
+Trabzonspor = 20
+Beşiktaş|bjk = 25
+Lille|losc = 25
+Fenerbahçe = 50
+Beijing Guoan|beijing|guoan = 50
+Antalyaspor = 55
+Eskişehirspor = 65
+Fortuna Sittard|fortuna = 70
+
+## kr-cr7 | Cristiano Ronaldo'nun forma giydiği bir kulüp | 2026'ya kadar
+Real Madrid|real = 12
+Manchester United|man united|man utd|united = 15
+Juventus|juve = 25
+Al-Nassr|al nassr|nassr = 30
+Sporting|sporting lizbon|sporting cp|sporting lisbon = 45
+
+## kr-messi | Lionel Messi'nin forma giydiği bir kulüp | 2026'ya kadar · altyapı hariç
+Barcelona|barca = 10
+PSG|paris saint germain|paris = 30
+Inter Miami|miami = 40
+
+## kr-hagi | Gheorghe Hagi'nin forma giydiği bir kulüp | kiralıklar dahil
+Galatasaray|cimbom = 12
+Real Madrid|real = 30
+Barcelona|barca = 30
+Steaua Bükreş|steaua|steaua bucuresti|fcsb = 40
+Brescia = 55
+Sportul Studențesc|sportul studentesc|sportul = 75
+Farul Köstence|farul|fc constanta|farul constanta = 75
+
+## kr-etoo | Samuel Eto'o'nun forma giydiği bir kulüp | kiralıklar dahil
+Barcelona|barca = 12
+Inter|internazionale|inter milan = 20
+Chelsea = 35
+Antalyaspor = 35
+Mallorca|rcd mallorca = 40
+Anzhi|anzhi mahachkala = 45
+Real Madrid|real = 55
+Konyaspor = 55
+Everton = 60
+Sampdoria = 70
+Espanyol = 80
+Leganés|leganes = 85
+Qatar SC|katar sc = 90
+
+## kr-sneijder | Wesley Sneijder'in forma giydiği bir kulüp | kiralıklar dahil
+Inter|internazionale|inter milan = 15
+Galatasaray|cimbom = 15
+Real Madrid|real = 30
+Ajax = 30
+Nice|ogc nice = 70
+Al-Gharafa|al gharafa = 80
+
+## kr-rvp | Robin van Persie'nin forma giydiği bir kulüp | kiralıklar dahil
+Arsenal = 15
+Manchester United|man united|man utd|united = 20
+Fenerbahçe = 25
+Feyenoord = 30
+
+## kr-robinho | Robinho'nun forma giydiği bir kulüp | kiralıklar dahil
+Real Madrid|real = 20
+Milan|ac milan = 20
+Manchester City|man city|city = 25
+Santos = 25
+Sivasspor = 45
+Başakşehir|istanbul basaksehir|medipol basaksehir = 50
+Guangzhou Evergrande|guangzhou = 65
+Atlético Mineiro|atletico mineiro = 70
+
+## kr-rcarlos | Roberto Carlos'un forma giydiği bir kulüp | kiralıklar dahil
+Real Madrid|real = 10
+Fenerbahçe = 20
+Inter|internazionale|inter milan = 45
+Palmeiras = 55
+Corinthians = 55
+Anzhi|anzhi mahachkala = 70
+Delhi Dynamos|delhi = 90
+União São João|uniao sao joao = 92
+
+## kr-drogba | Didier Drogba'nın forma giydiği bir kulüp | kiralıklar dahil
+Chelsea = 10
+Galatasaray|cimbom = 25
+Marseille|olympique marseille|om = 35
+Guingamp = 60
+Shanghai Shenhua|shenhua = 70
+Montreal Impact|montreal = 70
+Le Mans = 75
+Phoenix Rising|phoenix = 85
+
+## kr-ozil | Mesut Özil'in forma giydiği bir kulüp | kiralıklar dahil
+Arsenal = 15
+Real Madrid|real = 15
+Fenerbahçe = 30
+Werder Bremen|werder|bremen = 40
+Schalke 04|schalke = 50
+Başakşehir|istanbul basaksehir|medipol basaksehir = 55
+
+## kr-dzeko | Edin Džeko'nun forma giydiği bir kulüp | 2026'ya kadar
+Roma = 15
+Manchester City|man city|city = 20
+Inter|internazionale|inter milan = 25
+Fenerbahçe = 25
+Wolfsburg = 30
+Fiorentina = 55
+Željezničar|zeljeznicar = 75
+Teplice = 80
+
+## kr-torres | Fernando Torres'in forma giydiği bir kulüp | kiralıklar dahil
+Atlético Madrid|atletico|atleti = 12
+Liverpool = 15
+Chelsea = 25
+Milan|ac milan = 55
+Sagan Tosu = 75
+
+## kr-dimaria | Ángel Di María'nın forma giydiği bir kulüp | 2026'ya kadar
+Real Madrid|real = 15
+PSG|paris saint germain|paris = 15
+Benfica = 30
+Manchester United|man united|man utd|united = 35
+Juventus|juve = 45
+Rosario Central|rosario = 60
+
+## kr-falcao | Radamel Falcao'nun forma giydiği bir kulüp | kiralıklar dahil
+Atlético Madrid|atletico|atleti = 12
+Galatasaray|cimbom = 20
+Monaco|as monaco = 30
+Porto|fc porto = 30
+Manchester United|man united|man utd|united = 40
+Chelsea = 55
+Rayo Vallecano|rayo = 55
+River Plate|river = 60
+Millonarios = 70
+
+## kr-higuain | Gonzalo Higuaín'in forma giydiği bir kulüp | kiralıklar dahil
+Juventus|juve = 15
+Napoli = 15
+Real Madrid|real = 20
+Chelsea = 45
+Milan|ac milan = 45
+River Plate|river = 50
+Inter Miami|miami = 70
+
+## kr-henry | Thierry Henry'nin forma giydiği bir kulüp | kiralıklar dahil
+Arsenal = 10
+Barcelona|barca = 30
+Monaco|as monaco = 40
+Juventus|juve = 50
+New York Red Bulls|ny red bulls|red bulls = 55
+
+## kr-beckham | David Beckham'ın forma giydiği bir kulüp | kiralıklar dahil
+Manchester United|man united|man utd|united = 10
+Real Madrid|real = 20
+LA Galaxy|galaxy|los angeles galaxy = 25
+PSG|paris saint germain|paris = 45
+Milan|ac milan = 45
+Preston North End|preston = 85
+
+## kr-r9 | Ronaldo Nazário'nun forma giydiği bir kulüp | kiralıklar dahil
+Real Madrid|real = 15
+Inter|internazionale|inter milan = 15
+Barcelona|barca = 25
+PSV|psv eindhoven = 35
+Milan|ac milan = 45
+Corinthians = 50
+Cruzeiro = 60
+
+## kr-dinho | Ronaldinho'nun forma giydiği bir kulüp | kiralıklar dahil
+Barcelona|barca = 10
+Milan|ac milan = 25
+PSG|paris saint germain|paris = 25
+Grêmio|gremio = 45
+Flamengo = 55
+Atlético Mineiro|atletico mineiro = 60
+Fluminense = 75
+Querétaro|queretaro = 85
+
+## kr-pirlo | Andrea Pirlo'nun forma giydiği bir kulüp | kiralıklar dahil
+Milan|ac milan = 12
+Juventus|juve = 15
+Inter|internazionale|inter milan = 45
+Brescia = 50
+New York City|nycfc|new york city fc = 55
+Reggina = 70
+
+## kr-vieri | Christian Vieri'nin forma giydiği bir kulüp | kiralıklar dahil
+Inter|internazionale|inter milan = 12
+Lazio = 30
+Juventus|juve = 30
+Atlético Madrid|atletico|atleti = 35
+Milan|ac milan = 45
+Atalanta = 50
+Torino = 55
+Monaco|as monaco = 60
+Fiorentina = 60
+Venezia = 70
+Ravenna = 85
+Pisa = 85
+Prato = 90
+
+## kr-lukaku | Romelu Lukaku'nun forma giydiği bir kulüp | 2026'ya kadar · kiralıklar dahil
+Inter|internazionale|inter milan = 15
+Chelsea = 20
+Manchester United|man united|man utd|united = 20
+Everton = 25
+Napoli = 30
+Roma = 35
+Anderlecht = 45
+West Bromwich Albion|west brom|wba = 55
+
+## kr-alexis | Alexis Sánchez'in forma giydiği bir kulüp | 2026'ya kadar · kiralıklar dahil
+Arsenal = 15
+Barcelona|barca = 20
+Manchester United|man united|man utd|united = 25
+Inter|internazionale|inter milan = 30
+Udinese = 40
+Marseille|olympique marseille|om = 50
+Sevilla = 55
+Colo-Colo|colo colo = 70
+River Plate|river = 70
+Cobreloa = 80
+
+## kr-icardi | Mauro Icardi'nin forma giydiği bir kulüp | 2026'ya kadar · altyapı hariç
+Galatasaray|cimbom = 10
+Inter|internazionale|inter milan = 15
+PSG|paris saint germain|paris = 35
+Sampdoria = 50
+
+## kr-calhanoglu | Hakan Çalhanoğlu'nun forma giydiği bir kulüp | 2026'ya kadar
+Inter|internazionale|inter milan = 15
+Milan|ac milan = 20
+Bayer Leverkusen|leverkusen = 30
+Hamburg|hamburger sv|hsv = 40
+Karlsruher SC|karlsruhe|ksc = 50
+
+## kr-zidane | Zinédine Zidane'ın forma giydiği bir kulüp |
+Real Madrid|real = 10
+Juventus|juve = 15
+Bordeaux|girondins bordeaux = 45
+Cannes|as cannes = 70
+
+## kr-figo | Luís Figo'nun forma giydiği bir kulüp |
+Real Madrid|real = 15
+Barcelona|barca = 15
+Inter|internazionale|inter milan = 35
+Sporting|sporting lizbon|sporting cp|sporting lisbon = 40
+
+## kh-ancelotti | Carlo Ancelotti'nin teknik direktörlük yaptığı bir takım | milli takımlar dahil · 2026'ya kadar
+Real Madrid|real = 10
+Milan|ac milan = 15
+Chelsea = 25
+Brezilya|brazil|brasil = 25
+Bayern Münih|bayern|bayern munich = 30
+PSG|paris saint germain|paris = 35
+Juventus|juve = 35
+Napoli = 40
+Everton = 45
+Parma = 60
+Reggiana = 85
+
+## kh-terim | Fatih Terim'in teknik direktörlük yaptığı bir takım | milli takımlar dahil · 2026'ya kadar
+Galatasaray|cimbom = 10
+Türkiye|turkiye|milli takim|turkey = 15
+Fiorentina = 40
+Milan|ac milan = 45
+Panathinaikos = 55
+Al-Shabab|al shabab = 75
+
+## kh-benitez | Rafael Benítez'in teknik direktörlük yaptığı bir takım | 2026'ya kadar
+Liverpool = 10
+Valencia = 20
+Chelsea = 30
+Real Madrid|real = 30
+Napoli = 35
+Inter|internazionale|inter milan = 35
+Newcastle United|newcastle = 35
+Everton = 45
+Celta Vigo|celta = 55
+Panathinaikos = 60
+Dalian Yifang|dalian = 75
+Tenerife = 80
+Osasuna = 80
+Extremadura = 85
+Real Valladolid|valladolid = 85
+
+## kh-conte | Antonio Conte'nin teknik direktörlük yaptığı bir takım | milli takımlar dahil · 2026'ya kadar
+Juventus|juve = 12
+Chelsea = 15
+Inter|internazionale|inter milan = 20
+İtalya|italya|italy = 25
+Tottenham|spurs = 30
+Napoli = 30
+Atalanta = 65
+Bari = 65
+Siena = 70
+Arezzo = 85
+
+## kh-emery | Unai Emery'nin teknik direktörlük yaptığı bir takım | 2026'ya kadar
+Sevilla = 12
+Arsenal = 15
+PSG|paris saint germain|paris = 20
+Aston Villa|villa = 20
+Villarreal = 25
+Valencia = 35
+Spartak Moskova|spartak|spartak moscow = 55
+Almería|almeria = 65
+Lorca|lorca deportiva = 90
+
+## kd-arsenal-03 | 2003–04 sezonunda Premier Lig'i yenilgisiz kazanan Arsenal kadrosundan bir futbolcu | "Invincibles"
+Thierry Henry|henry = 10
+Patrick Vieira|vieira = 15
+Dennis Bergkamp|bergkamp = 18
+Robert Pirès|pires = 25
+Ashley Cole = 25
+Sol Campbell|campbell = 28
+Jens Lehmann|lehmann = 30
+Fredrik Ljungberg|ljungberg|freddie ljungberg = 30
+Kolo Touré|kolo toure|kolo = 35
+Lauren = 45
+Gilberto Silva|gilberto = 45
+Edu = 55
+Ray Parlour|parlour = 55
+Martin Keown|keown = 55
+Sylvain Wiltord|wiltord = 55
+Kanu|nwankwo kanu = 50
+José Antonio Reyes|reyes = 55
+Gaël Clichy|clichy = 65
+Pascal Cygan|cygan = 75
+Jérémie Aliadière|aliadiere = 85
+
+## kd-liverpool-05 | 2004–05 sezonunda Şampiyonlar Ligi'ni kazanan Liverpool kadrosundan bir futbolcu | İstanbul finali
+Steven Gerrard|gerrard = 10
+Jamie Carragher|carragher = 20
+Xabi Alonso|xabi = 20
+Jerzy Dudek|dudek = 25
+Luis García = 35
+Dietmar Hamann|hamann|didi = 40
+Sami Hyypiä|hyypia = 40
+John Arne Riise|riise = 40
+Milan Baroš|baros = 45
+Djibril Cissé|cisse = 45
+Vladimír Šmicer|smicer = 50
+Harry Kewell|kewell = 50
+Steve Finnan|finnan = 55
+Djimi Traoré|traore = 55
+Igor Bišćan|biscan = 65
+Florent Sinama Pongolle|sinama pongolle|pongolle = 70
+Antonio Núñez = 80
+Josemi = 80
+Mauricio Pellegrino|pellegrino = 85
+Scott Carson|carson = 85
+
+## kd-mu-99 | 1998–99 sezonunda üçleme yapan Manchester United kadrosundan bir futbolcu | Premier Lig, FA Cup ve Şampiyonlar Ligi
+David Beckham|beckham = 10
+Ryan Giggs|giggs = 15
+Roy Keane|keane = 18
+Paul Scholes|scholes = 20
+Peter Schmeichel|schmeichel = 22
+Ole Gunnar Solskjær|solskjaer|ole = 22
+Teddy Sheringham|sheringham = 28
+Dwight Yorke|yorke = 30
+Andy Cole = 30
+Gary Neville = 30
+Jaap Stam|stam = 35
+Denis Irwin|irwin = 45
+Nicky Butt|butt = 45
+Phil Neville = 50
+Ronny Johnsen|johnsen = 55
+Jesper Blomqvist|blomqvist = 65
+Henning Berg|berg = 70
+Wes Brown = 70
+Jonathan Greening|greening = 85
+Raimond van der Gouw|van der gouw = 85
+
+## kd-gs-2000 | 1999–2000 sezonunda UEFA Kupası'nı kazanan Galatasaray kadrosundan bir futbolcu |
+Gheorghe Hagi|hagi = 10
+Hakan Şükür|hakan sukur = 12
+Cláudio Taffarel|taffarel = 18
+Ümit Davala|umit davala = 25
+Okan Buruk|okan = 25
+Bülent Korkmaz|bulent korkmaz = 25
+Gheorghe Popescu|popescu = 30
+Emre Belözoğlu|emre = 30
+Arif Erdem|arif = 30
+Hasan Şaş|hasan sas = 35
+Capone = 40
+Ergün Penbe|ergun = 45
+Suat Kaya|suat = 50
+Hakan Ünsal|hakan unsal = 55
+Fatih Akyel|fatih akyel = 60
+
+## kd-inter-10 | 2009–10 sezonunda üçleme yapan Inter kadrosundan bir futbolcu | Serie A, İtalya Kupası ve Şampiyonlar Ligi
+Wesley Sneijder|sneijder = 12
+Samuel Eto'o|etoo|eto = 15
+Diego Milito|milito = 18
+Javier Zanetti|zanetti|pupi = 20
+Júlio César|julio cesar = 25
+Maicon = 25
+Lúcio|lucio = 30
+Esteban Cambiasso|cambiasso|cuchu = 35
+Walter Samuel|samuel = 35
+Mario Balotelli|balotelli = 35
+Dejan Stanković|stankovic|deki = 40
+Thiago Motta|motta = 45
+Goran Pandev|pandev = 45
+Marco Materazzi|materazzi = 45
+Cristian Chivu|chivu = 50
+Ricardo Quaresma|quaresma = 55
+Sulley Muntari|muntari = 55
+Iván Córdoba|cordoba = 60
+Mancini = 70
+McDonald Mariga|mariga = 80
+Davide Santon|santon = 70
+
+## kd-barca-09 | 2008–09 sezonunda üçleme yapan Barcelona kadrosundan bir futbolcu | La Liga, Kral Kupası ve Şampiyonlar Ligi
+Lionel Messi|messi = 10
+Xavi = 15
+Andrés Iniesta|iniesta = 15
+Samuel Eto'o|etoo|eto = 20
+Thierry Henry|henry = 22
+Carles Puyol|puyol = 25
+Gerard Piqué|pique = 25
+Dani Alves|alves = 28
+Sergio Busquets|busquets = 30
+Víctor Valdés|valdes = 35
+Yaya Touré|yaya toure|yaya = 40
+Éric Abidal|abidal = 45
+Seydou Keita|keita = 50
+Bojan Krkić|bojan = 50
+Rafael Márquez|marquez = 50
+Alexander Hleb|hleb = 60
+Eiður Guðjohnsen|gudjohnsen|eidur = 60
+Sylvinho = 70
+Pedro = 60
+Martín Cáceres|caceres = 80
+José Manuel Pinto|pinto = 80
+
+## kd-milan-07 | 2006–07 sezonunda Şampiyonlar Ligi'ni kazanan Milan kadrosundan bir futbolcu | Atina finali
+Kaká|kaka = 10
+Andrea Pirlo|pirlo = 15
+Paolo Maldini|maldini = 15
+Filippo Inzaghi|inzaghi|pippo = 20
+Gennaro Gattuso|gattuso|rino = 20
+Alessandro Nesta|nesta = 25
+Clarence Seedorf|seedorf = 25
+Dida = 30
+Cafu = 30
+Massimo Oddo|oddo = 50
+Massimo Ambrosini|ambrosini = 45
+Alberto Gilardino|gilardino = 45
+Kakha Kaladze|kaladze = 50
+Marek Jankulovski|jankulovski = 55
+Cristian Brocchi|brocchi = 65
+Yoann Gourcuff|gourcuff = 65
+Daniele Bonera|bonera = 70
+Dario Šimić|simic = 75
+Željko Kalac|kalac = 85
+
+## kd-chelsea-05 | 2004–05 sezonunda Premier Lig'i kazanan Chelsea kadrosundan bir futbolcu | Mourinho'nun ilk sezonu
+Frank Lampard|lampard = 10
+John Terry|terry = 12
+Didier Drogba|drogba = 15
+Petr Čech|cech = 18
+Arjen Robben|robben = 22
+Claude Makélélé|makelele = 25
+Damien Duff|duff = 35
+Ricardo Carvalho|carvalho = 35
+William Gallas|gallas = 40
+Eiður Guðjohnsen|gudjohnsen|eidur = 40
+Joe Cole = 40
+Paulo Ferreira|ferreira = 50
+Tiago = 55
+Mateja Kežman|kezman = 55
+Wayne Bridge|bridge = 60
+Glen Johnson = 60
+Geremi = 65
+Carlo Cudicini|cudicini = 65
+Alexey Smertin|smertin = 75
+Jiří Jarošík|jarosik = 85
+Robert Huth|huth = 75
+Scott Parker|parker = 60
+
+## kd-tr-2002 | 2002 Dünya Kupası'nda üçüncü olan Türkiye kadrosundan bir futbolcu |
+Hakan Şükür|hakan sukur = 10
+Rüştü Reçber|rustu = 12
+İlhan Mansız|ilhan = 18
+Hasan Şaş|hasan sas = 20
+Emre Belözoğlu|emre = 25
+Bülent Korkmaz|bulent korkmaz = 25
+Alpay Özalan|alpay = 25
+Ümit Davala|umit davala = 30
+Tugay Kerimoğlu|tugay = 30
+Yıldıray Baştürk|yildiray = 35
+Okan Buruk|okan = 35
+Fatih Akyel|fatih akyel = 40
+Ergün Penbe|ergun = 40
+Hakan Ünsal|hakan unsal = 40
+Arif Erdem|arif = 45
+Tayfur Havutçu|tayfur = 50
+Emre Aşık|emre asik = 55
+Ogün Temizkanoğlu|ogun = 60
+Muzzy Izzet|muzzy = 65
+Ömer Çatkıç|omer catkic = 70
+Zafer Özgültekin|zafer = 85
