@@ -3,7 +3,8 @@ import { norm, slug, tr } from './tr.mjs';
 
 export const Q_FUTBOLCU = 'Q937857', Q_KULUP = 'Q476028', Q_MILLI = 'Q6979593', Q_KALECI = 'Q201330';
 // Altyapı, B takımı, kadın takımı gibi ayrı öğeler "kulüp" cevabı olarak istenmez
-const ALT_TAKIM = /\b(U-?\d{2}|Under-?\d{2}|II|III|B|C|Jong|Castilla|Youth|Reserves?|Primavera|Juvenil|Academy|Akademi|Atl[eè]tic|Promesas|Amateure|Women|Ladies|F[ée]minin|Femenin[oa]|Frauen|Kadın|Altyapı)\b/i;
+const ALT_TAKIM_SON = / (?:B|C|II|III)$/;   // büyük harf duyarlı: "Chelsea F.C." içindeki C sayılmaz
+const ALT_TAKIM = /\b(U-?\d{2}|Under-?\d{2}|Jong|Castilla|Youth|Reserves?|Primavera|Juvenil|Academy|Akademi|Atl[eè]tic|Promesas|Amateure|Women|Ladies|F[ée]minin|Femenin[oa]|Frauen|Kadın|Altyapı)\b/i;
 const ON_EK = /^(?:1\.\s*)?(?:F\.?C\.?|A\.?F\.?C\.?|A\.?C\.?|A\.?S\.?|S\.?S\.?C\.?|S\.?L\.?|S\.?C\.?|C\.?F\.?|R\.?C\.?D?|C\.?A\.?|C\.?D\.?|S\.?V\.?|VfB|VfL|TSG|S\.?S\.?|U\.?S\.?|ACF|OGC|AJ|LOSC|RCD|SD|UD|CD)\s+/i;
 const SON_EK = /\s+(?:F\.?C\.?|A\.?F\.?C\.?|S\.?K\.?|J\.?K\.?|C\.?F\.?|S\.?C\.?|A\.?Ş\.?|F\.?K\.?|Futbol Kulübü|Spor Kulübü|Football Club|Calcio|\([^)]*\))$/i;
 const LATIN = /^[\p{Script=Latin}\d\s.'’\-&]+$/u;
@@ -15,7 +16,7 @@ export function kisaKulupAdi(ad) {
   return t.length >= 3 && !/^PSV$/i.test(s.split(' ')[0]) ? t : s;
 }
 const ham = e => e && (e.trL || e.enL);
-export const isClub = e => !!e && e.types?.includes(Q_KULUP) && !e.types.includes(Q_MILLI) && !ALT_TAKIM.test(e.enL || '') && !ALT_TAKIM.test(e.trL || '');
+export const isClub = e => !!e && e.types?.includes(Q_KULUP) && !e.types.includes(Q_MILLI) && ![e.enL, e.trL].some(l => l && (ALT_TAKIM.test(l) || ALT_TAKIM_SON.test(l)));
 const uyruk = e => (e.ns?.length ? e.ns : e.cit) || [];
 
 function cevap(q, e, tur) {

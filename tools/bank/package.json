@@ -1,0 +1,11 @@
+{
+  "name": "doksan-banka",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "uret": "node uret.mjs",
+    "birlestir": "node birlestir.mjs",
+    "test": "node test/test.mjs"
+  }
+}

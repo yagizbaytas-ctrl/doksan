@@ -1,0 +1,56 @@
+# Doksan soru bankası üretici
+
+Wikidata'dan (CC0) futbol soruları üretir. Her cevaba Wikipedia görüntülemelerinden hesaplanan
+sabit bir bilinirlik puanı (`r`, 10–100) verir ve soruyu Normal/Niş olarak etiketler (`d`).
+
+## Akış
+
+```bash
+cd tools/bank
+node uret.mjs                       # 1) aday sorular: out/aday-TARİH.json + .md
+# 2) out/aday-TARİH.md raporunu oku, .json içinde düzelt:
+#      istemediğin soru → "onay": false
+#      yanlış cevap     → "sil": ["İsim"]
+node birlestir.mjs out/aday-TARİH.json --kuru   # 3) ne olacağını gör
+node birlestir.mjs out/aday-TARİH.json          # 4) ../../index.html'e yaz
+node test/test.mjs                              # ağsız testler
+```
+
+İlk çalıştırma birkaç dakikadan uzun sürebilir (30 kulüp kadrosu ve ~binlerce oyuncunun görüntüleme
+verisi). Her yanıt `cache/` klasörüne yazılır; tekrar çalıştırınca ağa yeniden gidilmez. Verileri
+tazelemek için `cache/` klasörünü sil.
+
+Seçenekler: `--pv-yok` (görüntüleme yerine yalnızca dil sayısı, hızlı ama kaba), `--sadece=ku,kk`,
+`--K=33.3` (puan eğrisinin eğimi).
+
+Proxy arkasındaysan Node'un yerleşik `fetch`'i için: `NODE_USE_ENV_PROXY=1 node uret.mjs`.
+
+## Şablonlar
+
+| Kod | Soru | Cevap |
+|---|---|---|
+| `ku` | Galatasaray'da forma giymiş bir Brezilyalı futbolcu | oyuncu |
+| `kk` | Hem Galatasaray hem Fenerbahçe formasını giymiş bir futbolcu | oyuncu |
+| `kg` | Beşiktaş'ta forma giymiş bir kaleci | oyuncu |
+| `kh` | Trabzonspor'u çalıştırmış bir teknik direktör | kişi |
+| `ok` | Lionel Messi'nin forma giydiği bir kulüp | kulüp |
+| `hk` | José Mourinho'nun çalıştırdığı bir kulüp | kulüp |
+| `od` | Ballon d'Or kazanmış bir Hollandalı futbolcu | oyuncu |
+
+Kulüp, ülke ve ödül listesi `params.mjs` içindedir. Yeni kulüp eklemek tek satırdır.
+
+## Puan
+
+`w = (1+görüntüleme_tr)^0.6 · (1+görüntüleme_en)^0.3 · (1+dil_sayısı)^0.1`, soru içinde pay
+`s = w/Σw`, puan `r = 33.3·log10(1/s)` (10–100). Her 10 kat nadirlik ≈ 33 puan. Oyundaki "1/N"
+göstergesi `10^(r/33.3)`. Puan cevabın listedeki sırasından ve listenin uzunluğundan bağımsız.
+
+Normal soru: en az 15 cevap ve puanı 50'nin altında en az 5 cevap. Gerisi Niş.
+
+## Bilinen sınırlar (insan kontrolü gerekir)
+
+- Wikidata'daki "oynadığı takım" (P54) kiralık dönemleri de içerir; "forma giymiş" sorularında bu sorun değil.
+- Eski ve az bilinen oyuncularda veri eksik olabilir. Birleştirme, mevcut sorudaki Wikidata'da bulunmayan
+  cevapları silmez, 50 puanla korur.
+- Oyuncu/hoca adına otomatik eklenen Türkçe ek yazıma göre tahmin edilir (Zidane'ın / Zidane'nin);
+  raporda ⚠️ ile işaretlidir.

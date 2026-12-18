@@ -34,6 +34,9 @@ export function birlestir(bank, adaylar, { degistirme = false } = {}) {
           rapor.eskidenKalan.push(`${hedef}: ${parts[0]}`);
         }
       }
+      // oyun listeyi "az bilinene doğru" gösteriyor: puana göre yeniden sırala
+      const ord = row.a.map((a, i) => [a, row.r[i]]).sort((x, y) => x[1] - y[1]);
+      row.a = ord.map(x => x[0]); row.r = ord.map(x => x[1]);
       row.id = hedef;
       bank[byId.get(hedef)] = row;
       rapor.yenilendi.push(`${hedef} ← ${c.id} (${old.a.length} → ${row.a.length} cevap)`);
