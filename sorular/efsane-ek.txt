@@ -1,0 +1,360 @@
+# Doksan · 2012 öncesi efsaneler: "iki kulüpte de oynamış" sorularına elle eklenen cevaplar
+# tools/tm/efsane.py bunları avrupa-1.txt'deki 2012–2026 cevaplarıyla birleştirir → sorular/efsane-1.txt
+# Var olan id: cevaplar eklenir, soru "tüm zamanlar" olur. Yeni id: soru başlığı burada yazılır.
+# Puan, birleşik (tüm zamanlar) listedeki bilinirliğe göre: 10–24 çok bilinen · 85+ çok sürpriz
+
+## eu-kk-985-631 | Hem Manchester United hem Chelsea formasıyla resmi maça çıkmış bir futbolcu
+Juan Sebastián Verón|veron|seba veron = 18
+Mark Hughes|hughes|sparky = 30
+Ray Wilkins|wilkins = 45
+Mark Bosnich|bosnich = 70
+
+## eu-kk-985-11 | Hem Manchester United hem Arsenal formasıyla resmi maça çıkmış bir futbolcu
+Robin van Persie|van persie|persie|rvp = 12
+Mikaël Silvestre|silvestre = 45
+George Graham = 65
+Frank Stapleton|stapleton = 70
+Viv Anderson = 72
+Brian Kidd|kidd = 75
+David Herd|herd = 85
+
+## eu-kk-985-418 | Hem Manchester United hem Real Madrid formasıyla resmi maça çıkmış bir futbolcu
+David Beckham|beckham = 12
+Ruud van Nistelrooy|van nistelrooy|nistelrooy|ruud = 20
+Michael Owen|owen = 30
+Gabriel Heinze|heinze = 50
+Laurie Cunningham|cunningham = 85
+
+## eu-kk-985-131 | Hem Manchester United hem Barcelona formasıyla resmi maça çıkmış bir futbolcu
+Gerard Piqué|pique = 12
+Zlatan İbrahimović|zlatan|ibrahimovic|ibra = 15
+Mark Hughes|hughes = 40
+Laurent Blanc|blanc = 45
+Henrik Larsson|larsson = 45
+Jordi Cruyff|jordi = 55
+
+## eu-kk-985-506 | Hem Manchester United hem Juventus formasıyla resmi maça çıkmış bir futbolcu
+Zlatan İbrahimović|zlatan|ibrahimovic|ibra = 20
+Edwin van der Sar|van der sar = 30
+
+## eu-kk-985-46 | Hem Manchester United hem Inter formasıyla resmi maça çıkmış bir futbolcu
+Zlatan İbrahimović|zlatan|ibrahimovic|ibra = 15
+Paul Ince|ince = 35
+Diego Forlán|forlan = 40
+Laurent Blanc|blanc = 50
+
+## eu-kk-985-27 | Hem Manchester United hem Bayern Münih formasıyla resmi maça çıkmış bir futbolcu
+Owen Hargreaves|hargreaves = 30
+Mark Hughes|hughes = 55
+
+## eu-kk-985-583 | Hem Manchester United hem PSG formasıyla resmi maça çıkmış bir futbolcu
+Gabriel Heinze|heinze = 40
+
+## eu-kk-985-13 | Hem Manchester United hem Atlético Madrid formasıyla resmi maça çıkmış bir futbolcu
+David de Gea|de gea = 12
+Diego Forlán|forlan = 25
+
+## eu-kk-985-12 | Hem Manchester United hem Roma formasıyla resmi maça çıkmış bir futbolcu
+Gabriel Heinze|heinze = 50
+
+## eu-kk-985-5 | Hem Manchester United hem Milan formasıyla resmi maça çıkmış bir futbolcu
+Zlatan İbrahimović|zlatan|ibrahimovic|ibra = 12
+David Beckham|beckham = 15
+Jaap Stam|stam = 35
+Diogo Dalot|dalot = 40
+Ray Wilkins|wilkins = 50
+Joe Jordan = 65
+
+## eu-kk-31-418 | Hem Liverpool hem Real Madrid formasıyla resmi maça çıkmış bir futbolcu
+Trent Alexander-Arnold|trent|alexander arnold|taa = 10
+Xabi Alonso|xabi = 12
+Michael Owen|owen = 15
+Steve McManaman|mcmanaman|macca = 25
+Fernando Morientes|morientes = 30
+Álvaro Arbeloa|arbeloa = 30
+Nuri Şahin|nuri|sahin = 35
+Antonio Núñez = 85
+
+## eu-kk-31-131 | Hem Liverpool hem Barcelona formasıyla resmi maça çıkmış bir futbolcu
+Javier Mascherano|mascherano|masche = 20
+Luis García = 45
+
+## eu-kk-31-631 | Hem Liverpool hem Chelsea formasıyla resmi maça çıkmış bir futbolcu
+Fernando Torres|torres|el nino = 10
+Joe Cole = 35
+Nicolas Anelka|anelka = 40
+Yossi Benayoun|benayoun = 45
+
+## eu-kk-31-27 | Hem Liverpool hem Bayern Münih formasıyla resmi maça çıkmış bir futbolcu
+Xabi Alonso|xabi = 15
+Dietmar Hamann|hamann|didi = 35
+
+## eu-kk-31-12 | Hem Liverpool hem Roma formasıyla resmi maça çıkmış bir futbolcu
+John Arne Riise|riise = 40
+Alberto Aquilani|aquilani = 45
+
+## eu-kk-31-506 | Hem Liverpool hem Juventus formasıyla resmi maça çıkmış bir futbolcu
+Federico Chiesa|chiesa = 15
+Ian Rush|rush = 35
+Arthur Melo|arthur = 40
+Alberto Aquilani|aquilani = 45
+Momo Sissoko|sissoko|mohamed sissoko = 50
+
+## eu-kk-631-11 | Hem Chelsea hem Arsenal formasıyla resmi maça çıkmış bir futbolcu
+Ashley Cole = 15
+William Gallas|gallas = 25
+Emmanuel Petit|petit = 40
+Lassana Diarra|diarra|lass = 55
+Yossi Benayoun|benayoun = 60
+
+## eu-kk-631-418 | Hem Chelsea hem Real Madrid formasıyla resmi maça çıkmış bir futbolcu
+Claude Makélélé|makelele = 15
+Arjen Robben|robben = 15
+Geremi = 55
+Marcos Alonso = 60
+
+## eu-kk-631-131 | Hem Chelsea hem Barcelona formasıyla resmi maça çıkmış bir futbolcu
+Eiður Guðjohnsen|gudjohnsen|eidur = 30
+Juliano Belletti|belletti = 40
+Boudewijn Zenden|zenden = 60
+Albert Ferrer = 75
+
+## eu-kk-631-506 | Hem Chelsea hem Juventus formasıyla resmi maça çıkmış bir futbolcu
+Gianluca Vialli|vialli = 25
+Didier Deschamps|deschamps = 30
+Adrian Mutu|mutu = 45
+
+## eu-kk-631-5 | Hem Chelsea hem Milan formasıyla resmi maça çıkmış bir futbolcu
+Andriy Shevchenko|shevchenko|sevcenko|sheva = 12
+Ruud Gullit|gullit = 25
+Hernán Crespo|crespo = 25
+Marcel Desailly|desailly = 30
+
+## eu-kk-631-46 | Hem Chelsea hem Inter formasıyla resmi maça çıkmış bir futbolcu
+Samuel Eto'o|etoo|eto = 20
+Hernán Crespo|crespo = 25
+Ricardo Quaresma|quaresma = 35
+
+## eu-kk-631-13 | Hem Chelsea hem Atlético Madrid formasıyla resmi maça çıkmış bir futbolcu
+Fernando Torres|torres|el nino = 10
+Jimmy Floyd Hasselbaink|hasselbaink = 30
+
+## eu-kk-11-131 | Hem Arsenal hem Barcelona formasıyla resmi maça çıkmış bir futbolcu
+Thierry Henry|henry = 10
+Marc Overmars|overmars = 35
+Alexander Hleb|hleb = 40
+Giovanni van Bronckhorst|van bronckhorst|gio = 40
+Alex Song = 40
+Emmanuel Petit|petit = 45
+
+## eu-kk-11-418 | Hem Arsenal hem Real Madrid formasıyla resmi maça çıkmış bir futbolcu
+Nicolas Anelka|anelka = 25
+Davor Šuker|suker = 35
+Júlio Baptista|baptista = 40
+Lassana Diarra|diarra|lass = 50
+
+## eu-kk-11-506 | Hem Arsenal hem Juventus formasıyla resmi maça çıkmış bir futbolcu
+Thierry Henry|henry = 12
+Patrick Vieira|vieira = 15
+Liam Brady|brady = 60
+
+## eu-kk-11-46 | Hem Arsenal hem Inter formasıyla resmi maça çıkmış bir futbolcu
+Dennis Bergkamp|bergkamp = 15
+Patrick Vieira|vieira = 20
+Nwankwo Kanu|kanu = 30
+
+## eu-kk-11-5 | Hem Arsenal hem Milan formasıyla resmi maça çıkmış bir futbolcu
+Patrick Vieira|vieira = 20
+Mathieu Flamini|flamini = 25
+Philippe Senderos|senderos = 45
+Ismaël Bennacer|bennacer = 55
+
+## eu-kk-11-583 | Hem Arsenal hem PSG formasıyla resmi maça çıkmış bir futbolcu
+Nicolas Anelka|anelka = 20
+Mikel Arteta|arteta = 35
+Lassana Diarra|diarra|lass = 55
+
+## eu-kk-148-418 | Hem Tottenham hem Real Madrid formasıyla resmi maça çıkmış bir futbolcu
+Gareth Bale|bale = 10
+Luka Modrić|modric = 12
+Rafael van der Vaart|van der vaart|vdv = 30
+Sergio Reguilón|reguilon = 50
+
+## eu-kk-418-13 | Hem Real Madrid hem Atlético Madrid formasıyla resmi maça çıkmış bir futbolcu
+Hugo Sánchez|hugo sanchez|hugol = 35
+Bernd Schuster|schuster = 45
+Santiago Solari|solari = 55
+
+## eu-kk-418-506 | Hem Real Madrid hem Juventus formasıyla resmi maça çıkmış bir futbolcu
+Zinédine Zidane|zidane|zizou = 10
+Fabio Cannavaro|cannavaro = 20
+Michael Laudrup|laudrup = 40
+Emerson = 45
+
+## eu-kk-418-5 | Hem Real Madrid hem Milan formasıyla resmi maça çıkmış bir futbolcu
+Ronaldo Nazário|ronaldo|r9|ronaldo nazario = 10
+Kaká|kaka = 12
+Clarence Seedorf|seedorf = 25
+Fernando Redondo|redondo = 40
+Antonio Cassano|cassano = 40
+Christian Panucci|panucci = 50
+
+## eu-kk-418-46 | Hem Real Madrid hem Inter formasıyla resmi maça çıkmış bir futbolcu
+Ronaldo Nazário|ronaldo|r9|ronaldo nazario = 10
+Luís Figo|figo = 15
+Wesley Sneijder|sneijder = 15
+Achraf Hakimi|hakimi = 25
+Esteban Cambiasso|cambiasso|cuchu = 30
+Clarence Seedorf|seedorf = 30
+Mateo Kovačić|kovacic = 30
+Walter Samuel|samuel = 35
+Christian Panucci|panucci = 55
+Samuel Eto'o|etoo|eto = 60
+
+## eu-kk-418-27 | Hem Real Madrid hem Bayern Münih formasıyla resmi maça çıkmış bir futbolcu
+Arjen Robben|robben = 15
+Paul Breitner|breitner = 45
+
+## eu-kk-418-12 | Hem Real Madrid hem Roma formasıyla resmi maça çıkmış bir futbolcu
+Walter Samuel|samuel = 40
+Christian Panucci|panucci = 50
+Cicinho = 55
+
+## eu-kk-418-583 | Hem Real Madrid hem PSG formasıyla resmi maça çıkmış bir futbolcu
+Nicolas Anelka|anelka = 30
+Claude Makélélé|makelele = 30
+
+## eu-kk-131-506 | Hem Barcelona hem Juventus formasıyla resmi maça çıkmış bir futbolcu
+Zlatan İbrahimović|zlatan|ibrahimovic|ibra = 12
+Thierry Henry|henry = 15
+Lilian Thuram|thuram = 25
+Edgar Davids|davids = 30
+Gianluca Zambrotta|zambrotta = 30
+
+## eu-kk-131-5 | Hem Barcelona hem Milan formasıyla resmi maça çıkmış bir futbolcu
+Ronaldinho|dinho = 10
+Zlatan İbrahimović|zlatan|ibrahimovic|ibra = 12
+Ronaldo Nazário|ronaldo|r9|ronaldo nazario = 15
+Gianluca Zambrotta|zambrotta = 35
+Patrick Kluivert|kluivert = 40
+Mark van Bommel|van bommel = 45
+Edgar Davids|davids = 45
+
+## eu-kk-131-46 | Hem Barcelona hem Inter formasıyla resmi maça çıkmış bir futbolcu
+Ronaldo Nazário|ronaldo|r9|ronaldo nazario = 10
+Samuel Eto'o|etoo|eto = 12
+Luís Figo|figo = 15
+Zlatan İbrahimović|zlatan|ibrahimovic|ibra = 15
+Thiago Motta|motta = 35
+Ricardo Quaresma|quaresma = 40
+Maxwell = 45
+
+## eu-kk-131-27 | Hem Barcelona hem Bayern Münih formasıyla resmi maça çıkmış bir futbolcu
+Mark van Bommel|van bommel = 45
+
+## eu-kk-131-583 | Hem Barcelona hem PSG formasıyla resmi maça çıkmış bir futbolcu
+Ronaldinho|dinho = 10
+Ludovic Giuly|giuly = 45
+
+## eu-kk-131-13 | Hem Barcelona hem Atlético Madrid formasıyla resmi maça çıkmış bir futbolcu
+Bernd Schuster|schuster = 45
+
+## eu-kk-131-1049 | Hem Barcelona hem Valencia formasıyla resmi maça çıkmış bir futbolcu
+David Villa|villa|guaje = 15
+Romário|romario = 30
+Gaizka Mendieta|mendieta = 40
+
+## eu-kk-131-368 | Hem Barcelona hem Sevilla formasıyla resmi maça çıkmış bir futbolcu
+Dani Alves|alves = 12
+Diego Maradona|maradona = 15
+Seydou Keita|keita = 40
+
+## eu-kk-506-5 | Hem Juventus hem Milan formasıyla resmi maça çıkmış bir futbolcu
+Andrea Pirlo|pirlo = 10
+Zlatan İbrahimović|zlatan|ibrahimovic|ibra = 15
+Filippo Inzaghi|inzaghi|pippo = 20
+Roberto Baggio|baggio = 20
+Edgar Davids|davids = 30
+Gianluca Zambrotta|zambrotta = 30
+
+## eu-kk-506-46 | Hem Juventus hem Inter formasıyla resmi maça çıkmış bir futbolcu
+Zlatan İbrahimović|zlatan|ibrahimovic|ibra = 15
+Roberto Baggio|baggio = 20
+Patrick Vieira|vieira = 25
+Christian Vieri|vieri|bobo = 25
+Fabio Cannavaro|cannavaro = 30
+Edgar Davids|davids = 45
+
+## eu-kk-506-6195 | Hem Juventus hem Napoli formasıyla resmi maça çıkmış bir futbolcu
+Fabio Cannavaro|cannavaro = 30
+Ciro Ferrara|ferrara = 35
+
+## eu-kk-506-12 | Hem Juventus hem Roma formasıyla resmi maça çıkmış bir futbolcu
+Emerson = 40
+Fabio Capello|capello = 50
+
+## eu-kk-506-398 | Hem Juventus hem Lazio formasıyla resmi maça çıkmış bir futbolcu
+Pavel Nedvěd|nedved = 20
+Marcelo Salas|salas = 40
+
+## eu-kk-46-398 | Hem Inter hem Lazio formasıyla resmi maça çıkmış bir futbolcu
+Hernán Crespo|crespo = 25
+Dejan Stanković|stankovic|deki = 25
+Diego Simeone|simeone|cholo = 25
+Christian Vieri|vieri|bobo = 30
+Siniša Mihajlović|mihajlovic = 35
+Juan Sebastián Verón|veron|seba veron = 35
+
+## eu-kk-46-12 | Hem Inter hem Roma formasıyla resmi maça çıkmış bir futbolcu
+Walter Samuel|samuel = 35
+Cristian Chivu|chivu = 35
+Christian Panucci|panucci = 55
+
+## eu-kk-46-27 | Hem Inter hem Bayern Münih formasıyla resmi maça çıkmış bir futbolcu
+Lothar Matthäus|matthaus|matheus = 20
+Jürgen Klinsmann|klinsmann = 30
+Lúcio|lucio = 30
+Andreas Brehme|brehme = 40
+
+## eu-kk-27-16 | Hem Bayern Münih hem Borussia Dortmund formasıyla resmi maça çıkmış bir futbolcu
+Torsten Frings|frings = 55
+Jürgen Kohler|kohler = 60
+Stefan Reuter|reuter = 60
+
+## eu-kk-27-15 | Hem Bayern Münih hem Bayer Leverkusen formasıyla resmi maça çıkmış bir futbolcu
+Michael Ballack|ballack = 15
+Zé Roberto|ze roberto = 35
+Lúcio|lucio = 35
+
+## eu-kk-5-583 | Hem Milan hem PSG formasıyla resmi maça çıkmış bir futbolcu
+Ronaldinho|dinho = 10
+George Weah|weah = 30
+Leonardo = 35
+
+## eu-tk-141-131 | Hem Galatasaray hem Barcelona formasıyla resmi maça çıkmış bir futbolcu
+Gheorghe Hagi|hagi = 15
+
+## eu-tk-141-46 | Hem Galatasaray hem Inter formasıyla resmi maça çıkmış bir futbolcu
+Hakan Şükür|hakan sukur|kral = 20
+Emre Belözoğlu|emre = 25
+
+## eu-tk-36-418 | Hem Fenerbahçe hem Real Madrid formasıyla resmi maça çıkmış bir futbolcu
+Roberto Carlos = 12
+Nicolas Anelka|anelka = 40
+
+## eu-tk-36-46 | Hem Fenerbahçe hem Inter formasıyla resmi maça çıkmış bir futbolcu
+Emre Belözoğlu|emre = 15
+
+## eu-tk-36-631 | Hem Fenerbahçe hem Chelsea formasıyla resmi maça çıkmış bir futbolcu
+Nicolas Anelka|anelka = 35
+Mateja Kežman|kezman = 40
+
+## eu-tk-114-131 | Hem Beşiktaş hem Barcelona formasıyla resmi maça çıkmış bir futbolcu
+Ricardo Quaresma|quaresma = 15
+Rüştü Reçber|rustu = 20
+
+## eu-tk-114-46 | Hem Beşiktaş hem Inter formasıyla resmi maça çıkmış bir futbolcu
+Ricardo Quaresma|quaresma = 15
+
+## eu-tk-114-631 | Hem Beşiktaş hem Chelsea formasıyla resmi maça çıkmış bir futbolcu
+Ricardo Quaresma|quaresma = 25
