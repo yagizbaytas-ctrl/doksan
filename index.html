@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#0f5a32">
+<meta name="theme-color" content="#1d6b35">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <title>Doksan · Futbol bilgi yarışması</title>
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Figtree:wght@400;600;800&family=Pixelify+Sans:wght@400;600;700&family=VT323&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#0f5a32;--ink:#f4f7f2;--mute:#bcd3c3;--chalk:rgba(255,255,255,.55);--acc:#ffcf1f;--red:#ff5a4e;--card:rgba(0,0,0,.2)}
 *{box-sizing:border-box;min-width:0}
@@ -61,12 +61,52 @@ details{margin-top:8px;color:var(--mute);font-size:14px}summary{cursor:pointer;m
 .legend i{display:block;height:10px;border-radius:3px}
 .daily{border:2px solid var(--acc)}
 #flash{position:fixed;inset:0;pointer-events:none;display:flex;align-items:center;justify-content:center;z-index:7}
-#flash span{font-family:Anton,Impact;font-size:min(16vw,92px);text-shadow:0 4px 0 rgba(0,0,0,.35);animation:pop .9s ease-out forwards}
+#flash span{font-family:'Pixelify Sans',Anton,Impact;font-size:min(16vw,92px);text-shadow:0 4px 0 rgba(0,0,0,.35);animation:pop .9s ease-out forwards}
 #flash canvas{width:min(92vw,480px);image-rendering:pixelated;image-rendering:crisp-edges;border:4px solid #0b2a17;border-radius:6px;box-shadow:0 0 0 4px rgba(255,255,255,.12),0 12px 40px rgba(0,0,0,.5)}
 #flash.sarsil{animation:sars .35s 2}@keyframes sars{0%,100%{transform:none}20%{transform:translate(-5px,3px)}40%{transform:translate(5px,-3px)}60%{transform:translate(-3px,-4px)}80%{transform:translate(4px,4px)}}
 @keyframes pop{0%{transform:scale(.4);opacity:0}25%{transform:scale(1.1);opacity:1}70%{transform:scale(1);opacity:1}100%{transform:scale(1.05);opacity:0}}
 @keyframes sh{0%,100%{transform:none}25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}.shake{animation:sh .25s 2;border-color:var(--red)!important}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* ================= RETRO TEMA =================
+   Kalın pikseller, köşesiz kutular, sert gölgeler, piksel yazı tipi. Yukarıdaki temel stilin üstüne yazar. */
+:root{--bg:#1d6b35;--ink:#fffbe8;--mute:#b9dcc2;--chalk:#fffbe8;--acc:#ffd23f;--red:#ff4d4d;--card:#0f2a1a;--kenar:#06140c;--px:'Pixelify Sans','VT323',monospace}
+body{font:21px/1.25 VT323,'Pixelify Sans',monospace;letter-spacing:.02em;
+  background-color:var(--bg);background-image:repeating-linear-gradient(180deg,#1d6b35 0 48px,#1a6130 48px 96px)}
+body::after{content:'';position:fixed;inset:0;pointer-events:none;z-index:20;background:repeating-linear-gradient(180deg,rgba(0,0,0,.09) 0 1px,transparent 1px 3px)}
+h1,h2,h3,.big,.code,#prompt{font-family:var(--px);font-weight:700;letter-spacing:.01em}
+header h1{font-size:44px;color:var(--acc);text-shadow:4px 4px 0 var(--kenar),-2px -2px 0 #ff4d4d}
+header .muted,header p{font-family:var(--px)}
+.panel{border-radius:0;background:var(--card);border:4px solid var(--kenar);box-shadow:inset 0 0 0 2px #2d5e3e,6px 6px 0 rgba(0,0,0,.35)}
+.panel.daily{border-color:var(--kenar);box-shadow:inset 0 0 0 3px var(--acc),6px 6px 0 rgba(0,0,0,.35)}
+button{font-family:var(--px);font-weight:700;border-radius:0;border:3px solid var(--kenar);box-shadow:0 5px 0 var(--kenar);transform:translateY(0);transition:transform .05s,box-shadow .05s;text-transform:uppercase;letter-spacing:.03em}
+button:active:not(:disabled){transform:translateY(4px);box-shadow:0 1px 0 var(--kenar)}
+.cta{background:var(--acc);color:var(--kenar);font-size:20px}
+.cta:hover:not(:disabled){background:#ffe066}
+.ghost,#superBtn{background:#14361f;color:var(--ink);border:3px solid var(--kenar);box-shadow:inset 0 0 0 2px var(--chalk),0 5px 0 var(--kenar)}
+#superBtn{color:var(--acc);box-shadow:inset 0 0 0 2px var(--acc),0 5px 0 var(--kenar)}
+#superBtn[aria-pressed=true]{background:var(--acc);color:var(--kenar)}
+#mute{border-radius:0;border:3px solid var(--kenar);background:#14361f;box-shadow:inset 0 0 0 2px var(--chalk),0 4px 0 var(--kenar);text-transform:none}
+#skip{box-shadow:none;border:0;text-transform:none;font-family:VT323,monospace;font-size:21px}
+input,select{font-family:VT323,monospace;font-size:26px;border-radius:0;border:3px solid var(--kenar);background:#06140c;color:#9dff9d;caret-color:var(--acc);box-shadow:inset 0 0 0 2px #2d5e3e}
+input::placeholder{color:#4c7d5a}
+.timer{height:16px;border-radius:0;background:#06140c;border:3px solid var(--kenar);box-shadow:inset 0 0 0 1px #2d5e3e}
+#bar{background:repeating-linear-gradient(90deg,var(--acc) 0 10px,transparent 10px 13px)}
+#bar.low{background:repeating-linear-gradient(90deg,var(--red) 0 10px,transparent 10px 13px)}
+#prompt{font-size:clamp(22px,5.4vw,32px);line-height:1.15;text-shadow:3px 3px 0 var(--kenar)}
+.tag,.bonus,.chips span,.legend i,.banner,#toast,#overlay div{border-radius:0}
+.tag{font-family:var(--px);border:2px solid var(--kenar);box-shadow:2px 2px 0 var(--kenar)}
+.chips span{border:2px solid var(--kenar);font-family:var(--px);font-size:16px}
+.chips button{box-shadow:none;border-width:2px;text-transform:none}
+.legend{font-family:var(--px);font-size:11px}.legend i{border:2px solid var(--kenar);height:12px}
+.banner{border:3px solid var(--acc);background:#14361f}
+#toast{border:3px solid var(--acc);background:var(--kenar);font-family:var(--px)}
+#overlay div{background:var(--card);border:4px solid var(--kenar);box-shadow:inset 0 0 0 2px var(--acc),8px 8px 0 rgba(0,0,0,.5)}
+.big{text-shadow:4px 4px 0 var(--kenar)}
+.code{text-shadow:4px 4px 0 var(--kenar)}
+td,th{border-bottom:2px dashed rgba(255,251,232,.15)}th{font-family:var(--px);font-size:14px}
+tr.me td{color:var(--acc)}
+.ans{border-top:2px dashed rgba(255,251,232,.15)}
+details{font-size:19px}
 </style>
 </head>
 <body>
@@ -116,7 +156,7 @@ details{margin-top:8px;color:var(--mute);font-size:14px}summary{cursor:pointer;m
 
 <!-- SORU -->
 <section id="sQ" class="panel hide">
-  <div style="display:flex;justify-content:space-between;gap:10px"><span id="qNo" class="muted"></span><span id="myPts" style="font-family:Anton,Impact;color:var(--acc);font-size:20px"></span></div>
+  <div style="display:flex;justify-content:space-between;gap:10px"><span id="qNo" class="muted"></span><span id="myPts" style="font-family:var(--px,Anton);text-shadow:2px 2px 0 #06140c;color:var(--acc);font-size:20px"></span></div>
   <h2 id="prompt"></h2>
   <div id="note" class="muted"></div>
   <div class="timer" role="progressbar" aria-label="Kalan süre"><div id="bar"></div></div>
