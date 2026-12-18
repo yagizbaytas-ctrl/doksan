@@ -186,6 +186,9 @@ function keysOf(p){
 }
 let GLOBAL=null;
 function globalKeys(){if(GLOBAL)return GLOBAL;const m=new Map();for(const p of BANK)for(const a of p.a)for(const x of a.split('|')){const n=norm(x);if(n.length>=4&&!m.has(n))m.set(n,canon(a))}return GLOBAL=m}
+// Bankadaki tüm ad/soyadlar: yazılan şey birebir başka bir oyuncunun soyadıysa ("fernandes"), bu sorudaki benzer isme ("Fernando") zorla eşleştirme
+let GTOK=null;
+function globalToks(){if(GTOK)return GTOK;const m=new Map();for(const p of BANK)for(const a of p.a)for(const t of normT(canon(a)).split(' '))if(t.length>=4&&!m.has(t))m.set(t,canon(a));return GTOK=m}
 // sonuç: {i} | {multi:[...]} | {i:-1, known:'İsim'}
 function resolve(p,raw){
   const s=norm(raw),st=normT(raw).split(' ').sort().join('');if(!s)return{i:-1};
@@ -195,6 +198,7 @@ function resolve(p,raw){
   if(amb.has(s))return{multi:amb.get(s)};
   if(exact.size>1)return{multi:[...exact]};
   if(globalKeys().has(s))return{i:-1,known:globalKeys().get(s)};
+  if(globalToks().has(s)){const w=String(raw).trim();return{i:-1,known:w.charAt(0).toLocaleUpperCase('tr')+w.slice(1)}}
   const tol=tolOf(s.length);if(!tol)return{i:-1};
   const best=new Map();
   for(const{k,i}of keys){if(Math.abs(k.length-s.length)>tol)continue;const d=osa(s,k);if(d<=tol&&(!best.has(i)||d<best.get(i)))best.set(i,d)}
