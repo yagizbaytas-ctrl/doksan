@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0f5a32">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>Doksan · Futbol bilgi yarışması</title>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0f5a32;--ink:#f4f7f2;--mute:#bcd3c3;--chalk:rgba(255,255,255,.55);--acc:#ffcf1f;--red:#ff5a4e;--card:rgba(0,0,0,.2)}
+*{box-sizing:border-box;min-width:0}
+html,body{min-height:100dvh}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Figtree,system-ui,sans-serif;background-image:repeating-linear-gradient(90deg,transparent 0 80px,rgba(255,255,255,.035) 80px 160px);padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+h1,h2,h3{font-family:Anton,Impact,sans-serif;font-weight:400;line-height:1.05;margin:0}
+.wrap{max-width:720px;margin:0 auto;padding:12px 16px 24px}
+header{display:flex;justify-content:space-between;align-items:center;gap:10px}
+header h1{font-size:40px;color:var(--acc)}
+.hdr-r{display:flex;align-items:center;gap:8px}
+#net{font-size:13px;color:var(--mute);text-align:right}
+#mute{background:transparent;border:2px solid var(--chalk);color:var(--ink);min-height:40px;padding:4px 10px;font-size:18px}
+.panel{background:var(--card);border-radius:18px;padding:16px;margin-top:12px}
+button{font:inherit;cursor:pointer;border:0;border-radius:12px;min-height:46px;padding:10px 18px;font-weight:800;touch-action:manipulation}
+button:disabled{opacity:.4;cursor:default}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.cta{background:var(--acc);color:#1a1a1a;font-size:19px}
+.ghost{background:transparent;color:var(--ink);border:2px solid var(--chalk)}
+input,select{font:inherit;font-size:18px;padding:12px 14px;border-radius:12px;border:2px solid var(--chalk);background:rgba(0,0,0,.25);color:var(--ink);width:100%}
+select{font-size:16px;padding:10px 12px}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}.row>*{flex:1 1 140px}
+.muted{color:var(--mute);font-size:14px}
+.hide{display:none!important}
+.code{font-family:Anton,Impact;font-size:54px;letter-spacing:.12em;color:var(--acc)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.chips span{background:rgba(0,0,0,.28);border-radius:10px;padding:6px 12px;font-weight:600;display:inline-flex;align-items:center;gap:6px}
+.chips span.ok{background:var(--acc);color:#1a1a1a}
+.chips span.off{opacity:.45}
+.chips button{min-height:28px;padding:0 8px;background:rgba(255,255,255,.15);color:inherit;font-size:13px}
+.timer{height:10px;background:rgba(255,255,255,.15);border-radius:6px;overflow:hidden;margin:12px 0}
+#bar{height:100%;width:100%;background:var(--acc)}#bar.low{background:var(--red);animation:pulse .5s infinite alternate}
+@keyframes pulse{to{opacity:.55}}
+#prompt{font-size:clamp(24px,6vw,36px);margin:8px 0 2px}
+table{width:100%;border-collapse:collapse}td,th{padding:9px 6px;text-align:left;border-bottom:1px solid rgba(255,255,255,.12)}
+th{font-size:13px;color:var(--mute);font-weight:600}td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+tr.me td{color:var(--acc);font-weight:800}
+.up{color:#7be07b;font-size:12px;font-weight:800}.down{color:#ff9a92;font-size:12px;font-weight:800}
+.ans{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center;border-top:1px solid rgba(255,255,255,.12);padding:10px 0}
+.tag{display:inline-block;font-weight:800;font-size:13px;padding:2px 8px;border-radius:8px;background:rgba(255,255,255,.14)}
+.tag.x{background:var(--red);color:#fff}
+.bonus{display:inline-block;font-size:12px;font-weight:800;padding:1px 6px;border-radius:6px;background:#fff;color:#141414;margin-left:4px}
+details{margin-top:8px;color:var(--mute);font-size:14px}summary{cursor:pointer;min-height:32px}
+#superBtn{background:transparent;color:var(--acc);border:2px solid var(--acc)}
+#superBtn[aria-pressed=true]{background:var(--acc);color:#1a1a1a}
+#skip{background:transparent;color:var(--mute);text-decoration:underline;width:100%}
+#toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom));transform:translateX(-50%);background:#111;color:#fff;padding:10px 16px;border-radius:12px;font-weight:600;opacity:0;transition:opacity .3s;pointer-events:none;max-width:90vw;z-index:9}
+.banner{background:rgba(255,207,31,.15);border:1px solid var(--acc);border-radius:12px;padding:8px 12px;font-size:14px;margin-top:10px}
+#overlay{position:fixed;inset:0;background:rgba(0,0,0,.72);display:flex;align-items:center;justify-content:center;z-index:8;padding:24px;text-align:center}
+#overlay div{background:#0f5a32;border-radius:18px;padding:20px;max-width:360px}
+.big{font-family:Anton,Impact;font-size:42px;color:var(--acc);line-height:1}
+.legend{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;margin:10px 0 4px;font-size:11px;font-weight:800;text-align:center}
+.legend i{display:block;height:10px;border-radius:3px}
+.daily{border:2px solid var(--acc)}
+#flash{position:fixed;inset:0;pointer-events:none;display:flex;align-items:center;justify-content:center;z-index:7}
+#flash span{font-family:Anton,Impact;font-size:min(16vw,92px);text-shadow:0 4px 0 rgba(0,0,0,.35);animation:pop .9s ease-out forwards}
+@keyframes pop{0%{transform:scale(.4);opacity:0}25%{transform:scale(1.1);opacity:1}70%{transform:scale(1);opacity:1}100%{transform:scale(1.05);opacity:0}}
+@keyframes sh{0%,100%{transform:none}25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}.shake{animation:sh .25s 2;border-color:var(--red)!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><div><h1>DOKSAN</h1><div class="muted">Futbol bilgi yarışması</div></div><div class="hdr-r"><div id="net">Hazır</div><button id="mute" aria-label="Sesi kapat/aç">🔊</button></div></header>
+
+<!-- GİRİŞ -->
+<section id="sEnter">
+  <div class="panel daily">
+    <h2 style="font-size:28px">Günlük Doksan</h2>
+    <p class="muted" id="dailySub" style="margin:6px 0 0">Her gün herkese aynı 7 soru. Tek hakkın var.</p>
+    <div class="row"><button id="btnDaily" class="cta">BUGÜNÜN MAÇINA ÇIK</button></div>
+    <div class="row hide" id="dailyDoneRow"><button id="btnDailyShare" class="ghost">Sonucu paylaş</button></div>
+    <p class="muted" id="streakLine" style="margin:10px 0 0"></p>
+  </div>
+  <div class="panel" id="joinPanel">
+    <h2 style="font-size:28px">Arkadaşlarla canlı</h2>
+    <p class="muted" style="margin:6px 0 0">Herkes soruyu aynı anda cevaplar. Cevap ne kadar az bilinirse bitiriş o kadar güzel olur. Yanlış yazarsan süre bitene kadar tekrar dene.</p>
+    <div class="legend" id="legend"></div>
+    <label class="muted" for="nick">Takma adın</label>
+    <input id="nick" maxlength="16" placeholder="Örn. Hagi10" autocomplete="nickname" enterkeyhint="done">
+    <div class="row" id="resumeRow"><button id="btnResume" class="cta hide"></button></div>
+    <div class="row"><button id="btnCreate" class="cta">ODA KUR</button></div>
+    <p class="muted" style="margin:14px 0 4px">ya da arkadaşının oda koduyla gir</p>
+    <div class="row"><input id="codeIn" maxlength="5" placeholder="KOD" autocapitalize="characters" autocorrect="off" spellcheck="false" enterkeyhint="go" style="text-transform:uppercase;letter-spacing:.2em"><button id="btnJoin" class="ghost">ODAYA KATIL</button></div>
+  </div>
+</section>
+
+<!-- LOBİ -->
+<section id="sLobby" class="panel hide">
+  <div class="muted">Oda kodu</div>
+  <div class="code" id="codeOut">-----</div>
+  <div class="row"><button id="btnInvite" class="ghost">Davet linkini paylaş</button></div>
+  <p class="muted" id="lobbyHint"></p>
+  <div class="chips" id="lobbyPlayers"></div>
+  <div id="hostCtl" class="hide">
+    <div class="row">
+      <select id="qCount" aria-label="Soru sayısı"><option value="5">5 soru</option><option value="7" selected>7 soru</option><option value="10">10 soru</option><option value="15">15 soru</option></select>
+      <select id="qDur" aria-label="Süre"><option value="15">15 saniye</option><option value="25" selected>25 saniye</option><option value="35">35 saniye</option></select>
+      <select id="qDiff" aria-label="Zorluk"><option value="mix" selected>Karışık</option><option value="normal">Normal</option><option value="nis">Niş</option></select>
+    </div>
+    <div class="row"><button id="btnStart" class="cta">MAÇI BAŞLAT</button></div>
+  </div>
+  <p class="muted" id="setLine"></p>
+  <div class="banner hide" id="hostWarn">Oda senin telefonunda çalışıyor: maç boyunca ekranı kilitleme ve başka uygulamaya geçme.</div>
+</section>
+
+<!-- SORU -->
+<section id="sQ" class="panel hide">
+  <div style="display:flex;justify-content:space-between;gap:10px"><span id="qNo" class="muted"></span><span id="myPts" style="font-family:Anton,Impact;color:var(--acc);font-size:20px"></span></div>
+  <h2 id="prompt"></h2>
+  <div id="note" class="muted"></div>
+  <div class="timer" role="progressbar" aria-label="Kalan süre"><div id="bar"></div></div>
+  <form id="ansForm" autocomplete="off">
+    <input id="ans" placeholder="Cevabın" spellcheck="false" autocorrect="off" autocapitalize="off" enterkeyhint="send" aria-label="Cevabın">
+    <div class="row"><button id="shoot" class="cta" type="submit">ŞUT ÇEK</button><button id="superBtn" type="button" aria-pressed="false">SÜPER ×2</button></div>
+    <button id="skip" type="button">Bilmiyorum · pas geç</button>
+  </form>
+  <div id="wrong" style="margin-top:8px;font-weight:700;color:#ffb3ad" aria-live="polite"></div>
+  <div id="choices" class="row hide"></div>
+  <div id="mine" style="margin-top:8px;font-weight:600" aria-live="polite"></div>
+  <p class="muted" style="margin:12px 0 0" id="qPlayersLbl">Cevap verenler</p>
+  <div class="chips" id="qPlayers"></div>
+  <div class="banner hide" id="hostWarn2">Oda sende: ekranı kilitleme.</div>
+</section>
+
+<!-- SONUÇ -->
+<section id="sR" class="panel hide">
+  <span id="rNo" class="muted"></span>
+  <h2 id="rPrompt" style="font-size:26px;margin:8px 0"></h2>
+  <div id="rEnd" class="hide" style="text-align:center;margin:8px 0 14px"><div class="big" id="rEndBig"></div><div id="rEndGrid" style="font-size:26px;letter-spacing:2px;margin-top:6px"></div><div class="muted" id="rEndSub"></div></div>
+  <div id="rRows"></div>
+  <h3 style="margin:18px 0 6px;font-size:20px" id="boardTitle">Sıralama</h3>
+  <table id="boardTbl"><thead><tr><th>#</th><th>Oyuncu</th><th class="n">Gol</th><th class="n">Puan</th></tr></thead><tbody id="board"></tbody></table>
+  <div class="row"><button id="btnNext" class="cta hide">SONRAKİ SORU</button><button id="btnAgain" class="cta hide">TEKRAR OYNA</button><button id="btnShare" class="ghost hide">Sonucu paylaş</button><button id="btnHome" class="ghost hide">Ana ekran</button></div>
+  <p class="muted" id="rHint"></p>
+</section>
+
+<p class="muted" style="text-align:center;margin-top:20px" id="foot">Canlı odada oda, kuran kişinin sayfası açık kaldığı sürece yaşar.</p>
+</div>
+<div id="toast"></div>
+<div id="flash"></div>
+<div id="overlay" class="hide"><div><div class="big" style="font-size:28px">Bağlantı koptu</div><p id="ovTxt">Yeniden bağlanılıyor…</p><button id="ovQuit" class="ghost">Ana ekrana dön</button></div></div>
+
+<script id="bankData" type="application/json">[{"id":"gsbr","q":"Galatasaray'da forma giymiş bir Brezilyalı","n":"2025'e kadar","a":["Felipe Melo","Cláudio Taffarel","Mário Jardel","Alex Telles","Elano","Fernando","Maicon","Gabriel Sara","Capone","Lincoln","Marcão"]},{"id":"mou","q":"José Mourinho'nun çalıştırdığı bir kulüp","n":"2025'e kadar","a":["Chelsea","Real Madrid","Inter|internazionale","Manchester United|man utd|manu","Porto","Fenerbahçe|fb","Tottenham|spurs","Roma|as roma","Benfica","União de Leiria|leiria"]},{"id":"hagi","q":"Gheorghe Hagi'nin forma giydiği bir kulüp","n":"","a":["Galatasaray|gs","Real Madrid","Barcelona|barca","Steaua Bükreş|steaua","Brescia","Sportul Studențesc|sportul","Farul Köstence|farul|farul constanta"]},{"id":"wcf","q":"Dünya Kupası finalinde gol atmış bir futbolcu","n":"1990–2022","a":["Lionel Messi","Kylian Mbappé","Zinédine Zidane|zizou","Ángel Di María|di maria","Andrés Iniesta","Mario Götze","Ronaldo Nazário|ronaldo|r9|nazario","Marco Materazzi","Paul Pogba","Antoine Griezmann","Emmanuel Petit","Ivan Perišić","Mario Mandžukić","Andreas Brehme"]},{"id":"tritaly","q":"Serie A'da forma giymiş bir Türk futbolcu","n":"2025'e kadar","a":["Hakan Çalhanoğlu","Kenan Yıldız","Hakan Şükür","Emre Belözoğlu","Merih Demiral","Cengiz Ünder","Okan Buruk","Zeki Çelik","Mert Çetin","Mert Müldür","Kaan Ayhan","Lefter Küçükandonyadis|lefter","Can Bartu","Metin Oktay"]},{"id":"treng","q":"Premier Lig'de forma giymiş bir Türk futbolcu","n":"2025'e kadar","a":["Altay Bayındır","Ferdi Kadıoğlu","Çağlar Söyüncü","Cenk Tosun","Ozan Kabak","Tuncay Şanlı","Nuri Şahin","Hakan Şükür","Alpay Özalan","Muzzy Izzet","Colin Kazim-Richards|kazim"]},{"id":"euro","q":"Avrupa Şampiyonası kazanmış bir ülke","n":"2024'e kadar","a":["İspanya|spain","Almanya|germany|bati almanya","Fransa|france","İtalya|italy","Portekiz|portugal","Hollanda|netherlands|holland","Yunanistan|greece","Danimarka|denmark","Çekoslovakya|czechoslovakia","Sovyetler Birliği|sscb|ussr|sovyetler"]},{"id":"zidane","q":"Zinédine Zidane'ın forma giydiği bir kulüp","n":"","a":["Real Madrid","Juventus|juve","Bordeaux|girondins","Cannes|as cannes"]},{"id":"copa","q":"Copa América kazanmış bir ülke","n":"","a":["Arjantin|argentina","Brezilya|brazil","Uruguay","Şili|chile","Kolombiya|colombia","Paraguay","Peru","Bolivya|bolivia"]},{"id":"uel","q":"UEFA Kupası / Avrupa Ligi kazanmış bir İspanyol kulübü","n":"2025'e kadar","a":["Sevilla","Atlético Madrid|atletico|atleti","Real Madrid","Valencia","Villarreal"]},{"id":"bl","q":"Bundesliga şampiyonu olmuş bir kulüp","n":"2025'e kadar","a":["Bayern Münih|bayern|bayern munich","Borussia Dortmund|dortmund|bvb","Bayer Leverkusen|leverkusen","Wolfsburg","Werder Bremen|bremen","Stuttgart|vfb stuttgart","Borussia Mönchengladbach|gladbach|monchengladbach","Hamburg|hamburger sv|hsv","Kaiserslautern","Köln|fc koln|cologne","Nürnberg|nurnberg","1860 Münih|1860|1860 munich","Eintracht Braunschweig|braunschweig"]},{"id":"tr2002","q":"Türkiye'nin 2002 Dünya Kupası kadrosundan bir oyuncu","n":"","a":["Hakan Şükür","Rüştü Reçber","İlhan Mansız","Hasan Şaş","Alpay Özalan","Emre Belözoğlu","Bülent Korkmaz","Ümit Davala","Tugay Kerimoğlu","Yıldıray Baştürk","Nihat Kahveci","Fatih Akyel","Hakan Ünsal","Okan Buruk","Arif Erdem","Ergün Penbe","Tayfur Havutçu","Muzzy Izzet","Emre Aşık","Ümit Özat","Ogün Temizkanoğlu","Ömer Çatkıç","Zafer Özgültekin"]},{"id":"hakan","q":"Hakan Şükür'ün forma giydiği bir kulüp","n":"","a":["Galatasaray|gs","Inter|internazionale","Parma","Torino","Blackburn Rovers|blackburn","Bursaspor","Sakaryaspor|sakarya"]},{"id":"messi","q":"Lionel Messi'nin forma giydiği bir kulüp","n":"","a":["Barcelona|barca|barsa","PSG|paris saint germain|paris","Inter Miami|miami"]},{"id":"hosts","q":"Dünya Kupası'na ev sahipliği yapmış bir ülke","n":"2022'ye kadar","a":["Katar|qatar","Rusya|russia","Brezilya|brazil","Almanya|germany|bati almanya","Fransa|france","İtalya|italy","İngiltere|england","ABD|amerika|usa|amerika birlesik devletleri","Güney Kore|kore","Japonya|japan","Güney Afrika|south africa","Meksika|mexico","Arjantin|argentina","İspanya|spain","Uruguay","İsveç|sweden","İsviçre|switzerland","Şili|chile"]},{"id":"fbbr","q":"Fenerbahçe'de forma giymiş bir Brezilyalı","n":"2025'e kadar","a":["Alex de Souza|alex","Roberto Carlos","Fred","Diego Ribas|diego","Luiz Gustavo","Deivid","Cristian Baroni|cristian","Edu Dracena","André Santos","Fernandão","Mert Nobre|marcio nobre","Mehmet Aurélio"]},{"id":"boot","q":"Avrupa Altın Ayakkabı kazanmış bir futbolcu","n":"2000–2025","a":["Lionel Messi","Cristiano Ronaldo|ronaldo|cr7|cristiano","Robert Lewandowski|lewy","Erling Haaland","Harry Kane","Kylian Mbappé","Luis Suárez","Ciro Immobile","Thierry Henry","Diego Forlán","Francesco Totti","Luca Toni","Mário Jardel","Roy Makaay","Henrik Larsson","Kevin Phillips"]},{"id":"sl","q":"Süper Lig şampiyonu olmuş bir kulüp","n":"2025'e kadar","a":["Galatasaray|gs|cimbom","Fenerbahçe|fb","Beşiktaş|bjk","Trabzonspor|ts","Bursaspor","Başakşehir|istanbul basaksehir"]},{"id":"wc","q":"Dünya Kupası kazanmış bir ülke","n":"2022'ye kadar","a":["Brezilya|brazil","Arjantin|argentina","Almanya|germany|bati almanya","Fransa|france","İtalya|italy|italia","İspanya|spain","İngiltere|england","Uruguay"]},{"id":"afcon","q":"Afrika Uluslar Kupası kazanmış bir ülke","n":"2024'e kadar","a":["Mısır|egypt","Kamerun|cameroon","Senegal","Nijerya|nigeria","Fildişi Sahili|fildisi|ivory coast|cote divoire","Gana|ghana","Cezayir|algeria","Tunus|tunisia","Zambiya|zambia","Güney Afrika|south africa","Fas|morocco","Kongo DC|zaire|dr kongo|demokratik kongo","Etiyopya|ethiopia","Sudan","Kongo|kongo cumhuriyeti"]},{"id":"trucl","q":"Şampiyonlar Ligi'nin grup/lig aşamasında oynamış bir Türk kulübü","n":"2025'e kadar","a":["Galatasaray|gs","Fenerbahçe|fb","Beşiktaş|bjk","Trabzonspor|ts","Bursaspor","Başakşehir|istanbul basaksehir"]},{"id":"zlatan","q":"Zlatan İbrahimović'in forma giydiği bir kulüp","n":"","a":["Milan|ac milan","Barcelona|barca","Juventus|juve","Inter|internazionale","PSG|paris saint germain|paris","Manchester United|man utd|manu","Ajax","LA Galaxy|galaxy","Malmö|malmo ff"]},{"id":"gs2000","q":"2000 UEFA Kupası'nı kazanan Galatasaray kadrosundan bir oyuncu","n":"","a":["Hakan Şükür","Gheorghe Hagi","Cláudio Taffarel","Bülent Korkmaz","Ümit Davala","Okan Buruk","Arif Erdem","Gheorghe Popescu","Capone","Ergün Penbe","Suat Kaya","Emre Belözoğlu|emre","Hasan Şaş","Hakan Ünsal","Ahmet Yıldırım","Fatih Akyel"]},{"id":"terim","q":"Fatih Terim'in teknik direktörlük yaptığı bir takım","n":"","a":["Galatasaray|gs","Türkiye|milli takim|a milli|turkiye milli takimi","Fiorentina","Milan|ac milan","Panathinaikos|pao","Al Shabab|shabab","Göztepe","Ankaragücü|mke ankaragucu"]},{"id":"ucl","q":"Avrupa Kupası / Şampiyonlar Ligi kazanmış bir kulüp","n":"2025'e kadar","a":["Real Madrid","Barcelona|barca|barsa","Bayern Münih|bayern|bayern munich","Liverpool","Milan|ac milan","Manchester United|man utd|manu|man united","Chelsea","Juventus|juve","Inter|internazionale|inter milan","Manchester City|man city","Ajax","Porto","Benfica","PSG|paris saint germain|paris","Borussia Dortmund|dortmund|bvb","Marsilya|marseille|olympique marseille","Celtic","Nottingham Forest|forest","Hamburg|hamburger sv|hsv","Aston Villa","PSV|psv eindhoven","Feyenoord","Kızılyıldız|crvena zvezda|red star|red star belgrad","Steaua Bükreş|steaua|fcsb"]},{"id":"trspain","q":"La Liga'da forma giymiş bir Türk futbolcu","n":"2025'e kadar","a":["Arda Güler","Arda Turan","Nihat Kahveci","Rüştü Reçber","Emre Belözoğlu","Enes Ünal","Tayfun Korkut","Okay Yokuşlu"]},{"id":"bdo","q":"Ballon d'Or kazanmış bir futbolcu","n":"1995–2025","a":["Lionel Messi","Cristiano Ronaldo|ronaldo|cr7|cristiano","Luka Modrić","Karim Benzema","Rodri","Ousmane Dembélé","Kaká","Ronaldinho","Zinédine Zidane|zizou","Ronaldo Nazário|r9|nazario|el fenomeno","Rivaldo","Luís Figo","Michael Owen","Pavel Nedvěd","Andriy Shevchenko|sevcenko","Fabio Cannavaro","Matthias Sammer","George Weah"]},{"id":"pl","q":"Premier Lig şampiyonu olmuş bir kulüp","n":"1992–2025","a":["Manchester City|man city","Manchester United|man utd|manu|man united","Chelsea","Arsenal","Liverpool","Leicester City|leicester","Blackburn Rovers|blackburn"]},{"id":"euro08","q":"Türkiye'nin Euro 2008'de yendiği bir takım","n":"","a":["Hırvatistan|croatia","Çekya|cek cumhuriyeti|czech|cek","İsviçre|switzerland"]},{"id":"plgb","q":"Premier Lig gol kralı olmuş bir futbolcu","n":"1992–2025","a":["Mohamed Salah|mo salah","Erling Haaland","Harry Kane","Thierry Henry","Alan Shearer","Sergio Agüero","Cristiano Ronaldo|ronaldo|cr7|cristiano","Didier Drogba","Robin van Persie|rvp|van persie","Luis Suárez","Ruud van Nistelrooy|nistelrooy","Michael Owen","Jamie Vardy","Son Heung-min|son|heungmin son","Pierre-Emerick Aubameyang|auba","Sadio Mané","Dimitar Berbatov","Carlos Tevez","Nicolas Anelka","Andy Cole","Jimmy Floyd Hasselbaink","Kevin Phillips","Dwight Yorke","Chris Sutton","Dion Dublin","Teddy Sheringham"]},{"id":"cr7","q":"Cristiano Ronaldo'nun forma giydiği bir kulüp","n":"","a":["Real Madrid","Manchester United|man utd|manu|man united","Juventus|juve","Al Nassr|nassr","Sporting|sporting lizbon|sporting cp|sporting lisbon"]},{"id":"maradona","q":"Diego Maradona'nın forma giydiği bir kulüp","n":"","a":["Napoli","Barcelona|barca","Boca Juniors|boca","Sevilla","Argentinos Juniors|argentinos","Newell's Old Boys|newells"]},{"id":"trcoach","q":"Türkiye A Milli Takımı'nı çalıştırmış bir teknik direktör","n":"1990–2025","a":["Vincenzo Montella","Fatih Terim","Şenol Güneş","Stefan Kuntz","Mircea Lucescu","Abdullah Avcı","Guus Hiddink","Mustafa Denizli","Ersun Yanal","Sepp Piontek"]},{"id":"bdoit","q":"Ballon d'Or kazanmış bir İtalyan","n":"","a":["Fabio Cannavaro","Roberto Baggio","Paolo Rossi","Gianni Rivera","Omar Sívori"]},{"id":"pirlo","q":"Andrea Pirlo'nun forma giydiği bir kulüp","n":"","a":["Milan|ac milan","Juventus|juve","Inter|internazionale","Brescia","Reggina","New York City|nycfc"]},{"id":"istanbul","q":"Süper Lig'de (1. Lig) oynamış bir İstanbul kulübü","n":"2025'e kadar","a":["Galatasaray|gs","Fenerbahçe|fb","Beşiktaş|bjk","Başakşehir|istanbul basaksehir","Kasımpaşa","İstanbulspor","Fatih Karagümrük|karagumruk","Eyüpspor","Ümraniyespor","Pendikspor","Sarıyer","Zeytinburnuspor","Bakırköyspor","Vefa","Beykoz"]},{"id":"tr2008opp","q":"Türkiye'nin Euro 2008'de karşılaştığı bir ülke","n":"","a":["Almanya|germany","Hırvatistan|croatia","Çekya|cek|czech","Portekiz|portugal","İsviçre|switzerland"]},{"id":"rvp","q":"Robin van Persie'nin forma giydiği bir kulüp","n":"","a":["Arsenal","Manchester United|man utd|manu","Fenerbahçe|fb","Feyenoord"]},{"id":"plnever","q":"Premier Lig kurulduğundan beri hiç küme düşmemiş bir kulüp","n":"2025'e kadar","a":["Manchester United|man utd|manu","Arsenal","Liverpool","Chelsea","Tottenham|spurs","Everton"]},{"id":"torres","q":"Fernando Torres'in forma giydiği bir kulüp","n":"","a":["Liverpool","Atlético Madrid|atletico","Chelsea","Milan|ac milan","Sagan Tosu"]},{"id":"wcfinalcity","q":"Dünya Kupası finali oynanmış bir şehir","n":"2022'ye kadar","a":["Lusail|doha","Moskova|moscow","Rio de Janeiro|rio","Berlin","Johannesburg","Yokohama","Paris|saint denis","Los Angeles|pasadena","Roma|rome","Münih|munich","Madrid","Mexico City|meksiko","Buenos Aires","Londra|london|wembley","Montevideo","Santiago","Stockholm|solna","Bern"]},{"id":"mancini","q":"Roberto Mancini'nin teknik direktörlük yaptığı bir takım","n":"2025'e kadar","a":["Manchester City|man city","Inter|internazionale","Galatasaray|gs","İtalya|italy","Lazio","Fiorentina","Zenit","Suudi Arabistan|saudi arabia"]},{"id":"bjkpt","q":"Beşiktaş'ta forma giymiş bir Portekizli","n":"2025'e kadar","a":["Ricardo Quaresma","Pepe","Hugo Almeida","Rafa Silva","Simão Sabrosa|simao","Manuel Fernandes"]},{"id":"casillas","q":"Iker Casillas'ın forma giydiği bir kulüp","n":"","a":["Real Madrid","Porto"]},{"id":"mu1999","q":"1999 Şampiyonlar Ligi finalinde Manchester United forması giyen bir futbolcu","n":"","a":["David Beckham","Ole Gunnar Solskjær","Teddy Sheringham","Ryan Giggs","Peter Schmeichel","Andy Cole","Dwight Yorke","Jaap Stam","Gary Neville","Denis Irwin","Nicky Butt","Ronny Johnsen","Jesper Blomqvist"]},{"id":"ramos","q":"Sergio Ramos'un forma giydiği bir kulüp","n":"2025'e kadar","a":["Real Madrid","Sevilla","PSG|paris saint germain","Monterrey"]},{"id":"conte","q":"Antonio Conte'nin teknik direktörlük yaptığı bir takım","n":"2025'e kadar","a":["Juventus|juve","Chelsea","Inter|internazionale","Tottenham|spurs","Napoli","İtalya|italy|italya milli takimi","Atalanta","Siena","Bari","Arezzo"]},{"id":"griezmann","q":"Antoine Griezmann'ın forma giydiği bir kulüp","n":"","a":["Atlético Madrid|atletico","Barcelona|barca","Real Sociedad|sociedad"]},{"id":"bdonl","q":"Ballon d'Or kazanmış bir Hollandalı","n":"","a":["Johan Cruyff","Marco van Basten","Ruud Gullit"]},{"id":"kane","q":"Harry Kane'in forma giydiği bir kulüp","n":"","a":["Tottenham|spurs","Bayern Münih|bayern","Leicester City|leicester","Norwich City|norwich","Millwall","Leyton Orient|orient"]},{"id":"mertens","q":"Dries Mertens'in forma giydiği bir kulüp","n":"","a":["Napoli","Galatasaray|gs","PSV|psv eindhoven","Utrecht","AGOVV"]},{"id":"podolski","q":"Lukas Podolski'nin forma giydiği bir kulüp","n":"","a":["Köln|fc koln","Bayern Münih|bayern","Arsenal","Galatasaray|gs","Inter|internazionale","Vissel Kobe|kobe","Antalyaspor","Górnik Zabrze|gornik"]},{"id":"trcup","q":"Türkiye Kupası kazanmış bir kulüp","n":"2025'e kadar","a":["Galatasaray|gs","Beşiktaş|bjk","Fenerbahçe|fb","Trabzonspor|ts","Göztepe","Ankaragücü","Altay","Kocaelispor","Gençlerbirliği","Bursaspor","Sakaryaspor","Eskişehirspor","Kayserispor","Konyaspor","Sivasspor"]},{"id":"henry","q":"Thierry Henry'nin forma giydiği bir kulüp","n":"","a":["Arsenal","Barcelona|barca","Monaco","Juventus|juve","New York Red Bulls|red bulls"]},{"id":"iniesta","q":"Andrés Iniesta'nın forma giydiği bir kulüp","n":"","a":["Barcelona|barca","Vissel Kobe|kobe","Emirates Club"]},{"id":"cruyff","q":"Johan Cruyff'un forma giydiği bir kulüp","n":"","a":["Ajax","Barcelona|barca","Feyenoord","Levante","Los Angeles Aztecs|aztecs","Washington Diplomats|diplomats"]},{"id":"modric","q":"Luka Modrić'in forma giydiği bir kulüp","n":"2025'e kadar","a":["Real Madrid","Tottenham|spurs","Dinamo Zagreb|dinamo","Milan|ac milan","Zrinjski Mostar|zrinjski","Inter Zaprešić|zapresic"]},{"id":"salah","q":"Mohamed Salah'ın forma giydiği bir kulüp","n":"","a":["Liverpool","Roma|as roma","Chelsea","Fiorentina","Basel","El Mokawloon|arab contractors|mokawloon"]},{"id":"uelen","q":"UEFA Kupası / Avrupa Ligi kazanmış bir İngiliz kulübü","n":"1971–2025","a":["Liverpool","Tottenham|spurs","Chelsea","Manchester United|man utd|manu","Ipswich Town|ipswich"]},{"id":"rustu","q":"Rüştü Reçber'in forma giydiği bir kulüp","n":"","a":["Fenerbahçe|fb","Beşiktaş|bjk","Barcelona|barca","Antalyaspor"]},{"id":"anelka","q":"Nicolas Anelka'nın forma giydiği bir kulüp","n":"","a":["Arsenal","Real Madrid","Chelsea","Fenerbahçe|fb","PSG|paris saint germain","Liverpool","Manchester City|man city","Bolton Wanderers|bolton","Juventus|juve","West Bromwich Albion|west brom","Shanghai Shenhua|shanghai","Mumbai City|mumbai"]},{"id":"wenger","q":"Arsène Wenger'in teknik direktörlük yaptığı bir kulüp","n":"","a":["Arsenal","Monaco","Nancy","Nagoya Grampus|nagoya"]},{"id":"ozil","q":"Mesut Özil'in forma giydiği bir kulüp","n":"","a":["Arsenal","Real Madrid","Fenerbahçe|fb","Werder Bremen|bremen","Schalke 04|schalke","Başakşehir|istanbul basaksehir"]},{"id":"trgk","q":"Türkiye A Milli Takımı'nda forma giymiş bir kaleci","n":"2000–2025","a":["Rüştü Reçber","Volkan Demirel","Mert Günok","Uğurcan Çakır","Altay Bayındır","Ömer Çatkıç","Volkan Babacan","Onur Kıvrak","Tolga Zengin","Sinan Bolat","Harun Tekin","Zafer Özgültekin","Serkan Kırıntılı"]},{"id":"wcafrica","q":"Dünya Kupası'na katılmış bir Afrika ülkesi","n":"2022'ye kadar","a":["Kamerun|cameroon","Nijerya|nigeria","Senegal","Fas|morocco","Gana|ghana","Fildişi Sahili|fildisi|ivory coast","Mısır|egypt","Tunus|tunisia","Cezayir|algeria","Güney Afrika|south africa","Zaire|kongo dc|dr kongo","Angola","Togo"]},{"id":"tr2024squad","q":"Türkiye'nin Euro 2024 kadrosundan bir oyuncu","n":"","a":["Arda Güler","Hakan Çalhanoğlu","Kenan Yıldız","Merih Demiral","Ferdi Kadıoğlu","Mert Günok","Barış Alper Yılmaz","Kerem Aktürkoğlu","Orkun Kökçü","Abdülkerim Bardakcı","Kaan Ayhan","Zeki Çelik","Mert Müldür","Salih Özcan","İsmail Yüksek","Okay Yokuşlu","İrfan Can Kahveci","Yunus Akgün","Cenk Tosun","Semih Kılıçsoy","Bertuğ Yıldırım","Samet Akaydin","Uğurcan Çakır","Altay Bayındır"]},{"id":"lampard","q":"Frank Lampard'ın forma giydiği bir kulüp","n":"","a":["Chelsea","West Ham","Manchester City|man city","New York City|nycfc","Swansea City|swansea"]},{"id":"mbappe","q":"Kylian Mbappé'nin forma giydiği bir kulüp","n":"","a":["PSG|paris saint germain|paris","Real Madrid","Monaco"]},{"id":"mil2005","q":"2005 İstanbul finalinde Milan forması giyen bir futbolcu","n":"","a":["Andriy Shevchenko|sevcenko","Kaká","Paolo Maldini","Andrea Pirlo","Hernán Crespo","Clarence Seedorf","Gennaro Gattuso","Alessandro Nesta","Cafu","Jaap Stam","Dida","Rui Costa","Jon Dahl Tomasson","Serginho"]},{"id":"wc22teams","q":"2022 Dünya Kupası'na katılmış bir ülke","n":"","a":["Arjantin|argentina","Fransa|france","Brezilya|brazil","Fas|morocco","Hırvatistan|croatia","Portekiz|portugal","İngiltere|england","İspanya|spain","Almanya|germany","Hollanda|netherlands|holland","Japonya|japan","Katar|qatar","Senegal","Belçika|belgium","Suudi Arabistan|saudi arabia","Uruguay","Güney Kore|kore","ABD|amerika|usa","Meksika|mexico","Kanada|canada","Kamerun|cameroon","Gana|ghana","Tunus|tunisia","Ekvador|ecuador","İran|iran","Avustralya|australia","Polonya|poland","Danimarka|denmark","Sırbistan|serbia","İsviçre|switzerland","Kosta Rika|costa rica","Galler|wales"]},{"id":"uecl","q":"Konferans Ligi kazanmış bir kulüp","n":"2022–2025","a":["Roma|as roma","West Ham","Olympiakos|olympiacos","Chelsea"]},{"id":"gscoach","q":"Galatasaray'ı çalıştırmış yabancı bir teknik direktör","n":"2025'e kadar","a":["Gheorghe Hagi","Frank Rijkaard","Roberto Mancini","Mircea Lucescu","Eric Gerets","Graeme Souness","Jupp Derwall","Karl-Heinz Feldkamp","Michael Skibbe","Cesare Prandelli","Igor Tudor","Jan Olde Riekerink","Domènec Torrent"]},{"id":"trbarca","q":"Barcelona'da forma giymiş bir Türk futbolcu","n":"","a":["Arda Turan","Rüştü Reçber"]},{"id":"pep","q":"Pep Guardiola'nın teknik direktörlük yaptığı bir kulüp","n":"","a":["Barcelona|barca","Bayern Münih|bayern","Manchester City|man city"]},{"id":"aguero","q":"Sergio Agüero'nun forma giydiği bir kulüp","n":"","a":["Manchester City|man city","Atlético Madrid|atletico","Barcelona|barca","Independiente"]},{"id":"realbarca","q":"Hem Real Madrid hem Barcelona'da forma giymiş bir futbolcu","n":"","a":["Luís Figo","Ronaldo Nazário|ronaldo|r9|nazario","Samuel Eto'o|etoo","Gheorghe Hagi","Michael Laudrup","Luis Enrique","Javier Saviola","Robert Prosinečki","Bernd Schuster","Albert Celades"]},{"id":"sneijder","q":"Wesley Sneijder'in forma giydiği bir kulüp","n":"","a":["Inter|internazionale","Galatasaray|gs","Real Madrid","Ajax","Nice","Al Gharafa|gharafa"]},{"id":"fabregas","q":"Cesc Fàbregas'ın forma giydiği bir kulüp","n":"","a":["Arsenal","Barcelona|barca","Chelsea","Monaco","Como"]},{"id":"fra2018","q":"2018 Dünya Kupası'nı kazanan Fransa kadrosundan bir oyuncu","n":"","a":["Kylian Mbappé","Antoine Griezmann","Paul Pogba","N'Golo Kanté|kante","Hugo Lloris","Raphaël Varane","Olivier Giroud","Samuel Umtiti","Benjamin Pavard","Lucas Hernández","Blaise Matuidi","Ousmane Dembélé","Corentin Tolisso","Nabil Fekir","Thomas Lemar","Florian Thauvin","Steven N'Zonzi|nzonzi","Presnel Kimpembe","Adil Rami","Benjamin Mendy","Djibril Sidibé","Steve Mandanda","Alphonse Areola"]},{"id":"ronaldinho","q":"Ronaldinho'nun forma giydiği bir kulüp","n":"","a":["Barcelona|barca","Milan|ac milan","PSG|paris saint germain","Grêmio|gremio","Flamengo","Atlético Mineiro","Fluminense","Querétaro|queretaro"]},{"id":"wcball","q":"Dünya Kupası Altın Top (en iyi oyuncu) kazanmış bir futbolcu","n":"1990–2022","a":["Lionel Messi","Luka Modrić","Zinédine Zidane|zizou","Ronaldo Nazário|ronaldo|r9|nazario","Oliver Kahn","Diego Forlán","Romário","Salvatore Schillaci|toto schillaci"]},{"id":"bdode","q":"Ballon d'Or kazanmış bir Alman","n":"","a":["Franz Beckenbauer","Gerd Müller","Lothar Matthäus","Karl-Heinz Rummenigge","Matthias Sammer"]},{"id":"wclost","q":"Dünya Kupası finalini kaybetmiş bir ülke","n":"2022'ye kadar","a":["Fransa|france","Arjantin|argentina","Hollanda|netherlands|holland","Hırvatistan|croatia","Almanya|germany|bati almanya","İtalya|italy","Brezilya|brazil","Macaristan|hungary","Çekoslovakya|czechoslovakia","İsveç|sweden"]},{"id":"suarez","q":"Luis Suárez'in forma giydiği bir kulüp","n":"","a":["Barcelona|barca","Liverpool","Ajax","Atlético Madrid|atletico","Inter Miami|miami","Nacional","Grêmio|gremio","Groningen"]},{"id":"esp2010","q":"2010 Dünya Kupası'nı kazanan İspanya kadrosundan bir oyuncu","n":"","a":["Andrés Iniesta","Xavi Hernández|xavi","Iker Casillas","David Villa","Carles Puyol","Sergio Ramos","Gerard Piqué","Xabi Alonso","Sergio Busquets","Fernando Torres","Cesc Fàbregas|cesc","David Silva","Pedro Rodríguez|pedro","Jesús Navas","Joan Capdevila","Álvaro Arbeloa","Juan Mata","Fernando Llorente","Víctor Valdés","Pepe Reina|reina","Raúl Albiol","Carlos Marchena","Javi Martínez"]},{"id":"ger2014","q":"2014 Dünya Kupası'nı kazanan Almanya kadrosundan bir oyuncu","n":"","a":["Thomas Müller","Manuel Neuer","Mario Götze","Toni Kroos","Bastian Schweinsteiger","Philipp Lahm","Mesut Özil","Miroslav Klose","Mats Hummels","Jérôme Boateng","Sami Khedira","André Schürrle","Lukas Podolski","Per Mertesacker","Benedikt Höwedes","Julian Draxler","Christoph Kramer","Shkodran Mustafi","Matthias Ginter","Erik Durm","Kevin Großkreutz|grosskreutz","Roman Weidenfeller","Ron-Robert Zieler"]},{"id":"ferguson","q":"Alex Ferguson'ın teknik direktörlük yaptığı bir takım","n":"","a":["Manchester United|man utd|manu","Aberdeen","St Mirren","East Stirlingshire","İskoçya|scotland"]},{"id":"robertoc","q":"Roberto Carlos'un forma giydiği bir kulüp","n":"","a":["Real Madrid","Fenerbahçe|fb","Inter|internazionale","Palmeiras","Corinthians","Anzhi","União São João|uniao sao joao"]},{"id":"bar2009","q":"2009 Şampiyonlar Ligi finalinde Barcelona forması giyen bir futbolcu","n":"","a":["Lionel Messi","Samuel Eto'o|etoo","Xavi Hernández|xavi","Andrés Iniesta","Thierry Henry","Carles Puyol","Gerard Piqué","Sergio Busquets","Yaya Touré","Víctor Valdés","Sylvinho","Seydou Keita","Pedro Rodríguez|pedro"]},{"id":"benzema","q":"Karim Benzema'nın forma giydiği bir kulüp","n":"","a":["Real Madrid","Lyon|olympique lyon","Al Ittihad|ittihad"]},{"id":"tr2008squad","q":"Türkiye'nin Euro 2008 kadrosundan bir oyuncu","n":"","a":["Nihat Kahveci","Arda Turan","Rüştü Reçber","Semih Şentürk","Hamit Altıntop","Tuncay Şanlı","Volkan Demirel","Mehmet Topal","Emre Belözoğlu","Mehmet Aurélio","Sabri Sarıoğlu","Servet Çetin","Gökhan Zan","Hakan Balta","Uğur Boral","Kazım Kazım|colin kazim|kazim richards","Gökdeniz Karadeniz","Emre Aşık","Emre Güngör","Ayhan Akman","Tümer Metin","Mevlüt Erdinç","Tolga Zengin","Gökhan Gönül"]},{"id":"nations","q":"UEFA Uluslar Ligi kazanmış bir ülke","n":"2025'e kadar","a":["Portekiz|portugal","İspanya|spain","Fransa|france"]},{"id":"ancelotti","q":"Carlo Ancelotti'nin teknik direktörlük yaptığı bir takım","n":"2025'e kadar","a":["Real Madrid","Milan|ac milan","Chelsea","Juventus|juve","PSG|paris saint germain","Bayern Münih|bayern","Napoli","Everton","Parma","Reggiana","Brezilya|brazil|brezilya milli takimi"]},{"id":"arg2022","q":"2022 Dünya Kupası'nı kazanan Arjantin kadrosundan bir oyuncu","n":"","a":["Lionel Messi","Ángel Di María|di maria","Emiliano Martínez|dibu","Julián Álvarez","Enzo Fernández","Alexis Mac Allister|mac allister","Rodrigo De Paul|de paul","Lautaro Martínez|lautaro","Nicolás Otamendi","Cristian Romero|cuti romero","Lisandro Martínez","Nahuel Molina","Gonzalo Montiel","Nicolás Tagliafico","Marcos Acuña","Leandro Paredes","Paulo Dybala","Papu Gómez|alejandro gomez","Ángel Correa","Guido Rodríguez","Exequiel Palacios","Thiago Almada","Germán Pezzella","Juan Foyth","Franco Armani","Gerónimo Rulli"]},{"id":"dimaria","q":"Ángel Di María'nın forma giydiği bir kulüp","n":"","a":["Real Madrid","PSG|paris saint germain","Benfica","Manchester United|man utd|manu","Juventus|juve","Rosario Central|rosario"]},{"id":"wcconcacaf","q":"Dünya Kupası'na katılmış bir Kuzey/Orta Amerika ülkesi","n":"2022'ye kadar","a":["Meksika|mexico","ABD|amerika|usa","Kosta Rika|costa rica","Kanada|canada","Honduras","Jamaika|jamaica","Panama","Trinidad ve Tobago|trinidad","El Salvador","Haiti","Küba|cuba"]},{"id":"vnistelrooy","q":"Ruud van Nistelrooy'un forma giydiği bir kulüp","n":"","a":["Manchester United|man utd|manu","Real Madrid","PSV|psv eindhoven","Hamburg|hamburger sv|hsv","Heerenveen","Málaga|malaga","Den Bosch"]},{"id":"daum","q":"Christoph Daum'un teknik direktörlük yaptığı bir takım","n":"","a":["Fenerbahçe|fb","Beşiktaş|bjk","Bayer Leverkusen|leverkusen","Stuttgart|vfb stuttgart","Köln|fc koln","Bursaspor","Eintracht Frankfurt|frankfurt","Austria Wien|austria","Club Brugge|brugge","Romanya|romania"]},{"id":"tr2024opp","q":"Türkiye'nin Euro 2024'te karşılaştığı bir ülke","n":"","a":["Hollanda|netherlands|holland","Avusturya|austria","Gürcistan|georgia","Portekiz|portugal","Çekya|cek|czech"]},{"id":"fbcoach","q":"Fenerbahçe'yi çalıştırmış yabancı bir teknik direktör","n":"2025'e kadar","a":["José Mourinho|mourinho","Zico","Christoph Daum","Jorge Jesus","Dick Advocaat","Vítor Pereira","Luis Aragonés","Joachim Löw|jogi low","Carlos Alberto Parreira","Guus Hiddink","Phillip Cocu","Domenico Tedesco","Werner Lorant"]},{"id":"fbnl","q":"Fenerbahçe'de forma giymiş bir Hollandalı","n":"2025'e kadar","a":["Robin van Persie|van persie|rvp","Dirk Kuyt","Pierre van Hooijdonk|van hooijdonk","Gregory van der Wiel|van der wiel"]},{"id":"lukaku","q":"Romelu Lukaku'nun forma giydiği bir kulüp","n":"","a":["Inter|internazionale","Chelsea","Manchester United|man utd|manu","Everton","Roma|as roma","Napoli","Anderlecht","West Bromwich Albion|west brom"]},{"id":"simeone","q":"Diego Simeone'nin teknik direktörlük yaptığı bir kulüp","n":"","a":["Atlético Madrid|atletico","River Plate|river","Estudiantes","Racing Club|racing","San Lorenzo","Catania"]},{"id":"gerrard","q":"Steven Gerrard'ın forma giydiği bir kulüp","n":"","a":["Liverpool","LA Galaxy|galaxy"]},{"id":"trbvb","q":"Borussia Dortmund'da forma giymiş bir Türk futbolcu","n":"","a":["Nuri Şahin","Ömer Toprak","Salih Özcan","Emre Mor"]},{"id":"emre","q":"Emre Belözoğlu'nun forma giydiği bir kulüp","n":"","a":["Galatasaray|gs","Fenerbahçe|fb","Inter|internazionale","Newcastle United|newcastle","Atlético Madrid|atletico","Başakşehir|istanbul basaksehir"]},{"id":"liv2005","q":"2005 İstanbul finalinde Liverpool forması giyen bir futbolcu","n":"","a":["Steven Gerrard","Jerzy Dudek","Xabi Alonso","Jamie Carragher","Dietmar Hamann","Vladimír Šmicer|smicer","Milan Baroš|baros","Djibril Cissé","Luis García","Sami Hyypiä","John Arne Riise","Steve Finnan","Djimi Traoré","Harry Kewell"]},{"id":"playcoach","q":"Avrupa Kupası/Şampiyonlar Ligi'ni hem oyuncu hem teknik direktör olarak kazanmış biri","n":"","a":["Zinédine Zidane|zizou","Pep Guardiola","Carlo Ancelotti","Frank Rijkaard","Johan Cruyff","Giovanni Trapattoni","Miguel Muñoz"]},{"id":"ligue1","q":"Fransa Ligue 1 şampiyonu olmuş bir kulüp","n":"2025'e kadar","a":["PSG|paris saint germain|paris","Saint-Étienne","Marsilya|marseille|olympique marseille","Lyon|olympique lyon|ol","Monaco","Nantes","Bordeaux|girondins","Reims","Lille","Nice","Montpellier","Lens","Auxerre","Strasbourg","Sochaux","Sète","Racing Paris","Roubaix-Tourcoing|roubaix"]},{"id":"arda","q":"Arda Turan'ın forma giydiği bir kulüp","n":"","a":["Galatasaray|gs","Atlético Madrid|atletico","Barcelona|barca","Başakşehir|istanbul basaksehir","Manisaspor"]},{"id":"bdobr","q":"Ballon d'Or kazanmış bir Brezilyalı","n":"","a":["Ronaldinho","Kaká","Ronaldo Nazário|ronaldo|r9|nazario","Rivaldo"]},{"id":"klopp","q":"Jürgen Klopp'un teknik direktörlük yaptığı bir kulüp","n":"","a":["Liverpool","Borussia Dortmund|dortmund|bvb","Mainz"]},{"id":"bra2002","q":"2002 Dünya Kupası'nı kazanan Brezilya kadrosundan bir oyuncu","n":"","a":["Ronaldo Nazário|ronaldo|r9|nazario","Ronaldinho","Rivaldo","Roberto Carlos","Cafu","Kaká","Marcos","Lúcio","Gilberto Silva","Roque Júnior","Edmílson","Kléberson","Denílson","Juninho Paulista|juninho","Edílson","Luizão","Vampeta","Ricardinho","Belletti","Júnior","Anderson Polga","Dida","Rogério Ceni"]},{"id":"drogba","q":"Didier Drogba'nın forma giydiği bir kulüp","n":"","a":["Chelsea","Galatasaray|gs","Marsilya|marseille","Shanghai Shenhua|shanghai","Guingamp","Le Mans","Montreal Impact|montreal","Phoenix Rising|phoenix"]},{"id":"ita2006","q":"2006 Dünya Kupası'nı kazanan İtalya kadrosundan bir oyuncu","n":"","a":["Gianluigi Buffon","Fabio Cannavaro","Andrea Pirlo","Francesco Totti","Alessandro Del Piero|del piero","Gennaro Gattuso","Marco Materazzi","Fabio Grosso","Luca Toni","Alessandro Nesta","Gianluca Zambrotta","Daniele De Rossi|de rossi","Filippo Inzaghi|pippo inzaghi","Mauro Camoranesi","Simone Perrotta","Alberto Gilardino","Vincenzo Iaquinta","Andrea Barzagli","Massimo Oddo","Cristian Zaccardo","Simone Barone","Angelo Peruzzi","Marco Amelia"]},{"id":"gold","q":"CONCACAF Gold Cup kazanmış bir ülke","n":"2025'e kadar","a":["Meksika|mexico","ABD|amerika|usa","Kanada|canada"]},{"id":"dzeko","q":"Edin Džeko'nun forma giydiği bir kulüp","n":"2025'e kadar","a":["Manchester City|man city","Roma|as roma","Inter|internazionale","Fenerbahçe|fb","Wolfsburg","Fiorentina","Teplice","Željezničar|zeljeznicar"]},{"id":"wccoach","q":"Dünya Kupası kazanmış bir teknik direktör","n":"1990–2022","a":["Lionel Scaloni","Didier Deschamps","Joachim Löw|jogi low","Vicente Del Bosque","Marcello Lippi","Luiz Felipe Scolari|scolari|felipao","Aimé Jacquet","Carlos Alberto Parreira","Franz Beckenbauer"]},{"id":"asian","q":"Asya Kupası kazanmış bir ülke","n":"2023'e kadar","a":["Japonya|japan","Suudi Arabistan|saudi arabia","İran|iran","Güney Kore|kore|south korea","Katar|qatar","Avustralya|australia","Irak|iraq","İsrail|israel","Kuveyt|kuwait"]},{"id":"quaresma","q":"Ricardo Quaresma'nın forma giydiği bir kulüp","n":"","a":["Beşiktaş|bjk","Porto","Barcelona|barca","Inter|internazionale","Chelsea","Sporting|sporting lizbon","Kasımpaşa","Al Ahli","Vitória Guimarães|vitoria"]},{"id":"osimhen","q":"Victor Osimhen'in forma giydiği bir kulüp","n":"","a":["Napoli","Galatasaray|gs","Lille","Wolfsburg","Charleroi"]},{"id":"batistuta","q":"Gabriel Batistuta'nın forma giydiği bir kulüp","n":"","a":["Fiorentina","Roma|as roma","Inter|internazionale","Boca Juniors|boca","River Plate|river","Newell's Old Boys|newells","Al Arabi"]},{"id":"trjuve","q":"Juventus'ta forma giymiş bir Türk futbolcu","n":"","a":["Kenan Yıldız","Merih Demiral"]},{"id":"robben","q":"Arjen Robben'in forma giydiği bir kulüp","n":"","a":["Bayern Münih|bayern","Chelsea","Real Madrid","PSV|psv eindhoven","Groningen"]},{"id":"plfound","q":"Premier Lig'in 1992'deki 22 kurucu kulübünden biri","n":"","a":["Manchester United|man utd|manu","Arsenal","Liverpool","Chelsea","Tottenham|spurs","Everton","Manchester City|man city","Aston Villa","Leeds United|leeds","Blackburn Rovers|blackburn","Nottingham Forest|forest","Southampton","Crystal Palace|palace","Norwich City|norwich","Ipswich Town|ipswich","Middlesbrough|boro","Sheffield United","Sheffield Wednesday","Coventry City|coventry","Queens Park Rangers|qpr","Oldham Athletic|oldham","Wimbledon"]},{"id":"tr2002opp","q":"Türkiye'nin 2002 Dünya Kupası'nda karşılaştığı bir ülke","n":"","a":["Brezilya|brazil","Güney Kore|kore","Senegal","Japonya|japan","Kosta Rika|costa rica","Çin|china"]},{"id":"uelde","q":"UEFA Kupası / Avrupa Ligi kazanmış bir Alman kulübü","n":"2025'e kadar","a":["Eintracht Frankfurt|frankfurt","Borussia Mönchengladbach|gladbach|monchengladbach","Bayern Münih|bayern","Schalke 04|schalke","Bayer Leverkusen|leverkusen"]},{"id":"london","q":"Premier Lig'de oynamış bir Londra kulübü","n":"2025'e kadar","a":["Arsenal","Chelsea","Tottenham|spurs","West Ham","Crystal Palace|palace","Fulham","Brentford","Queens Park Rangers|qpr","Charlton Athletic|charlton","Wimbledon"]},{"id":"uelit","q":"UEFA Kupası / Avrupa Ligi kazanmış bir İtalyan kulübü","n":"2025'e kadar","a":["Inter|internazionale","Juventus|juve","Parma","Napoli","Atalanta"]},{"id":"beckham","q":"David Beckham'ın forma giydiği bir kulüp","n":"","a":["Manchester United|man utd|manu","Real Madrid","LA Galaxy|galaxy","Milan|ac milan","PSG|paris saint germain","Preston North End|preston"]},{"id":"seriea","q":"Serie A şampiyonu olmuş bir kulüp","n":"2025'e kadar","a":["Juventus|juve","Inter|internazionale","Milan|ac milan","Napoli","Roma|as roma","Lazio","Fiorentina","Torino","Bologna","Genoa","Sampdoria","Hellas Verona|verona","Cagliari","Pro Vercelli","Casale","Novese"]},{"id":"wc22semi","q":"2022 Dünya Kupası'nda yarı final oynamış bir ülke","n":"","a":["Arjantin|argentina","Fransa|france","Hırvatistan|croatia","Fas|morocco"]},{"id":"trreal","q":"Real Madrid'de forma giymiş bir Türk futbolcu","n":"","a":["Arda Güler","Nuri Şahin","Hamit Altıntop"]},{"id":"gsfb","q":"Hem Galatasaray hem Fenerbahçe'de forma giymiş bir futbolcu","n":"","a":["Emre Belözoğlu","Tanju Çolak","Burak Yılmaz","Mehmet Topal","Serdar Aziz"]},{"id":"pogba","q":"Paul Pogba'nın forma giydiği bir kulüp","n":"","a":["Juventus|juve","Manchester United|man utd|manu","Monaco"]},{"id":"neymar","q":"Neymar'ın forma giydiği bir kulüp","n":"","a":["Barcelona|barca|barsa","PSG|paris saint germain|paris","Santos","Al Hilal|hilal"]},{"id":"melo","q":"Felipe Melo'nun forma giydiği bir kulüp","n":"","a":["Galatasaray|gs","Juventus|juve","Inter|internazionale","Fiorentina","Palmeiras","Fluminense","Flamengo","Cruzeiro","Grêmio|gremio","Mallorca","Racing Santander|racing","Almería|almeria"]},{"id":"wcgoals","q":"Dünya Kupası tarihinde en az 10 gol atmış bir futbolcu","n":"2022'ye kadar","a":["Miroslav Klose","Lionel Messi","Kylian Mbappé","Ronaldo Nazário|ronaldo|r9|nazario","Pelé","Gerd Müller","Just Fontaine","Thomas Müller","Jürgen Klinsmann","Gary Lineker","Gabriel Batistuta|batigol","Sándor Kocsis","Helmut Rahn","Teófilo Cubillas","Grzegorz Lato"]},{"id":"portugal","q":"Portekiz Ligi şampiyonu olmuş bir kulüp","n":"","a":["Benfica","Porto","Sporting|sporting lizbon|sporting cp","Belenenses","Boavista"]},{"id":"burak","q":"Burak Yılmaz'ın forma giydiği bir kulüp","n":"","a":["Galatasaray|gs","Trabzonspor|ts","Beşiktaş|bjk","Fenerbahçe|fb","Lille","Antalyaspor","Beijing Guoan|beijing","Eskişehirspor","Manisaspor","Fortuna Sittard|fortuna"]},{"id":"eurocoach","q":"Avrupa Şampiyonası kazanmış bir teknik direktör","n":"1996–2024","a":["Luis de la Fuente","Roberto Mancini","Fernando Santos","Vicente Del Bosque","Luis Aragonés","Otto Rehhagel","Roger Lemerre","Berti Vogts"]},{"id":"eredivisie","q":"Hollanda Eredivisie şampiyonu olmuş bir kulüp","n":"1956–2025","a":["Ajax","PSV|psv eindhoven","Feyenoord","AZ|az alkmaar","Twente","DWS","Sparta Rotterdam|sparta","DOS","Rapid JC"]},{"id":"uclcoach","q":"Şampiyonlar Ligi kazanmış bir teknik direktör","n":"2000–2025","a":["Carlo Ancelotti","Pep Guardiola","Zinédine Zidane|zizou","Jürgen Klopp","José Mourinho|mourinho","Alex Ferguson|sir alex","Luis Enrique","Hansi Flick","Thomas Tuchel","Rafael Benítez|rafa benitez","Frank Rijkaard","Roberto Di Matteo","Jupp Heynckes","Ottmar Hitzfeld","Vicente Del Bosque"]},{"id":"karadeniz","q":"Süper Lig'de oynamış bir Karadeniz kulübü","n":"2025'e kadar","a":["Trabzonspor|ts","Çaykur Rizespor|rizespor","Samsunspor","Giresunspor","Zonguldakspor","Orduspor","Karabükspor","Boluspor"]},{"id":"milaninter","q":"Hem Milan hem Inter'de forma giymiş bir futbolcu","n":"","a":["Zlatan İbrahimović|zlatan|ibrahimovic","Ronaldo Nazário|ronaldo|r9|nazario","Andrea Pirlo","Hakan Çalhanoğlu","Clarence Seedorf","Christian Vieri","Roberto Baggio","Hernán Crespo","Mario Balotelli","Antonio Cassano","Sulley Muntari","Giuseppe Meazza"]},{"id":"laliga","q":"La Liga şampiyonu olmuş bir kulüp","n":"2025'e kadar","a":["Real Madrid","Barcelona|barca|barsa","Atlético Madrid|atletico|atleti","Athletic Bilbao|athletic|bilbao","Valencia","Real Sociedad|sociedad","Deportivo La Coruña|deportivo|depor","Sevilla","Real Betis|betis"]},{"id":"bdofr","q":"Ballon d'Or kazanmış bir Fransız","n":"","a":["Zinédine Zidane|zizou","Michel Platini","Karim Benzema","Ousmane Dembélé","Jean-Pierre Papin","Raymond Kopa"]},{"id":"trinter","q":"Inter'de forma giymiş bir Türk futbolcu","n":"","a":["Hakan Çalhanoğlu","Hakan Şükür","Emre Belözoğlu","Okan Buruk"]},{"id":"euro24teams","q":"Euro 2024'e katılmış bir ülke","n":"","a":["Türkiye|turkey","Almanya|germany","İspanya|spain","İngiltere|england","Fransa|france","Portekiz|portugal","İtalya|italy","Hollanda|netherlands|holland","Belçika|belgium","Hırvatistan|croatia","Gürcistan|georgia","Avusturya|austria","İsviçre|switzerland","Danimarka|denmark","Sırbistan|serbia","Arnavutluk|albania","İskoçya|scotland","Macaristan|hungary","Polonya|poland","Çekya|cek|czech|cek cumhuriyeti","Slovakya|slovakia","Slovenya|slovenia","Romanya|romania","Ukrayna|ukraine"]},{"id":"bdoen","q":"Ballon d'Or kazanmış bir İngiliz","n":"","a":["Michael Owen","Kevin Keegan","Bobby Charlton","Stanley Matthews"]},{"id":"bjkcoach","q":"Beşiktaş'ı çalıştırmış yabancı bir teknik direktör","n":"2025'e kadar","a":["Gordon Milne","Christoph Daum","Slaven Bilić","Vicente Del Bosque","John Toshack","Mircea Lucescu","Jean Tigana","Bernd Schuster","Ole Gunnar Solskjær","Giovanni van Bronckhorst|gio","Fernando Santos","Valérien Ismaël","Carlos Carvalhal"]},{"id":"rooney","q":"Wayne Rooney'nin forma giydiği bir kulüp","n":"","a":["Manchester United|man utd|manu","Everton","DC United","Derby County|derby"]},{"id":"confed","q":"Konfederasyonlar Kupası kazanmış bir ülke","n":"","a":["Brezilya|brazil","Fransa|france","Almanya|germany","Meksika|mexico","Arjantin|argentina","Danimarka|denmark"]},{"id":"hakanc","q":"Hakan Çalhanoğlu'nun forma giydiği bir kulüp","n":"","a":["Inter|internazionale","Milan|ac milan","Bayer Leverkusen|leverkusen","Hamburg|hamburger sv|hsv","Karlsruher SC|karlsruhe"]},{"id":"trliv","q":"Liverpool'da forma giymiş bir Türk futbolcu","n":"","a":["Nuri Şahin","Ozan Kabak"]},{"id":"ege","q":"Süper Lig'de oynamış bir İzmir kulübü","n":"2025'e kadar","a":["Göztepe","Altay","Karşıyaka","Bucaspor","İzmirspor","Altınordu"]},{"id":"fra1998","q":"1998 Dünya Kupası'nı kazanan Fransa kadrosundan bir oyuncu","n":"","a":["Zinédine Zidane|zizou","Thierry Henry","Fabien Barthez","Didier Deschamps","Lilian Thuram","Marcel Desailly","Laurent Blanc","Bixente Lizarazu","Emmanuel Petit","Patrick Vieira","Youri Djorkaeff","David Trezeguet","Robert Pirès","Christian Karembeu","Frank Leboeuf","Christophe Dugarry","Stéphane Guivarc'h|guivarch","Alain Boghossian","Vincent Candela","Bernard Diomède","Bernard Lama","Lionel Charbonnier"]},{"id":"r9","q":"Ronaldo Nazário'nun forma giydiği bir kulüp","n":"","a":["Real Madrid","Barcelona|barca","Inter|internazionale","Milan|ac milan","PSV|psv eindhoven","Corinthians","Cruzeiro"]},{"id":"uclcity","q":"Şampiyonlar Ligi finaline ev sahipliği yapmış bir şehir","n":"2000–2025","a":["İstanbul|istanbul","Londra|london|wembley","Paris|saint denis","Madrid","Münih|munich","Lizbon|lisbon","Milano|milan","Roma|rome","Moskova|moscow","Berlin","Kiev|kyiv","Porto","Cardiff","Atina|athens","Manchester","Glasgow","Gelsenkirchen"]},{"id":"etoo","q":"Samuel Eto'o'nun forma giydiği bir kulüp","n":"","a":["Barcelona|barca","Inter|internazionale","Chelsea","Real Madrid","Mallorca","Anzhi","Everton","Antalyaspor","Konyaspor","Sampdoria","Espanyol","Leganés|leganes","Qatar SC"]},{"id":"euro24city","q":"Euro 2024'te maç oynanan bir şehir","n":"","a":["Berlin","Münih|munich","Dortmund","Hamburg","Stuttgart","Köln|koln|cologne","Frankfurt","Düsseldorf|dusseldorf","Gelsenkirchen","Leipzig"]},{"id":"icardi","q":"Mauro Icardi'nin forma giydiği bir kulüp","n":"","a":["Inter|internazionale","Galatasaray|gs","PSG|paris saint germain","Sampdoria"]},{"id":"villa","q":"David Villa'nın forma giydiği bir kulüp","n":"","a":["Barcelona|barca","Valencia","Atlético Madrid|atletico","Zaragoza|real zaragoza","Sporting Gijón|gijon","New York City|nycfc","Melbourne City","Vissel Kobe|kobe"]},{"id":"wcboot","q":"Dünya Kupası gol kralı olmuş bir futbolcu","n":"1990–2022","a":["Kylian Mbappé","Harry Kane","Miroslav Klose","Ronaldo Nazário|ronaldo|r9|nazario","Thomas Müller","James Rodríguez|james","Davor Šuker","Hristo Stoichkov","Oleg Salenko","Salvatore Schillaci|toto schillaci"]},{"id":"kaka","q":"Kaká'nın forma giydiği bir kulüp","n":"","a":["Milan|ac milan","Real Madrid","São Paulo|sao paulo","Orlando City|orlando"]},{"id":"vangaal","q":"Louis van Gaal'in teknik direktörlük yaptığı bir takım","n":"","a":["Ajax","Barcelona|barca","Manchester United|man utd|manu","Bayern Münih|bayern","AZ|az alkmaar","Hollanda|netherlands|holland"]},{"id":"low","q":"Joachim Löw'ün teknik direktörlük yaptığı bir takım","n":"","a":["Almanya|germany","Fenerbahçe|fb","Stuttgart|vfb stuttgart","Karlsruher SC|karlsruhe","Adanaspor","Tirol|wacker tirol","Austria Wien|austria"]},{"id":"scotland","q":"İskoçya Ligi şampiyonu olmuş bir kulüp","n":"","a":["Celtic","Rangers|glasgow rangers","Aberdeen","Hearts|heart of midlothian","Hibernian|hibs","Dundee United","Dundee","Kilmarnock","Motherwell","Dumbarton","Third Lanark"]},{"id":"haaland","q":"Erling Haaland'ın forma giydiği bir kulüp","n":"","a":["Manchester City|man city","Borussia Dortmund|dortmund|bvb","Red Bull Salzburg|salzburg","Molde","Bryne"]},{"id":"muslera","q":"Fernando Muslera'nın forma giydiği bir kulüp","n":"2025'e kadar","a":["Galatasaray|gs","Lazio","Montevideo Wanderers|wanderers","Estudiantes"]},{"id":"wcconmebol","q":"Dünya Kupası'na katılmış bir Güney Amerika ülkesi","n":"","a":["Brezilya|brazil","Arjantin|argentina","Uruguay","Kolombiya|colombia","Şili|chile","Paraguay","Ekvador|ecuador","Peru","Bolivya|bolivia"]},{"id":"buffon","q":"Gianluigi Buffon'un forma giydiği bir kulüp","n":"","a":["Juventus|juve","Parma","PSG|paris saint germain"]},{"id":"lewy","q":"Robert Lewandowski'nin forma giydiği bir kulüp","n":"","a":["Bayern Münih|bayern","Borussia Dortmund|dortmund|bvb","Barcelona|barca","Lech Poznań|lech","Znicz Pruszków|znicz"]},{"id":"uefa","q":"UEFA üyesi bir ülke","n":"","a":["Türkiye|turkey","Almanya|germany","İspanya|spain","İngiltere|england","Fransa|france","İtalya|italy","Portekiz|portugal","Hollanda|netherlands|holland","Belçika|belgium","Yunanistan|greece","Rusya|russia","Ukrayna|ukraine","Hırvatistan|croatia","Sırbistan|serbia","Polonya|poland","İsveç|sweden","Norveç|norway","Danimarka|denmark","İsviçre|switzerland","Avusturya|austria","İskoçya|scotland","Galler|wales","İrlanda|ireland","Kuzey İrlanda|northern ireland","Romanya|romania","Bulgaristan|bulgaria","Macaristan|hungary","Çekya|cek|czech","Slovakya|slovakia","Slovenya|slovenia","Bosna-Hersek|bosna|bosnia","Karadağ|montenegro","Arnavutluk|albania","Kuzey Makedonya|makedonya|macedonia","Kosova|kosovo","Gürcistan|georgia","Ermenistan|armenia","Azerbaycan|azerbaijan","Kazakistan|kazakhstan","İsrail|israel","Kıbrıs|cyprus","Malta","Finlandiya|finland","İzlanda|iceland","Estonya|estonia","Letonya|latvia","Litvanya|lithuania","Belarus|beyaz rusya","Moldova","Lüksemburg|luxembourg","Lihtenştayn|liechtenstein","Andorra","San Marino","Cebelitarık|gibraltar","Faroe Adaları|faroe"]}]</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/peerjs/1.5.4/peerjs.min.js" onerror="var s=document.createElement('script');s.src='https://unpkg.com/peerjs@1.5.4/dist/peerjs.min.js';document.head.appendChild(s)"></script>
+<script>
+{
+// ================= VERİ =================
+const BANK=JSON.parse(document.getElementById('bankData').textContent);
+const BY=Object.fromEntries(BANK.map(p=>[p.id,p]));
+const NICHE=new Set(["afcon", "anelka", "asian", "bar2009", "batistuta", "bdode", "bdoen", "bdofr", "bdoit", "bdonl", "bjkcoach", "bjkpt", "boot", "bra2002", "burak", "confed", "conte", "cruyff", "daum", "ege", "eredivisie", "esp2010", "etoo", "euro24city", "eurocoach", "fbbr", "fbcoach", "fbnl", "ferguson", "fra1998", "fra2018", "ger2014", "gold", "gs2000", "gsbr", "gscoach", "gsfb", "hagi", "hosts", "icardi", "istanbul", "ita2006", "karadeniz", "ligue1", "liv2005", "low", "mancini", "maradona", "melo", "mertens", "mil2005", "milaninter", "mu1999", "muslera", "nations", "playcoach", "plfound", "podolski", "portugal", "quaresma", "realbarca", "scotland", "seriea", "simeone", "terim", "tr2002", "tr2008squad", "trcoach", "trcup", "treng", "trgk", "tritaly", "trspain", "uclcity", "uclcoach", "uelde", "uelen", "uelit", "vangaal", "vnistelrooy", "wc22semi", "wcafrica", "wcball", "wcboot", "wccoach", "wcconcacaf", "wcfinalcity", "wcgoals", "wclost", "wenger"]);
+const isNiche=id=>NICHE.has(id);
+const PREFIX='doksan-tr-',PEERCFG={config:{iceServers:[{urls:'stun:stun.l.google.com:19302'},{urls:'stun:stun1.l.google.com:19302'},{urls:'stun:stun.cloudflare.com:3478'}]}};
+const REVEAL=9000,GRACE=1500;
+const $=i=>document.getElementById(i);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const LS={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}},del(k){try{localStorage.removeItem(k)}catch(e){}}};
+
+// ================= EŞLEŞTİRME =================
+const XMAP={'ı':'i','ø':'o','æ':'ae','œ':'oe','ß':'ss','ł':'l','đ':'d','ð':'d','þ':'th'};
+const normT=s=>String(s).toLocaleLowerCase('tr').replace(/[ıøæœßłđðþ]/g,c=>XMAP[c]).normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
+const norm=s=>normT(s).replace(/ /g,'');
+const canon=a=>a.split('|')[0];
+function osa(a,b){const n=a.length,m=b.length;if(!n)return m;if(!m)return n;const d=[];for(let i=0;i<=n;i++){d[i]=[i];for(let j=1;j<=m;j++)d[i][j]=i?0:j}
+  for(let i=1;i<=n;i++)for(let j=1;j<=m;j++){const c=a[i-1]===b[j-1]?0:1;let v=Math.min(d[i-1][j]+1,d[i][j-1]+1,d[i-1][j-1]+c);if(i>1&&j>1&&a[i-1]===b[j-2]&&a[i-2]===b[j-1])v=Math.min(v,d[i-2][j-2]+1);d[i][j]=v}return d[n][m]}
+const tolOf=len=>len>=9?2:len>=5?1:0;
+const KC={};
+function keysOf(p){
+  if(KC[p.id])return KC[p.id];
+  const cnt={};p.a.forEach((a,i)=>new Set(normT(canon(a)).split(' ')).forEach(t=>{if(t.length>=3)(cnt[t]=cnt[t]||new Set()).add(i)}));
+  const keys=[];
+  p.a.forEach((a,i)=>{
+    a.split('|').forEach(x=>{const n=norm(x);if(n)keys.push({k:n,i});const ts=normT(x).split(' ');if(ts.length>1)keys.push({k:[...ts].sort().join(''),i})});
+    normT(canon(a)).split(' ').forEach(t=>{if(t.length>=4&&cnt[t].size===1)keys.push({k:t,i})});
+  });
+  const amb=new Map();for(const[t,s]of Object.entries(cnt))if(s.size>1)amb.set(t,[...s]);
+  return KC[p.id]={keys,amb};
+}
+let GLOBAL=null;
+function globalKeys(){if(GLOBAL)return GLOBAL;const m=new Map();for(const p of BANK)for(const a of p.a)for(const x of a.split('|')){const n=norm(x);if(n.length>=4&&!m.has(n))m.set(n,canon(a))}return GLOBAL=m}
+// sonuç: {i} | {multi:[...]} | {i:-1, known:'İsim'}
+function resolve(p,raw){
+  const s=norm(raw),st=normT(raw).split(' ').sort().join('');if(!s)return{i:-1};
+  const{keys,amb}=keysOf(p);
+  const exact=new Set(keys.filter(x=>x.k===s||x.k===st).map(x=>x.i));
+  if(exact.size===1)return{i:[...exact][0]};
+  if(amb.has(s))return{multi:amb.get(s)};
+  if(exact.size>1)return{multi:[...exact]};
+  if(globalKeys().has(s))return{i:-1,known:globalKeys().get(s)};
+  const tol=tolOf(s.length);if(!tol)return{i:-1};
+  const best=new Map();
+  for(const{k,i}of keys){if(Math.abs(k.length-s.length)>tol)continue;const d=osa(s,k);if(d<=tol&&(!best.has(i)||d<best.get(i)))best.set(i,d)}
+  // başka bir sorunun cevabı olan gerçek bir isme daha yakınsa, bu soruya zorla eşleştirme
+  const own=new Set(keys.map(x=>x.k));let gd=99,gname=null;
+  for(const[k,nm]of globalKeys()){if(own.has(k)||Math.abs(k.length-s.length)>tol)continue;const d=k===s?0:osa(s,k);if(d<gd){gd=d;gname=nm;if(!d)break}}
+  if(gd===0)return{i:-1,known:gname};
+  if(best.size&&Math.min(...best.values())>gd)return{i:-1,known:gname};
+  if(!best.size){for(const[t,v]of amb){if(Math.abs(t.length-s.length)<=1&&osa(s,t)<=1)return{multi:v}}return{i:-1,known:gd<=tol?gname:null}}
+  const arr=[...best.entries()].sort((a,b)=>a[1]-b[1]);
+  if(arr.length===1||arr[1][1]>arr[0][1])return{i:arr[0][0]};
+  return{multi:arr.filter(x=>x[1]===arr[0][1]).map(x=>x[0])};
+}
+
+// ================= PUANLAMA =================
+// Her cevabın sabit bir puanı var (1–100): listede ne kadar geride (az bilinen) ise o kadar yüksek.
+const TIERS=[{k:'t',name:'BURUN DİBİ',min:0,c:'#4fc3f7',e:'⚽'},{k:'o',name:'DİREKTEN',min:25,c:'#7be07b',e:'🥅'},{k:'s',name:'FÜZE',min:50,c:'#ffd54a',e:'🚀'},{k:'p',name:'PANENKA',min:70,c:'#b39dff',e:'🎩'},{k:'d',name:'DOKSAN!',min:85,c:'#ff5fa2',e:'🎯'}];
+function scoreOf(p,i){const L=p.a.length,q=L>1?i/(L-1):1;const pts=Math.max(5,Math.min(100,Math.round(5+95*Math.pow(q,1.2))));const tier=[...TIERS].reverse().find(t=>pts>=t.min);return{pts,tier,n:Math.max(2,Math.round(1.5*Math.pow(10,pts/38)))}}
+const UNIQ=10;
+const tagHTML=(tier,txt)=>`<span class="tag" style="background:${tier.c};color:#141414">${txt}</span>`;
+
+// ================= SES / TİTREŞİM / EKRAN =================
+let AC=null,muted=LS.get('doksan-mute',false);
+function audio(){if(muted)return null;try{AC=AC||new (window.AudioContext||window.webkitAudioContext)();if(AC.state!=='running')AC.resume();return AC}catch(e){return null}}
+function tone(f,t0,dur,type='square',vol=.07){const a=audio();if(!a)return;const o=a.createOscillator(),g=a.createGain();o.type=type;o.frequency.value=f;g.gain.setValueAtTime(vol,a.currentTime+t0);g.gain.exponentialRampToValueAtTime(.0001,a.currentTime+t0+dur);o.connect(g).connect(a.destination);o.start(a.currentTime+t0);o.stop(a.currentTime+t0+dur+.02)}
+const SFX={tick:()=>tone(1200,0,.05,'square',.04),wrong:()=>{tone(180,0,.18,'sawtooth',.06)},whistle:()=>{tone(2100,0,.12,'sine',.08);tone(2100,.16,.25,'sine',.08)},
+  goal:k=>{const n=TIERS.findIndex(t=>t.k===k)+1;[523,659,784,988,1319].slice(0,n+1).forEach((f,j)=>tone(f,j*.08,.16,'triangle',.08))},end:()=>[392,523,659,784].forEach((f,j)=>tone(f,j*.12,.3,'triangle',.08))};
+const buzz=ms=>{try{navigator.vibrate&&navigator.vibrate(ms)}catch(e){}};
+document.addEventListener('pointerdown',()=>audio(),{once:true});
+$('mute').textContent=muted?'🔇':'🔊';
+$('mute').onclick=()=>{muted=!muted;LS.set('doksan-mute',muted);$('mute').textContent=muted?'🔇':'🔊'};
+let wakeLock=null,wantWake=false;
+async function wake(on){wantWake=on;try{if(on&&!wakeLock&&navigator.wakeLock){wakeLock=await navigator.wakeLock.request('screen');wakeLock.addEventListener('release',()=>wakeLock=null)}if(!on&&wakeLock){await wakeLock.release();wakeLock=null}}catch(e){}}
+function flash(t,c){const f=$('flash');f.innerHTML=`<span style="color:${c}">${esc(t)}</span>`;clearTimeout(flash.h);flash.h=setTimeout(()=>f.innerHTML='',950)}
+function toast(t){const e=$('toast');e.textContent=t;e.style.opacity=1;clearTimeout(toast.h);toast.h=setTimeout(()=>e.style.opacity=0,2600)}
+function show(id){for(const s of['sEnter','sLobby','sQ','sR'])$(s).classList.toggle('hide',s!==id);$('foot').classList.toggle('hide',id!=='sEnter');window.scrollTo(0,0)}
+
+// ================= KİMLİK / GÜNLÜK =================
+let PID=LS.get('doksan-pid',null);if(!PID){PID='p'+Math.random().toString(36).slice(2,10);LS.set('doksan-pid',PID)}
+$('nick').value=LS.get('doksan-nick','');
+const pad=n=>String(n).padStart(2,'0');
+const today=()=>{const d=new Date();return`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`};
+const dayNo=ds=>{const[y,m,d]=ds.split('-').map(Number);return Math.round((Date.UTC(y,m-1,d)-Date.UTC(2026,11,18))/864e5)+1};
+function hash(s){let h=2166136261;for(const c of s){h^=c.charCodeAt(0);h=Math.imul(h,16777619)}return h>>>0}
+function dailySet(ds){return BANK.filter(p=>!isNiche(p.id)).map(p=>[hash(ds+'#'+p.id),p.id]).sort((a,b)=>a[0]-b[0]).slice(0,7).map(x=>x[1])}
+function dailyRecs(){return LS.get('doksan-daily',{})}
+function streak(){const r=dailyRecs();let s=0;const d=new Date();if(!r[today()])d.setDate(d.getDate()-1);for(;;){const k=`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;if(r[k]){s++;d.setDate(d.getDate()-1)}else break}return s}
+function shareText(kind,info){
+  const grid=info.hist.map(h=>h.ok?(TIERS.find(t=>t.k===h.k)?.e||'⚽')+(h.s?'⚡':''):'❌').join('');
+  const url=location.protocol.startsWith('http')?location.origin+location.pathname:'';
+  return kind==='daily'?`DOKSAN · Günlük #${info.no} · ${info.score} puan\n${grid}${url?'\n'+url:''}`:`DOKSAN · Canlı maç · ${info.rank}. oldum · ${info.score} puan\n${grid}`;
+}
+async function doShare(text){try{if(navigator.share){await navigator.share({text});return}}catch(e){if(e&&e.name==='AbortError')return}
+  try{await navigator.clipboard.writeText(text);toast('Sonuç panoya kopyalandı')}catch(e){prompt0(text)}}
+function prompt0(t){toast(t.split('\n')[0])}
+function renderEnter(){
+  const r=dailyRecs()[today()],s=streak(),all=Object.values(dailyRecs());
+  $('btnDaily').classList.toggle('hide',!!r);$('dailyDoneRow').classList.toggle('hide',!r);
+  $('dailySub').textContent=r?`Bugün ${r.goals} gol, ${r.score} puan. Yeni sorular gece yarısı.`:`Günlük #${dayNo(today())} · herkese aynı 7 soru · tek hakkın var.`;
+  $('streakLine').textContent=all.length?`Seri: ${s} gün · En iyi günün: ${Math.max(...all.map(x=>x.score))} puan · Oynanan: ${all.length}`:'';
+  const h=LS.get('doksan-host',null);
+  const ok=!!(h&&h.H&&Date.now()-h.saved<3*3600e3);
+  $('btnResume').classList.toggle('hide',!ok);if(ok)$('btnResume').textContent=`ODAYA GERİ DÖN (${h.code})`;
+}
+$('legend').innerHTML=TIERS.map((t,j)=>`<div><i style="background:${t.c}"></i><div style="margin-top:4px">${t.name.replace('!','')}</div><div class="muted" style="font-size:11px">${t.min||1}${j<4?'–'+(TIERS[j+1].min-1):'–100'}</div></div>`).join('');
+
+// ================= OYUN DURUMU =================
+let peer=null,isHost=false,code='',V=null,localDeadline=0,tick=null,myLocal=null,pending=null,qShownAt=0,lastTickSec=-1,hist=[],hostConn=null,leaving=false;
+let H=null,conns={},peerToPid={},revealTimer=null,qTimer=null,hb=null,lastSeen={};
+
+// ---------- HOST ----------
+function newCode(){const A='ABCDEFGHJKLMNPRSTUVYZ23456789';return Array.from({length:5},()=>A[Math.floor(Math.random()*A.length)]).join('')}
+function hostInit(mode){H={mode,phase:'lobby',list:[],qi:0,players:{},ans:{},deadline:0,qStart:0,rows:null,set:{n:7,dur:25,diff:'mix'},banned:[],hostPid:PID}}
+function cleanName(n,pid){n=String(n||'').trim().slice(0,16)||'Oyuncu';const taken=Object.entries(H.players).filter(([k,p])=>k!==pid&&p.online).map(([,p])=>p.name);let x=n,k=2;while(taken.includes(x))x=n+' '+k++;return x}
+function addPlayer(pid,name){const p=H.players[pid];if(p){p.online=true;p.name=cleanName(name,pid)}else H.players[pid]={name:cleanName(name,pid),score:0,goals:0,ms:0,online:true,superUsed:false,delta:0}}
+function ranking(){return Object.entries(H.players).sort((a,b)=>b[1].score-a[1].score||b[1].goals-a[1].goals||a[1].ms-b[1].ms).map(([k])=>k)}
+function viewFor(){
+  const players=Object.entries(H.players).map(([id,p])=>({id,name:p.name,score:p.score,goals:p.goals,ms:p.ms,online:p.online,answered:!!H.ans[id],delta:p.delta||0,su:p.superUsed}));
+  return{mode:H.mode,phase:H.phase,code,qi:H.qi,total:H.list.length,pid:H.list[H.qi]||null,remaining:Math.max(0,H.deadline-Date.now()),dur:H.set.dur*1000,set:H.set,players,rows:H.phase!=='q'?H.rows:null,host:H.hostPid};
+}
+let saveT=0;
+function persist(){if(H.mode!=='room'||H.phase==='end')return;const now=Date.now();if(now-saveT<400)return;saveT=now;LS.set('doksan-host',{code,saved:now,H})}
+function broadcast(){const v=viewFor();for(const c of Object.values(conns))if(c&&c.open)try{c.send({type:'state',v})}catch(e){}persist();onState(v)}
+function hostMsg(conn,m){
+  if(!m||typeof m!=='object')return;
+  const pid=String(m.pid||peerToPid[conn.peer]||'').slice(0,20);if(!pid)return;
+  lastSeen[pid]=Date.now();
+  if(m.type==='pong')return;
+  if(m.type==='join'){
+    if(H.banned.includes(pid)){try{conn.send({type:'kicked'})}catch(e){}setTimeout(()=>conn.close(),300);return}
+    if(Object.keys(H.players).length>=30&&!H.players[pid]){try{conn.send({type:'full'})}catch(e){}return}
+    if(conns[pid]&&conns[pid]!==conn)try{conns[pid].close()}catch(e){}
+    conns[pid]=conn;peerToPid[conn.peer]=pid;addPlayer(pid,m.name);broadcast();return}
+  if(m.type==='ans')hostAnswer(pid,m);
+}
+function hostAnswer(pid,m){
+  const p=H.players[pid];if(!p||H.phase!=='q'||m.qi!==H.qi||H.ans[pid])return;
+  if(Date.now()>H.deadline+GRACE)return;
+  const q=BY[H.list[H.qi]];let i=-2;
+  if(Number.isInteger(m.i)&&m.i>=0&&m.i<q.a.length)i=m.i;
+  const s=!!m.s&&i>=0&&!p.superUsed;if(s)p.superUsed=true;
+  const ms=Math.max(0,Math.min(H.set.dur*1000,Number(m.ms)||H.set.dur*1000));
+  H.ans[pid]={i,s,ms};
+  const online=Object.keys(H.players).filter(k=>H.players[k].online);
+  if(online.every(k=>H.ans[k]))hostEndQ();else broadcast();
+}
+function pickList(n,diff){
+  let pool=BANK.map(p=>p.id);if(diff==='normal')pool=pool.filter(id=>!isNiche(id));if(diff==='nis')pool=pool.filter(isNiche);
+  const recent=LS.get('doksan-recent',[]);const fresh=pool.filter(id=>!recent.includes(id));const src=fresh.length>=n?fresh:pool;
+  const list=src.sort(()=>Math.random()-.5).slice(0,n);LS.set('doksan-recent',[...list,...recent].slice(0,Math.floor(BANK.length*.7)));return list;
+}
+function hostStart(){
+  H.set={n:+$('qCount').value,dur:+$('qDur').value,diff:$('qDiff').value};
+  for(const p of Object.values(H.players)){p.score=0;p.goals=0;p.ms=0;p.superUsed=false;p.delta=0}
+  H.list=pickList(H.set.n,H.set.diff);H.qi=-1;hostNextQ();
+}
+function hostNextQ(){
+  clearTimeout(revealTimer);
+  if(H.qi>=H.list.length-1){H.phase='end';broadcast();if(H.mode==='room')LS.del('doksan-host');return}
+  H.qi++;H.phase='q';H.ans={};H.rows=null;H.qStart=Date.now();H.deadline=H.qStart+H.set.dur*1000;
+  clearTimeout(qTimer);qTimer=setTimeout(hostEndQ,H.set.dur*1000+GRACE);broadcast();
+}
+function hostEndQ(){
+  if(H.phase!=='q')return;clearTimeout(qTimer);
+  const q=BY[H.list[H.qi]],before=ranking(),ids=Object.keys(H.players).filter(k=>H.players[k].online||H.ans[k]);
+  const correct=ids.map(k=>H.ans[k]).filter(a=>a&&a.i>=0),rows=[];
+  for(const id of ids){
+    const a=H.ans[id],p=H.players[id];let r=null,pts=0,uniq=false;
+    if(a&&a.i>=0){r=scoreOf(q,a.i);uniq=ids.length>1&&correct.filter(x=>x.i===a.i).length===1;pts=r.pts*(a.s?2:1)+(uniq?UNIQ:0);p.goals++;p.score+=pts}
+    p.ms+=a?a.ms:H.set.dur*1000;
+    rows.push({id,name:p.name,i:a?a.i:-2,ok:!!r,pts,base:r?r.pts:0,n:r?r.n:0,tier:r&&{k:r.tier.k,name:r.tier.name,c:r.tier.c},s:!!(a&&a.s),uniq});
+  }
+  const after=ranking();for(const k of Object.keys(H.players))H.players[k].delta=before.indexOf(k)-after.indexOf(k);
+  rows.sort((x,y)=>y.pts-x.pts);H.rows=rows;H.phase='reveal';broadcast();
+  if(H.mode==='daily')revealTimer=setTimeout(hostNextQ,4500);else revealTimer=setTimeout(hostNextQ,REVEAL);
+}
+function heartbeat(){
+  clearInterval(hb);hb=setInterval(()=>{
+    const now=Date.now();let changed=false;
+    for(const[pid,c]of Object.entries(conns)){if(c&&c.open)try{c.send({type:'ping'})}catch(e){}
+      if(now-(lastSeen[pid]||now)>8000&&H.players[pid]?.online){H.players[pid].online=false;changed=true;try{c.close()}catch(e){}delete conns[pid]}}
+    if(changed){if(H.phase==='q'){const on=Object.keys(H.players).filter(k=>H.players[k].online);if(on.length&&on.every(k=>H.ans[k])){hostEndQ();return}}broadcast()}
+  },2000);
+}
+function hostPeer(resumeCode,tries=0){
+  if(!window.Peer){toast('Bağlantı kütüphanesi yüklenemedi, sayfayı yenile');lockEnter(false);return}
+  code=resumeCode||newCode();$('net').textContent=resumeCode?'Oda geri açılıyor…':'Oda kuruluyor…';
+  peer=new Peer(PREFIX+code,PEERCFG);
+  peer.on('open',()=>{isHost=true;$('net').textContent='Oda sahibi · bağlı';heartbeat();wake(true);
+    if(H.phase==='q')hostEndQ();else if(H.phase==='reveal'){revealTimer=setTimeout(hostNextQ,REVEAL);broadcast()}else broadcast()});
+  peer.on('connection',c=>{c.on('data',m=>hostMsg(c,m));c.on('close',()=>{const pid=peerToPid[c.peer];if(pid&&conns[pid]===c){delete conns[pid];if(H.players[pid]){H.players[pid].online=false;broadcast()}}})});
+  peer.on('error',e=>{
+    if(e.type==='unavailable-id'){try{peer.destroy()}catch(x){}
+      if(resumeCode&&tries<12){$('net').textContent=`Oda kodu serbest kalınca açılacak… (${tries+1})`;setTimeout(()=>hostPeer(resumeCode,tries+1),2500);return}
+      if(!resumeCode){hostPeer(null);return}
+      toast('Bu kodla oda açılamadı');resetToEnter();return}
+    if(e.type==='network'||e.type==='server-error'||e.type==='socket-error'){$('net').textContent='Sunucuya ulaşılamıyor, yeniden deneniyor…';setTimeout(()=>{try{peer.reconnect()}catch(x){}},2500);return}
+  });
+  peer.on('disconnected',()=>{if(leaving)return;$('net').textContent='Sunucu bağlantısı koptu, yeniden bağlanıyor…';setTimeout(()=>{try{peer.reconnect()}catch(x){}},1500)});
+}
+function startHost(){const nick=getNick();if(!nick)return;lockEnter(true);hostInit('room');addPlayer(PID,nick);hostPeer(null)}
+function resumeHost(){const s=LS.get('doksan-host',null);if(!s){renderEnter();return}const nick=getNick();if(!nick)return;lockEnter(true);H=s.H;H.hostPid=PID;
+  for(const p of Object.values(H.players))p.online=false;addPlayer(PID,nick);hostPeer(s.code)}
+function startDaily(){
+  const ds=today();if(dailyRecs()[ds]){renderEnter();return}
+  hostInit('daily');H.set={n:7,dur:25,diff:'normal'};addPlayer(PID,LS.get('doksan-nick','')||'Sen');isHost=true;code='';hist=[];
+  H.list=dailySet(ds);H.qi=-1;wake(true);hostNextQ();
+}
+// ---------- İSTEMCİ ----------
+let myNick='',reconnectTries=0,lastHostMsg=0,watch=null,rcT=null,resendPending=false;
+function startJoin(){
+  const nick=getNick();if(!nick)return;const c=$('codeIn').value.toUpperCase().replace(/[^A-Z0-9]/g,'');
+  if(c.length!==5){toast('5 haneli oda kodunu yaz');$('codeIn').focus();return}
+  if(!window.Peer){toast('Bağlantı kütüphanesi yüklenemedi, sayfayı yenile');return}
+  code=c;lockEnter(true);$('net').textContent='Odaya bağlanılıyor…';hist=[];
+  peer=new Peer(PEERCFG);
+  peer.on('open',()=>connectHost());
+  peer.on('error',e=>{if(e.type==='peer-unavailable'){if(!V){toast('Bu kodla açık oda yok. Kodu kontrol et.');resetToEnter()}else scheduleReconnect();return}
+    if(e.type==='network'||e.type==='server-error'||e.type==='socket-error'){scheduleReconnect();return}});
+  peer.on('disconnected',()=>{if(!leaving)setTimeout(()=>{try{peer.reconnect()}catch(x){}},1500)});
+}
+function connectHost(){
+  const c=peer.connect(PREFIX+code,{reliable:true});hostConn=c;
+  const to=setTimeout(()=>{if(hostConn===c&&!c.open){if(!V){toast('Oda bulunamadı.');resetToEnter()}else scheduleReconnect()}},10000);
+  c.on('open',()=>{clearTimeout(to);reconnectTries=0;lastHostMsg=Date.now();c.send({type:'join',pid:PID,name:myNick||'Oyuncu'});resendPending=true;$('net').textContent='Bağlı';$('overlay').classList.add('hide');watchHost()});
+  c.on('data',m=>{if(hostConn!==c)return;lastHostMsg=Date.now();
+    if(m?.type==='ping'){try{c.send({type:'pong',pid:PID})}catch(e){}return}
+    if(m?.type==='state')onState(m.v);else if(m?.type==='full'){toast('Oda dolu');resetToEnter()}else if(m?.type==='kicked'){toast('Oda sahibi seni odadan çıkardı');resetToEnter()}});
+  c.on('close',()=>{if(hostConn===c&&!leaving)scheduleReconnect()});
+}
+function watchHost(){clearInterval(watch);watch=setInterval(()=>{if(!leaving&&hostConn&&Date.now()-lastHostMsg>8000){try{hostConn.close()}catch(e){}scheduleReconnect()}},2000)}
+function scheduleReconnect(){
+  if(leaving||rcT)return;clearInterval(watch);hostConn=null;reconnectTries++;
+  if(reconnectTries>15){$('ovTxt').textContent='Oda sahibine ulaşılamıyor. Oda kapanmış olabilir.';return}
+  $('overlay').classList.remove('hide');$('ovTxt').textContent=`Yeniden bağlanılıyor… (${reconnectTries})`;
+  rcT=setTimeout(()=>{rcT=null;if(leaving)return;if(!peer||peer.destroyed){peer=new Peer(PEERCFG);peer.on('open',()=>connectHost());peer.on('error',()=>scheduleReconnect());return}
+    if(peer.disconnected){try{peer.reconnect()}catch(e){}setTimeout(()=>{if(!leaving)connectHost()},1200)}else connectHost()},Math.min(1000*reconnectTries,5000));
+}
+function sendAns(i,s){
+  const m={type:'ans',pid:PID,qi:V.qi,i,s,ms:Math.round(performance.now()-qShownAt)};
+  if(isHost)hostAnswer(PID,m);else if(hostConn?.open)hostConn.send(m);
+}
+function getNick(){const n=$('nick').value.trim();if(!n){toast('Önce takma adını yaz');$('nick').focus();return null}LS.set('doksan-nick',n);myNick=n;return n}
+function resetToEnter(){leaving=true;try{peer&&peer.destroy()}catch(e){}peer=null;hostConn=null;isHost=false;V=null;H=null;conns={};peerToPid={};
+  clearInterval(tick);clearInterval(hb);clearInterval(watch);clearTimeout(revealTimer);clearTimeout(qTimer);wake(false);lockEnter(false);
+  $('overlay').classList.add('hide');$('net').textContent='Hazır';show('sEnter');renderEnter();setTimeout(()=>leaving=false,50)}
+function lockEnter(b){$('btnCreate').disabled=$('btnJoin').disabled=$('btnResume').disabled=b}
+
+// ================= ÇİZİM =================
+function onState(v){
+  const prev=V;V=v;
+  if(v.phase==='q'&&(!prev||prev.phase!=='q'||prev.qi!==v.qi)){
+    localDeadline=Date.now()+v.remaining;qShownAt=performance.now()-(v.dur-v.remaining);myLocal=null;pending=null;lastTickSec=-1;
+    $('choices').classList.add('hide');$('wrong').textContent='';$('ans').value='';$('superBtn').setAttribute('aria-pressed','false');SFX.whistle();
+  }
+  if(resendPending&&v.phase==='q'&&myLocal&&!isHost&&!v.players.find(p=>p.id===PID)?.answered){resendPending=false;sendAns(myLocal.i,myLocal.s||false)}else if(v.phase!=='q')resendPending=false;
+  if(v.phase==='reveal'&&prev?.phase==='q'){const r=(v.rows||[]).find(x=>x.id===PID);hist[v.qi]={ok:!!r?.ok,k:r?.tier?.k,s:!!r?.s,pts:r?.pts||0};if(v.mode==='daily')saveDaily()}
+  if(v.phase==='end'&&prev?.phase!=='end'){SFX.end();if(v.mode==='daily')saveDaily()}
+  if(v.phase==='lobby'&&prev&&prev.phase!=='lobby')hist=[];
+  render();
+}
+const me=()=>V?.players.find(p=>p.id===PID);
+function saveDaily(){const m=me();const r=dailyRecs();r[today()]={score:m.score,goals:m.goals,hist:hist.map(h=>h||{ok:false})};LS.set('doksan-daily',r)}
+function boardHTML(){
+  return [...V.players].sort((a,b)=>b.score-a.score||b.goals-a.goals||a.ms-b.ms).map((p,i)=>`<tr class="${p.id===PID?'me':''}"><td>${i+1}</td><td>${esc(p.name)}${p.delta>0?` <span class="up">▲${p.delta}</span>`:p.delta<0?` <span class="down">▼${-p.delta}</span>`:''}${p.online?'':' <span class="muted">(çıktı)</span>'}</td><td class="n">${p.goals}</td><td class="n">${p.score}</td></tr>`).join('');
+}
+function render(){
+  clearInterval(tick);if(!V)return;
+  const solo=V.mode==='daily',host=isHost&&!solo;
+  $('hostWarn').classList.toggle('hide',!host);$('hostWarn2').classList.toggle('hide',!host);
+  if(V.phase==='lobby'){
+    show('sLobby');$('codeOut').textContent=V.code;
+    $('lobbyPlayers').innerHTML=V.players.filter(p=>p.online).map(p=>`<span class="${p.id===PID?'ok':''}">${esc(p.name)}${p.id===V.host?' ★':''}${isHost&&p.id!==PID?` <button data-k="${esc(p.id)}" aria-label="Çıkar">✕</button>`:''}</span>`).join('');
+    $('lobbyPlayers').querySelectorAll('button[data-k]').forEach(b=>b.onclick=()=>kick(b.dataset.k));
+    $('hostCtl').classList.toggle('hide',!isHost);
+    $('lobbyHint').textContent=isHost?'Kodu ya da linki arkadaşlarına gönder. Herkes gelince maçı başlat.':'Oda sahibinin maçı başlatmasını bekle.';
+    $('setLine').textContent=isHost?'':`Son ayar: ${V.set.n} soru · ${V.set.dur} sn · ${({mix:'Karışık',normal:'Normal',nis:'Niş'})[V.set.diff]}`;
+    return;
+  }
+  if(V.phase==='q'){
+    show('sQ');const q=BY[V.pid],m=me();
+    $('qNo').textContent=solo?`GÜNLÜK #${dayNo(today())} · SORU ${V.qi+1} / ${V.total}`:`SORU ${V.qi+1} / ${V.total}${isNiche(V.pid)?' · NİŞ':''}`;
+    $('myPts').textContent=(m?.score||0)+' puan';
+    $('prompt').textContent=q.q;$('note').textContent=q.n?`(${q.n})`:'';
+    const answered=!!m?.answered||!!myLocal;
+    $('ansForm').querySelectorAll('input,button').forEach(e=>e.disabled=answered);
+    if(!answered&&m?.su)$('superBtn').disabled=true;
+    if(myLocal&&myLocal.i>=0){const r=scoreOf(q,myLocal.i);$('mine').innerHTML=`${esc(canon(q.a[myLocal.i]))} ✓ `+tagHTML(r.tier,`${r.tier.name} +${r.pts*(myLocal.s?2:1)}${myLocal.s?' ×2':''}`)+` <span class="muted">1/${r.n}</span>`}
+    else $('mine').textContent=myLocal?'Pas geçtin.':'';
+    $('qPlayersLbl').classList.toggle('hide',solo);$('qPlayers').classList.toggle('hide',solo);
+    $('qPlayers').innerHTML=V.players.filter(p=>p.online).map(p=>`<span class="${p.answered?'ok':''}">${esc(p.name)}${p.answered?' ✓':''}</span>`).join('');
+    const upd=()=>{const left=localDeadline-Date.now(),sec=Math.ceil(left/1000);$('bar').style.width=Math.max(0,left/V.dur*100)+'%';$('bar').classList.toggle('low',left<6000);
+      if(left<6000&&left>0&&sec!==lastTickSec&&!myLocal){lastTickSec=sec;SFX.tick()}
+      if(left<=0&&!myLocal&&!m?.answered)shot('')};
+    upd();tick=setInterval(upd,100);
+    if(!answered&&document.activeElement!==$('ans')&&!pending)setTimeout(()=>$('ans').focus({preventScroll:true}),30);
+    return;
+  }
+  show('sR');
+  const end=V.phase==='end',q=BY[V.pid];
+  $('rNo').textContent=end?(solo?`GÜNLÜK #${dayNo(today())} · MAÇ SONU`:'MAÇ SONU'):`SORU ${V.qi+1} / ${V.total} · SONUÇ`;
+  $('rPrompt').textContent=end?(solo?'Bugünün maçı bitti':'Final sıralaması'):q.q;
+  const m=me(),rank=[...V.players].sort((a,b)=>b.score-a.score||b.goals-a.goals||a.ms-b.ms).findIndex(p=>p.id===PID)+1;
+  $('rEnd').classList.toggle('hide',!end);
+  if(end){$('rEndBig').textContent=`${m?.score||0} PUAN`;$('rEndGrid').textContent=hist.map(h=>h&&h.ok?(TIERS.find(t=>t.k===h.k)?.e||'⚽')+(h.s?'⚡':''):'❌').join(' ');
+    $('rEndSub').textContent=solo?`${m?.goals||0} gol · Seri: ${streak()} gün`:`${rank}. sıradasın · ${m?.goals||0} gol`}
+  $('rRows').innerHTML=end?'':(V.rows||[]).filter(r=>!solo||r.id===PID).map(r=>{
+    const tag=r.ok?tagHTML(r.tier,`${r.tier.name} +${r.base*(r.s?2:1)}${r.s?' ×2':''}`)+(r.uniq?`<span class="bonus">TEK SEN +${UNIQ}</span>`:'')+` <span class="muted">1/${r.n}</span>`:`<span class="tag x">PAS</span>`;
+    return`<div class="ans"><span><b>${esc(r.name)}</b>: ${esc(r.ok?canon(q.a[r.i]):'—')}</span><span>${tag}</span></div>`}).join('')
+    +(end?'':`<details><summary>Tüm geçerli cevaplar (az bilinene doğru)</summary>${q.a.map((x,i)=>`${esc(canon(x))} <span style="color:${scoreOf(q,i).tier.c}">●</span>`).join(' · ')}</details>`);
+  $('boardTitle').classList.toggle('hide',solo);$('boardTbl').classList.toggle('hide',solo);
+  $('board').innerHTML=boardHTML();
+  $('btnNext').classList.toggle('hide',!isHost||end);$('btnNext').textContent=V.qi>=V.total-1?'MAÇ SONUCU':'SONRAKİ SORU';
+  $('btnAgain').classList.toggle('hide',!(isHost&&end&&!solo));
+  $('btnShare').classList.toggle('hide',!end);$('btnHome').classList.toggle('hide',!end);
+  $('rHint').textContent=end?(solo?'Yarın yeni 7 soru. Seriyi bozma!':isHost?'Aynı odayla yeni maç başlatabilirsin.':'Oda sahibi yeni maç başlatabilir.'):'Sonraki soru birkaç saniye içinde geliyor.';
+}
+function shot(t){
+  if(!V||V.phase!=='q'||myLocal)return;
+  const q=BY[V.pid],sup=$('superBtn').getAttribute('aria-pressed')==='true';
+  if(!t){myLocal={i:-2};pending=null;sendAns(-2,false);render();return}
+  const r=resolve(q,t);
+  if(r.i>=0){commit(r.i,sup);return}
+  if(r.multi){pending=r.multi;$('choices').innerHTML='<div class="muted" style="width:100%;flex-basis:100%">Hangisini kastettin?</div>'+r.multi.map(i=>`<button type="button" class="ghost" data-i="${i}">${esc(canon(q.a[i]))}</button>`).join('');
+    $('choices').classList.remove('hide');$('choices').querySelectorAll('button').forEach(b=>b.onclick=()=>commit(+b.dataset.i,$('superBtn').getAttribute('aria-pressed')==='true'));return}
+  $('wrong').textContent=r.known?`${r.known} bu soruya uymuyor. Tekrar dene!`:`“${t}” tanınmadı ya da bu soruya uymuyor. Yazımı kontrol et, tekrar dene!`;$('ans').value='';SFX.wrong();buzz(80);
+  $('ans').classList.remove('shake');void $('ans').offsetWidth;$('ans').classList.add('shake');$('ans').focus({preventScroll:true});
+}
+function commit(i,s){if(myLocal)return;pending=null;$('choices').classList.add('hide');$('wrong').textContent='';myLocal={i,s};sendAns(i,s);
+  const r=scoreOf(BY[V.pid],i);flash(r.tier.name,r.tier.c);SFX.goal(r.tier.k);buzz(r.tier.k==='d'?[60,40,120]:40);render()}
+function kick(pid){if(!isHost||!H.players[pid])return;H.banned.push(pid);const c=conns[pid];if(c){try{c.send({type:'kicked'})}catch(e){}setTimeout(()=>{try{c.close()}catch(e){}},300)}delete conns[pid];delete H.players[pid];broadcast()}
+
+// ================= OLAYLAR =================
+$('btnDaily').onclick=startDaily;
+$('btnCreate').onclick=startHost;
+$('btnResume').onclick=resumeHost;
+$('btnJoin').onclick=startJoin;
+$('codeIn').addEventListener('keydown',e=>{if(e.key==='Enter')startJoin()});
+$('btnStart').onclick=()=>{if(isHost)hostStart()};
+$('btnNext').onclick=()=>{if(isHost)hostNextQ()};
+$('btnAgain').onclick=()=>{if(isHost){H.phase='lobby';H.list=[];H.qi=0;H.rows=null;for(const p of Object.values(H.players)){p.score=0;p.goals=0;p.ms=0;p.superUsed=false;p.delta=0}broadcast()}};
+$('btnHome').onclick=resetToEnter;$('ovQuit').onclick=resetToEnter;
+$('btnShare').onclick=()=>{const m=me();const rank=[...V.players].sort((a,b)=>b.score-a.score||b.goals-a.goals||a.ms-b.ms).findIndex(p=>p.id===PID)+1;
+  doShare(shareText(V.mode==='daily'?'daily':'room',{no:dayNo(today()),score:m.score,rank,hist:hist.map(h=>h||{ok:false})}))};
+$('btnDailyShare').onclick=()=>{const r=dailyRecs()[today()];if(r)doShare(shareText('daily',{no:dayNo(today()),score:r.score,hist:r.hist}))};
+$('ansForm').onsubmit=e=>{e.preventDefault();const t=$('ans').value.trim();if(t)shot(t)};
+$('skip').onclick=()=>shot('');
+$('superBtn').onclick=()=>{const b=$('superBtn');b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true');$('ans').focus({preventScroll:true})};
+$('btnInvite').onclick=async()=>{
+  const base=location.protocol.startsWith('http')?location.origin+location.pathname:'';
+  const url=base?`${base}?oda=${code}`:'';const text=`Doksan'da maç var! Oda kodu: ${code}`;
+  try{if(navigator.share){await navigator.share(url?{text,url}:{text});return}}catch(e){if(e&&e.name==='AbortError')return}
+  try{await navigator.clipboard.writeText(url?text+'\n'+url:text);toast('Davet panoya kopyalandı')}catch(e){toast(text)}
+};
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'){if(wantWake)wake(true);if(AC&&AC.state!=='running')try{AC.resume()}catch(e){}
+  if(peer&&peer.disconnected&&!leaving)try{peer.reconnect()}catch(e){}}});
+window.addEventListener('beforeunload',e=>{if(isHost&&H&&H.mode==='room'&&Object.keys(conns).length){e.preventDefault();e.returnValue=''}});
+// davet linkiyle gelindiyse
+const urlCode=(new URLSearchParams(location.search).get('oda')||'').toUpperCase().replace(/[^A-Z0-9]/g,'').slice(0,5);
+if(urlCode){$('codeIn').value=urlCode;$('btnJoin').className='cta';$('btnCreate').className='ghost';$('joinPanel').prepend(Object.assign(document.createElement('div'),{className:'banner',textContent:`${urlCode} odasına davet edildin: adını yaz ve “Odaya katıl”a bas.`}));
+  if(!$('nick').value)setTimeout(()=>$('nick').focus(),200)}
+renderEnter();
+}
+</script>
+</body>
+</html>
