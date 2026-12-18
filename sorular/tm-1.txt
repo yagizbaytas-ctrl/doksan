@@ -1,0 +1,1004 @@
+# Doksan · Transfermarkt veri setinden üretilen sorular (dcaribou/transfermarkt-datasets)
+# Puan: piyasa değeri × Süper Lig maç sayısı × soruya katkı → log ölçek. Elle düzeltilebilir.
+
+## tm-der-141-36 | Galatasaray–Fenerbahçe maçında gol atmış bir futbolcu | 2012–2026
+Mauro Icardi = 29
+Wesley Sneijder = 33
+Lucas Torreira = 34
+Victor Osimhen = 40
+Kerem Aktürkoğlu = 42
+Robin van Persie = 46
+Barış Alper Yılmaz = 48
+Leroy Sané = 50
+Dries Mertens = 51
+Burak Yılmaz = 52
+Selçuk İnan = 54
+Edin Dzeko = 55
+Radamel Falcao = 55
+Çağlar Söyüncü = 55
+Emre Belözoğlu = 57
+Mesut Özil = 57
+Souza = 57
+Henry Onyekuru = 57
+Dirk Kuyt = 58
+Alper Potuk = 58
+Diego = 60
+Nicolò Zaniolo = 60
+Gabriel Sara = 60
+Olcan Adin = 61
+Ryan Donk = 61
+Hasan Ali Kaldırım = 61
+Pierre Webó = 67
+Eljif Elmas = 67
+Miguel Crespo = 67
+Sérgio Oliveira = 68
+Mathieu Valbuena = 70
+Miha Zajc = 75
+Jhon Durán = 75
+Mostafa Mohamed = 77
+Cristian = 78
+Serdar Dursun = 78
+Max Kruse = 84
+Martin Linnes = 84
+Jailson = 84
+
+## tm-der-141-114 | Galatasaray–Beşiktaş maçında gol atmış bir futbolcu | 2012–2026
+Mauro Icardi = 22
+Victor Osimhen = 37
+Cenk Tosun = 38
+Wesley Sneijder = 41
+Lucas Torreira = 44
+Kerem Aktürkoğlu = 46
+Davinson Sánchez = 48
+Selçuk İnan = 51
+Ryan Babel = 55
+Burak Yılmaz = 56
+Talisca = 56
+Arda Turan = 57
+Gedson Fernandes = 57
+Didier Drogba = 58
+Mario Gómez = 58
+Radamel Falcao = 59
+Gökhan Töre = 60
+Souza = 61
+Vincent Aboubakar = 61
+Alex Oxlade-Chamberlain = 63
+Amir Hadziahmetovic = 64
+Felipe Melo = 65
+İlkay Gündoğan = 65
+Rafa Silva = 65
+Cyle Larin = 65
+Umut Bulut = 66
+Fernando = 66
+Rachid Ghezzal = 66
+Adem Ljajic = 67
+Henry Onyekuru = 67
+Yasin Öztekin = 69
+Garry Rodrigues = 69
+Tammy Abraham = 69
+Álvaro Negredo = 70
+Eren Derdiyok = 70
+Ernest Muci = 72
+Filip Holosko = 74
+Tomas Sivok = 74
+Emre Çolak = 74
+Bruma = 74
+Georges-Kevin N'Koudou = 75
+Dusko Tosic = 78
+Alexandru Cicâldău = 78
+Albert Riera = 79
+Rıdvan Yılmaz = 80
+Marcelo = 82
+Umut Nayir = 84
+Romain Saïss = 88
+Johan Elmander = 90
+
+## tm-der-36-114 | Fenerbahçe–Beşiktaş maçında gol atmış bir futbolcu | 2012–2026
+Cenk Tosun = 36
+Moussa Sow = 39
+Gökhan Gönül = 41
+Ozan Tufan = 43
+Vincent Aboubakar = 46
+Ricardo Quaresma = 47
+Ryan Babel = 47
+İrfan Can Kahveci = 47
+Burak Yılmaz = 48
+Michy Batshuayi = 50
+Kerem Aktürkoğlu = 50
+Olcay Şahan = 53
+Domagoj Vida = 53
+Souza = 53
+Robin van Persie = 54
+Alex Oxlade-Chamberlain = 55
+Marco Asensio = 55
+Mario Gómez = 56
+Gedson Fernandes = 56
+Edin Dzeko = 57
+Nani = 58
+Mesut Özil = 59
+Dirk Kuyt = 60
+Dušan Tadić = 60
+Vedat Muriqi = 60
+Papiss Cissé = 61
+Emmanuel Emenike = 61
+Sebastian Szymanski = 61
+Hasan Ali Kaldırım = 63
+Rachid Ghezzal = 64
+İsmail Yüksek = 64
+Necip Uysal = 65
+Enner Valencia = 69
+Atiba Hutchinson = 70
+Volkan Şen = 70
+Fernandão = 70
+Giuliano = 72
+Hugo Almeida = 73
+Emirhan Topçu = 75
+André Ayew = 76
+Nathan Redmond = 76
+Jhon Durán = 77
+Miha Zajc = 78
+El Bilal Touré = 78
+Filip Novak = 80
+Ramon Motta = 81
+Fabrice N'Sakala = 81
+Mergim Berisha = 82
+Max Kruse = 86
+Vincent Janssen = 86
+Sadık Çiftpınar = 89
+Mamadou Niang = 91
+
+## tm-der-449-141 | Trabzonspor–Galatasaray maçında gol atmış bir futbolcu | 2012–2026
+Mauro Icardi = 26
+Wesley Sneijder = 39
+Burak Yılmaz = 43
+Kerem Aktürkoğlu = 44
+Dries Mertens = 46
+Selçuk İnan = 49
+Edin Visca = 49
+Michy Batshuayi = 49
+Ozan Tufan = 50
+Younès Belhanda = 52
+Wilfried Zaha = 53
+Yusuf Yazıcı = 53
+Arda Turan = 55
+Sofiane Feghouli = 55
+Emre Kılınç = 56
+Lukas Podolski = 57
+Yunus Akgün = 57
+José Sosa = 60
+Abdülkerim Bardakcı = 60
+Anthony Nwakaeme = 61
+Yusuf Erdoğan = 61
+Anastasios Bakasetas = 62
+Olcan Adin = 63
+Umut Bulut = 63
+Alexander Sørloth = 63
+Emre Akbaba = 63
+Hugo Rodallega = 64
+Dame N'Doye = 64
+Maxi Gómez = 65
+Garry Rodrigues = 66
+Paul Onuachu = 66
+Álvaro Morata = 67
+Jean Michaël Seri = 67
+Bafétimbi Gomis = 68
+Mbaye Diagne = 69
+Carl Medjani = 71
+Kaan Ayhan = 71
+Emre Çolak = 72
+Yuto Nagatomo = 73
+Wilfried Singo = 74
+Caleb Ekuban = 75
+Alexandru Cicâldău = 75
+Simon Banza = 75
+Ogenyi Onazi = 76
+Albert Riera = 77
+Erkan Zengin = 77
+Andreas Cornelius = 77
+Filip Novak = 80
+Adrian Mierzejewski = 83
+Juraj Kucka = 83
+Edgar Ié = 83
+Oğulcan Çağlayan = 83
+Enis Destan = 86
+Chibuike Nwaiwu = 90
+
+## tm-der-449-36 | Trabzonspor–Fenerbahçe maçında gol atmış bir futbolcu | 2012–2026
+Fred = 36
+Talisca = 39
+Michy Batshuayi = 42
+Burak Yılmaz = 46
+Kerem Aktürkoğlu = 48
+Nani = 50
+Moussa Sow = 51
+Milan Škriniar = 51
+Robin van Persie = 52
+Gökhan Gönül = 52
+Dušan Tadić = 52
+Alper Potuk = 52
+Trezeguet = 52
+Marco Asensio = 52
+Anastasios Bakasetas = 54
+Edin Dzeko = 55
+Enis Bardhi = 55
+Olcay Şahan = 56
+Souza = 56
+Youssef En-Nesyri = 56
+Yusuf Yazıcı = 57
+José Sosa = 58
+Papiss Cissé = 58
+Paul Onuachu = 58
+Nicolas Pépé = 58
+Fernandão = 61
+Enner Valencia = 61
+Jeremain Lens = 62
+Diego Rossi = 62
+Mathieu Valbuena = 63
+Maxi Gómez = 63
+Emmanuel Emenike = 64
+Berat Özdemir = 64
+Garry Rodrigues = 65
+Yusuf Sarı = 65
+Alexander Sørloth = 67
+Sofyan Amrabat = 67
+Simon Banza = 67
+Volkan Şen = 68
+Ernest Muci = 68
+Anthony Nwakaeme = 69
+Filip Novak = 72
+Dimitrios Pelkas = 73
+Caleb Ekuban = 74
+Miha Zajc = 75
+Cristian = 78
+Benik Afobe = 82
+Denis Drăguș = 82
+Max Kruse = 83
+Matus Bero = 91
+Luan Peres = 97
+Michael Frey = 98
+
+## tm-der-449-114 | Trabzonspor–Beşiktaş maçında gol atmış bir futbolcu | 2012–2026
+Cenk Tosun = 29
+Ryan Babel = 44
+Olcay Şahan = 45
+Talisca = 45
+Abdülkadir Ömür = 45
+Edin Visca = 46
+Demba Ba = 49
+Ricardo Quaresma = 50
+Okay Yokuşlu = 50
+Vincent Aboubakar = 50
+Hugo Rodallega = 51
+Yusuf Erdoğan = 52
+Gedson Fernandes = 52
+Jeremain Lens = 55
+Gökhan Töre = 55
+Alexander Sørloth = 56
+Yusuf Yazıcı = 56
+Mustafa Pektemek = 57
+José Sosa = 58
+Mario Gómez = 59
+Domagoj Vida = 60
+Anastasios Bakasetas = 60
+Rafa Silva = 60
+Trezeguet = 61
+Ernest Muci = 61
+Semih Kılıçsoy = 61
+Anthony Nwakaeme = 62
+Maxi Gómez = 62
+Paul Onuachu = 63
+Orkun Kökçü = 63
+Tammy Abraham = 64
+Manuel Fernandes = 66
+Cyle Larin = 66
+Atiba Hutchinson = 67
+Andreas Cornelius = 68
+Valentin Rosier = 68
+Vitor Hugo = 70
+Bernard Mensah = 70
+Christ Inao Oulaï = 71
+Veli Kavlak = 72
+Oleksandr Zubkov = 72
+Simon Banza = 72
+Güven Yalçın = 73
+Erkan Zengin = 74
+Hugo Almeida = 76
+Vaclav Cerny = 76
+Filip Novak = 77
+Shinji Kagawa = 78
+Kevin-Prince Boateng = 81
+Emre Güral = 85
+Tyler Boyd = 86
+Marek Sapara = 89
+Rhodolfo = 90
+Fabián Castillo = 94
+
+## tm-sl20 | Süper Lig'de tek sezonda en az 20 gol atmış bir futbolcu | 2012–2026
+Mauro Icardi = 23
+Victor Osimhen = 27
+Cenk Tosun = 35
+Samuel Eto'o = 39
+Burak Yılmaz = 41
+Krzysztof Piatek = 43
+Edin Dzeko = 45
+Youssef En-Nesyri = 47
+Mario Gómez = 48
+Papiss Cissé = 48
+Vágner Love = 51
+Bafétimbi Gomis = 52
+Mbaye Diagne = 53
+Enner Valencia = 53
+Paul Onuachu = 54
+Alexander Sørloth = 56
+Fernandão = 58
+Fabio Borini = 60
+Umut Bozok = 62
+Eldor Shomurodov = 65
+Aaron Boupendza = 71
+
+## tm-slkral | Süper Lig'de gol krallığı yaşamış bir futbolcu | 2012–2026
+Mauro Icardi = 17
+Victor Osimhen = 22
+Burak Yılmaz = 34
+Mario Gómez = 42
+Aatif Chahechouhe = 43
+Vágner Love = 44
+Mbaye Diagne = 49
+Bafétimbi Gomis = 49
+Enner Valencia = 49
+Alexander Sørloth = 49
+Fernandão = 50
+Umut Bozok = 53
+Eldor Shomurodov = 58
+Aaron Boupendza = 64
+
+## tm-sl4 | Süper Lig'de tek maçta en az 4 gol atmış bir futbolcu | 2012–2026
+Cengiz Ünder = 17
+Mario Balotelli = 25
+Bafétimbi Gomis = 32
+Cyle Larin = 33
+Enner Valencia = 33
+Fernandão = 34
+Aaron Boupendza = 47
+Adis Jahovic = 48
+Björn Vleminckx = 51
+
+## tm-cl-141 | Şampiyonlar Ligi'nde Galatasaray forması ile gol atmış bir futbolcu | 2012–2026
+Victor Osimhen = 22
+Burak Yılmaz = 30
+Mauro Icardi = 32
+Wesley Sneijder = 33
+Kerem Aktürkoğlu = 45
+Selçuk İnan = 46
+Davinson Sánchez = 47
+Umut Bulut = 51
+Barış Alper Yılmaz = 51
+Didier Drogba = 53
+Lukas Podolski = 53
+Yunus Akgün = 53
+Sofiane Feghouli = 56
+Sacha Boey = 57
+Hakim Ziyech = 59
+Wilfried Zaha = 61
+Eren Derdiyok = 63
+Gabriel Sara = 63
+Felipe Melo = 64
+Adem Büyük = 66
+Aurélien Chedjou = 67
+Garry Rodrigues = 68
+Cédric Bakambu = 69
+Tetê = 69
+Mario Lemina = 71
+Hamit Altıntop = 75
+Hakan Balta = 75
+Noa Lang = 76
+Emmanuel Eboué = 82
+Bilal Kısa = 85
+Aydın Yılmaz = 100
+
+## tm-el-141 | Avrupa Ligi'nde Galatasaray forması ile gol atmış bir futbolcu | 2012–2026
+Victor Osimhen = 18
+Mauro Icardi = 22
+Yunus Akgün = 36
+Davinson Sánchez = 41
+Dries Mertens = 42
+Sofiane Feghouli = 45
+Kerem Aktürkoğlu = 45
+Barış Alper Yılmaz = 45
+Ryan Babel = 49
+Abdülkerim Bardakcı = 50
+Kerem Demirbay = 51
+Marcão = 58
+Roland Sallai = 59
+Yasin Öztekin = 62
+Sabri Sarıoğlu = 65
+Alexandru Cicâldău = 71
+Christian Luyindama = 76
+Elias Jelert = 91
+
+## tm-el-36 | Avrupa Ligi'nde Fenerbahçe forması ile gol atmış bir futbolcu | 2012–2026
+Kerem Aktürkoğlu = 31
+Youssef En-Nesyri = 39
+Michy Batshuayi = 40
+Talisca = 41
+Mehmet Topal = 44
+Dirk Kuyt = 46
+Caner Erkin = 46
+Edin Dzeko = 47
+Souza = 48
+Moussa Sow = 49
+Sebastian Szymanski = 51
+Arda Güler = 51
+İrfan Can Kahveci = 52
+Enner Valencia = 53
+Robin van Persie = 54
+Dušan Tadić = 54
+Fernandão = 56
+Ozan Tufan = 57
+Çağlar Söyüncü = 57
+Nani = 58
+Mesut Özil = 59
+Alper Potuk = 60
+Hasan Ali Kaldırım = 63
+Lazar Markovic = 63
+İsmail Yüksek = 63
+Jeremain Lens = 64
+Raúl Meireles = 66
+Simon Kjær = 67
+Emmanuel Emenike = 67
+Salih Uçan = 68
+Pierre Webó = 69
+Islam Slimani = 69
+Egemen Korkmaz = 70
+Cristian = 70
+Mathieu Valbuena = 71
+Roman Neustädter = 74
+Miroslav Stoch = 74
+Mert Hakan Yandaş = 76
+Mergim Berisha = 76
+Miha Zajc = 77
+Alexander Djiku = 77
+Bekir Irtegün = 78
+Emre Mor = 78
+João Pedro = 80
+Willian Arão = 88
+Yusuf Akçiçek = 89
+Max Meyer = 92
+Michael Frey = 94
+Alex = 99
+Gustavo Henrique = 100
+
+## tm-cl-114 | Şampiyonlar Ligi'nde Beşiktaş forması ile gol atmış bir futbolcu | 2012–2026
+Cenk Tosun = 16
+Talisca = 24
+Ricardo Quaresma = 29
+Ryan Babel = 33
+Vincent Aboubakar = 35
+Adriano = 49
+Vágner Love = 50
+Rachid Ghezzal = 50
+Álvaro Negredo = 54
+Cyle Larin = 55
+Javi Montero = 68
+
+## tm-el-114 | Avrupa Ligi'nde Beşiktaş forması ile gol atmış bir futbolcu | 2012–2026
+Cenk Tosun = 23
+Ryan Babel = 35
+Demba Ba = 37
+Gökhan Töre = 38
+Milot Rashica = 40
+Ricardo Quaresma = 42
+Vincent Aboubakar = 44
+Talisca = 44
+Gedson Fernandes = 45
+Vágner Love = 49
+Jeremain Lens = 49
+Oğuzhan Özyakup = 50
+Mario Gómez = 51
+Rafa Silva = 53
+Adem Ljajic = 55
+José Sosa = 56
+João Mário = 62
+Atiba Hutchinson = 65
+Ernest Muci = 65
+Semih Kılıçsoy = 65
+Tolgay Arslan = 66
+Arthur Masuaku = 67
+Veli Kavlak = 71
+Ramon Motta = 76
+Umut Nayir = 77
+Enzo Roco = 80
+Tyler Boyd = 84
+
+## tm-el-449 | Avrupa Ligi'nde Trabzonspor forması ile gol atmış bir futbolcu | 2012–2026
+Olcan Adin = 26
+Anastasios Bakasetas = 31
+Yusuf Erdoğan = 34
+Enis Bardhi = 36
+Marek Hamsik = 37
+Trezeguet = 37
+José Sosa = 40
+Maxi Gómez = 44
+Soner Aydoğdu = 45
+Anthony Nwakaeme = 50
+Sefa Yılmaz = 51
+Umut Bozok = 51
+Vitor Hugo = 52
+Mustapha Yatabaré = 54
+Abdulkadir Parmak = 56
+Florent Malouda = 58
+Paulo Henrique = 61
+Adrian Mierzejewski = 62
+Kévin Constant = 67
+Marc Janko = 72
+Majeed Waris = 77
+Essaïd Belkalem = 87
+Avraam Papadopoulos = 93
+
+## tm-ku-141-net | Galatasaray'da forma giymiş bir Hollandalı futbolcu | 2012–2026
+Wesley Sneijder = 10
+Ryan Babel = 20
+Patrick van Aanholt = 50
+Nigel de Jong = 70
+Noa Lang = 72
+
+## tm-ku-141-por | Galatasaray'da forma giymiş bir Portekizli futbolcu | 2012–2026
+Sérgio Oliveira = 17
+Bruma = 17
+Gedson Fernandes = 19
+Josué = 30
+
+## tm-ku-141-nig | Galatasaray'da forma giymiş bir Nijeryalı futbolcu | 2012–2026
+Victor Osimhen = 10
+Henry Onyekuru = 28
+Peter Etebo = 65
+Jesse Sekidika = 88
+Valentine Ozornwafor = 100
+
+## tm-ku-141-fra | Galatasaray'da forma giymiş bir Fransız futbolcu | 2012–2026
+Sacha Boey = 12
+Bafétimbi Gomis = 22
+Tanguy Ndombélé = 32
+Lionel Carole = 34
+Léo Dubois = 36
+Steven Nzonzi = 41
+Cédric Carrasso = 100
+
+## tm-ku-141-arg | Galatasaray'da forma giymiş bir Arjantinli futbolcu | 2012–2026
+Mauro Icardi = 10
+Guillermo Burdisso = 100
+Lucas Ontivero = 100
+Armando Güner = 100
+
+## tm-ku-141-ger | Galatasaray'da forma giymiş bir Alman futbolcu | 2012–2026
+Kerem Demirbay = 15
+Lukas Podolski = 19
+Leroy Sané = 20
+İlkay Gündoğan = 34
+Koray Günter = 56
+
+## tm-ku-141-spa | Galatasaray'da forma giymiş bir İspanyol futbolcu | 2012–2026
+Albert Riera = 14
+Juan Mata = 21
+Álvaro Morata = 22
+Angeliño = 30
+José Rodríguez = 53
+Iñaki Peña = 62
+
+## tm-ku-141-bel | Galatasaray'da forma giymiş bir Belçikalı futbolcu | 2012–2026
+Dries Mertens = 10
+Michy Batshuayi = 24
+Jason Denayer = 35
+Luis Pedro Cavanda = 88
+
+## tm-ku-141-col | Galatasaray'da forma giymiş bir Kolombiyalı futbolcu | 2012–2026
+Davinson Sánchez = 10
+Radamel Falcao = 28
+Yáser Asprilla = 87
+Carlos Cuesta = 100
+
+## tm-ku-141-cot | Galatasaray'da forma giymiş bir Fildişili futbolcu | 2012–2026
+Didier Drogba = 16
+Wilfried Zaha = 17
+Jean Michaël Seri = 27
+Emmanuel Eboué = 31
+Wilfried Singo = 38
+Serge Aurier = 84
+
+## tm-ku-141-rom | Galatasaray'da forma giymiş bir Romen futbolcu | 2012–2026
+Alexandru Cicâldău = 10
+Olimpiu Moruțan = 18
+Iasmin Latovlevici = 38
+Florin Andone = 52
+
+## tm-ku-36-por | Fenerbahçe'de forma giymiş bir Portekizli futbolcu | 2012–2026
+Bruno Alves = 19
+Raúl Meireles = 20
+Nani = 24
+Miguel Crespo = 27
+Nélson Semedo = 32
+Bruma = 67
+Luís Neto = 82
+
+## tm-ku-36-nig | Fenerbahçe'de forma giymiş bir Nijeryalı futbolcu | 2012–2026
+Bright Osayi-Samuel = 10
+Emmanuel Emenike = 16
+Joseph Yobo = 47
+Victor Moses = 47
+
+## tm-ku-36-sen | Fenerbahçe'de forma giymiş bir Senegalli futbolcu | 2012–2026
+Moussa Sow = 10
+Papiss Cissé = 30
+Mame Thiam = 43
+Abdoulaye Ba = 87
+
+## tm-ku-36-fra | Fenerbahçe'de forma giymiş bir Fransız futbolcu | 2012–2026
+Mathieu Valbuena = 13
+N'Golo Kanté = 21
+Allan Saint-Maximin = 21
+Mattéo Guendouzi = 29
+Adil Rami = 100
+
+## tm-ku-36-ger | Fenerbahçe'de forma giymiş bir Alman futbolcu | 2012–2026
+Mesut Özil = 10
+Tolgay Arslan = 24
+Mergim Berisha = 33
+Max Kruse = 42
+Max Meyer = 57
+
+## tm-ku-36-ser | Fenerbahçe'de forma giymiş bir Sırp futbolcu | 2012–2026
+Dušan Tadić = 10
+Filip Kostić = 26
+Lazar Markovic = 34
+Milos Krasic = 51
+
+## tm-ku-36-mor | Fenerbahçe'de forma giymiş bir Faslı futbolcu | 2012–2026
+Youssef En-Nesyri = 10
+Aatif Chahechouhe = 20
+Sofyan Amrabat = 29
+Nabil Dirar = 33
+
+## tm-ku-114-bra | Beşiktaş'ta forma giymiş bir Brezilyalı futbolcu | 2012–2026
+Talisca = 19
+Souza = 21
+Adriano = 22
+Vágner Love = 42
+Welinton = 45
+Gabriel Paulista = 45
+Ramon Motta = 46
+Marcelo = 48
+Alex Teixeira = 49
+Rhodolfo = 70
+Douglas = 89
+Dentinho = 99
+
+## tm-ku-114-ger | Beşiktaş'ta forma giymiş bir Alman futbolcu | 2012–2026
+Tolgay Arslan = 15
+Mario Gómez = 22
+Loris Karius = 26
+Felix Uduokhai = 29
+Andreas Beck = 34
+Roberto Hilbert = 54
+Can Bozdoğan = 61
+Taylan Bulut = 87
+
+## tm-ku-114-spa | Beşiktaş'ta forma giymiş bir İspanyol futbolcu | 2012–2026
+Álvaro Negredo = 12
+Fabri = 17
+Javi Montero = 28
+Víctor Ruiz = 34
+Alexis Ruano = 60
+
+## tm-ku-114-cam | Beşiktaş'ta forma giymiş bir Kamerunlu futbolcu | 2012–2026
+Vincent Aboubakar = 10
+Georges-Kevin N'Koudou = 20
+Dany Nounkeu = 55
+Jean Onana = 83
+
+## tm-ku-114-eng | Beşiktaş'ta forma giymiş bir İngiliz futbolcu | 2012–2026
+Alex Oxlade-Chamberlain = 10
+Tammy Abraham = 23
+Dele Alli = 25
+Nathan Redmond = 32
+Joe Worrall = 74
+
+## tm-ku-114-gha | Beşiktaş'ta forma giymiş bir Ganalı futbolcu | 2012–2026
+Bernard Mensah = 10
+Daniel Amartey = 22
+Kevin-Prince Boateng = 31
+Daniel Opare = 67
+
+## tm-ku-449-bra | Trabzonspor'da forma giymiş bir Brezilyalı futbolcu | 2012–2026
+Vitor Hugo = 13
+Paulo Henrique = 26
+Bruno Peres = 31
+Felipe Augusto = 32
+Marlon = 39
+Alanzinho = 41
+Flávio = 48
+Guilherme = 49
+Émerson = 64
+
+## tm-ku-449-nig | Trabzonspor'da forma giymiş bir Nijeryalı futbolcu | 2012–2026
+Anthony Nwakaeme = 10
+Paul Onuachu = 21
+Ogenyi Onazi = 27
+Mikel John Obi = 43
+Chibuike Nwaiwu = 62
+
+## tm-ku-449-arg | Trabzonspor'da forma giymiş bir Arjantinli futbolcu | 2012–2026
+José Sosa = 10
+Gustavo Colman = 39
+Emmanuel Más = 49
+Gastón Campi = 51
+Luis Ibáñez = 70
+
+## tm-ku-449-cro | Trabzonspor'da forma giymiş bir Hırvat futbolcu | 2012–2026
+Filip Benkovic = 13
+Mislav Orsic = 14
+Borna Barisic = 25
+Tonio Teklic = 50
+
+## tm-ku-449-cot | Trabzonspor'da forma giymiş bir Fildişili futbolcu | 2012–2026
+Didier Zokora = 10
+Nicolas Pépé = 22
+Christ Inao Oulaï = 31
+Jean-Philippe Gbamin = 32
+Sol Bamba = 55
+Gervinho = 55
+Jean Evrard Kouassi = 61
+
+## tm-ku-449-gre | Trabzonspor'da forma giymiş bir Yunan futbolcu | 2012–2026
+Anastasios Bakasetas = 10
+Manolis Siopis = 22
+Taxiarchis Fountas = 54
+Avraam Papadopoulos = 89
+Dimitrios Kourbelis = 91
+
+## tm-ku-449-slo | Trabzonspor'da forma giymiş bir Slovak futbolcu | 2012–2026
+Marek Hamsik = 10
+Juraj Kucka = 38
+Jan Durica = 42
+Matus Bero = 46
+Tomas Hubocan = 50
+Marek Sapara = 51
+Marek Cech = 63
+Robert Vittek = 88
+
+## tm-kk-141-36 | Hem Galatasaray hem Fenerbahçe formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Kerem Aktürkoğlu = 19
+Michy Batshuayi = 19
+Serdar Aziz = 36
+Garry Rodrigues = 36
+Şener Özbayraklı = 37
+Bruma = 41
+Tolga Ciğerci = 41
+Emre Mor = 47
+Sinan Gümüş = 48
+Bartuğ Elmaz = 69
+
+## tm-kk-141-114 | Hem Galatasaray hem Beşiktaş formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Michy Batshuayi = 22
+Milot Rashica = 23
+Ryan Babel = 25
+Burak Yılmaz = 26
+Gedson Fernandes = 28
+Dany Nounkeu = 47
+Günay Güvenç = 51
+Cenk Gönen = 60
+
+## tm-kk-141-449 | Hem Galatasaray hem Trabzonspor formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Uğurcan Çakır = 19
+Burak Yılmaz = 24
+Badou Ndiaye = 24
+Olcan Adin = 34
+Yasin Öztekin = 38
+Aytaç Kara = 39
+Eren Elmalı = 40
+Salih Dursun = 46
+Fatih Öztürk = 64
+Luis Pedro Cavanda = 66
+
+## tm-kk-36-114 | Hem Fenerbahçe hem Beşiktaş formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Cenk Tosun = 27
+Michy Batshuayi = 31
+Caner Erkin = 33
+Cengiz Ünder = 35
+Gökhan Gönül = 36
+Talisca = 36
+Mehmet Topal = 36
+Souza = 40
+José Sosa = 42
+Jeremain Lens = 46
+Mert Günok = 49
+Salih Uçan = 49
+İsmail Köybaşı = 52
+Tolgay Arslan = 53
+Umut Nayir = 63
+
+## tm-kk-36-449 | Hem Fenerbahçe hem Trabzonspor formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Ozan Tufan = 19
+José Sosa = 23
+Lazar Markovic = 26
+Volkan Şen = 33
+İsmail Köybaşı = 33
+Mehmet Ekici = 39
+Filip Novak = 43
+Umut Nayir = 45
+
+## tm-kk-114-449 | Hem Beşiktaş hem Trabzonspor formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Burak Yılmaz = 20
+Olcay Şahan = 24
+José Sosa = 26
+Dorukhan Toköz = 33
+Ernest Muci = 36
+İsmail Köybaşı = 36
+Tolga Zengin = 42
+Umut Nayir = 48
+Batuhan Karadeniz = 55
+Serdar Saatçı = 60
+
+## tm-hoca-141 | Galatasaray'ı çalıştırmış bir teknik direktör | 2012–2026
+Fatih Terim = 10
+Okan Buruk = 18
+Roberto Mancini = 42
+Cesare Prandelli = 57
+Igor Tudor = 60
+Domènec Torrent = 64
+Hamza Hamzaoğlu = 76
+Jan Olde Riekerink = 78
+Mustafa Denizli = 84
+Claudio Taffarel = 91
+Ümit Davala = 97
+
+## tm-hoca-36 | Fenerbahçe'yi çalıştırmış bir teknik direktör | 2012–2026
+José Mourinho = 14
+Aykut Kocaman = 28
+Jorge Jesus = 33
+İsmail Kartal = 37
+Ersun Yanal = 39
+Vítor Pereira = 39
+Dick Advocaat = 43
+Domenico Tedesco = 44
+Phillip Cocu = 52
+Erol Bulut = 63
+Emre Belözoğlu = 73
+Zeki Murat Göle = 74
+Erwin Koeman = 75
+Tahir Karapınar = 75
+
+## tm-hoca-114 | Beşiktaş'ı çalıştırmış bir teknik direktör | 2012–2026
+Şenol Güneş = 18
+Sergen Yalçın = 22
+Ole Gunnar Solskjaer = 27
+Fernando Santos = 33
+Abdullah Avcı = 40
+Slaven Bilic = 41
+Giovanni van Bronckhorst = 42
+Samet Aybaba = 64
+Valérien Ismaël = 69
+Serdar Topraktepe = 70
+Önder Karaveli = 72
+Rıza Çalımbay = 79
+Burak Yılmaz = 80
+Murat Şahin = 85
+Nikola Jurcevic = 88
+
+## tm-hoca-449 | Trabzonspor'u çalıştırmış bir teknik direktör | 2012–2026
+Abdullah Avcı = 18
+Şenol Güneş = 19
+Ersun Yanal = 32
+Vahid Halilhodzic = 37
+Shota Arveladze = 44
+Ünal Karaman = 50
+Fatih Tekke = 52
+Mustafa Reşit Akçay = 55
+Hami Mandıralı = 55
+Rıza Çalımbay = 57
+Hüseyin Çimşir = 61
+Nenad Bjelica = 61
+Tolunay Kafkas = 61
+Eddie Newton = 68
+Sadi Tekelioğlu = 69
+İhsan Derelioğlu = 75
+Şeref Çiçek = 78
+Jacky Bonnevay = 78
+
+## tm-al7-141 | Galatasaray'ın en az 7 milyon € bonservis ödediği bir futbolcu | 1993–2026
+Victor Osimhen = 10
+Uğurcan Çakır = 30
+Mauro Icardi = 32
+Davinson Sánchez = 42
+Gabriel Sara = 49
+Badou Ndiaye = 53
+Younès Belhanda = 54
+Wilfried Singo = 55
+Nicolò Zaniolo = 59
+Victor Nelsson = 59
+Bruma = 65
+Maicon = 77
+İsmail Jakobs = 81
+Nordin Amrabat = 86
+Elias Jelert = 93
+Przemyslaw Frankowski = 96
+Carlos Cuesta = 100
+
+## tm-al7-36 | Fenerbahçe'nin en az 7 milyon € bonservis ödediği bir futbolcu | 1993–2026
+Kerem Aktürkoğlu = 24
+Fred = 33
+Cengiz Ünder = 33
+Youssef En-Nesyri = 34
+Mattéo Guendouzi = 40
+Ederson = 42
+İrfan Can Kahveci = 42
+Marco Asensio = 43
+Çağlar Söyüncü = 44
+Sebastian Szymanski = 45
+Ozan Tufan = 46
+Souza = 47
+Sofyan Amrabat = 51
+Dorgeles Nene = 53
+Simon Kjær = 61
+Sidiki Chérif = 63
+Diego Carlos = 66
+Rodrigo Becão = 66
+Archie Brown = 71
+
+## tm-al7-114 | Beşiktaş'ın en az 7 milyon € bonservis ödediği bir futbolcu | 1993–2026
+Gedson Fernandes = 17
+Orkun Kökçü = 19
+Tammy Abraham = 30
+Wilfred Ndidi = 32
+Ernest Muci = 39
+Emmanuel Agbadou = 44
+Moatasem Al-Musrati = 46
+Hyeon-gyu Oh = 51
+
+## tm-sat15 | Bir Türk kulübünden en az 15 milyon € bonservisle satılmış bir futbolcu | 1993–2026
+Ferdi Kadıoğlu = 26
+Uğurcan Çakır = 29
+Cenk Tosun = 29
+Arda Güler = 32
+Gedson Fernandes = 40
+Sacha Boey = 41
+Badou Ndiaye = 42
+Min-jae Kim = 43
+Vedat Muriqi = 45
+Yusuf Yazıcı = 45
+Youssef En-Nesyri = 47
+Tammy Abraham = 51
+Rômulo = 54
+Eljif Elmas = 55
+Bruma = 61
+Yusuf Akçiçek = 72
+
+## tm-sl50m | Süper Lig'de forma giymiş, piyasa değeri bir dönem 50 milyon €'yu aşmış bir futbolcu | 2012–2026
+Mauro Icardi = 30
+Lucas Torreira = 35
+Victor Osimhen = 35
+Davinson Sánchez = 39
+Fred = 42
+Leroy Sané = 45
+Arda Güler = 45
+Milan Škriniar = 47
+Marco Asensio = 48
+Radamel Falcao = 50
+Min-jae Kim = 51
+Mesut Özil = 52
+Ederson = 52
+Wilfried Zaha = 53
+N'Golo Kanté = 53
+Miralem Pjanić = 54
+Ciro Immobile = 54
+Dele Alli = 54
+Wilfred Ndidi = 54
+Nicolas Pépé = 54
+Tanguy Ndombélé = 56
+İlkay Gündoğan = 57
+Hakim Ziyech = 57
+Tammy Abraham = 60
+Álvaro Morata = 61
+Nicolò Zaniolo = 62
+Mattéo Guendouzi = 62
+Diego Carlos = 77
+
