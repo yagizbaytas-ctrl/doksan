@@ -84,7 +84,7 @@ export const ODULLER = [
   { key: 'bdo',   ad: "Ballon d'Or",                    ara: "Ballon d'Or" },
   { key: 'fifa',  ad: 'FIFA Yılın Oyuncusu ödülünü',    ara: 'FIFA World Player of the Year' },
   { key: 'altay', ad: 'Avrupa Altın Ayakkabı',          ara: 'European Golden Shoe' },
-  { key: 'gboy',  ad: 'Golden Boy ödülünü',             ara: 'Golden Boy (award)' },
+  { key: 'gboy',  ad: 'Golden Boy ödülünü',             ara: 'Golden Boy' },
   { key: 'wcgb',  ad: 'Dünya Kupası Altın Top ödülünü', ara: 'FIFA World Cup Golden Ball' },
   { key: 'wcgs',  ad: 'Dünya Kupası Altın Ayakkabı ödülünü', ara: 'FIFA World Cup Golden Boot' },
 ];

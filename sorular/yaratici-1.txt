@@ -1,0 +1,442 @@
+# Doksan · elle yazılmış yaratıcı sorular, 1. parti
+# Biçim:  ## id | soru | not
+#         Cevap|takma ad|takma ad = puan     (en bilinenden en az bilinene; puan 10–100)
+# Puan bandları: 10–24 BURUN DİBİ · 25–49 DİREKTEN · 50–69 FÜZE · 70–84 PANENKA · 85–100 DOKSAN
+
+## altingol | Dünya Kupası ya da Avrupa Şampiyonası'nda altın golle maçı bitirmiş bir futbolcu | 1996–2002
+İlhan Mansız|ilhan = 14
+David Trezeguet|trezeguet = 30
+Oliver Bierhoff|bierhoff = 38
+Ahn Jung-hwan|ahn jung hwan|ahn = 55
+Zinédine Zidane|zidane = 62
+Laurent Blanc|blanc = 74
+Henri Camara|camara = 92
+
+## gkpl | Premier Lig'de gol atmış bir kaleci | 2025'e kadar
+Peter Schmeichel|schmeichel = 22
+Alisson Becker|alisson = 26
+Tim Howard|howard = 55
+Asmir Begović|begovic = 62
+Paul Robinson = 78
+Brad Friedel|friedel = 86
+
+## gkucl | Şampiyonlar Ligi'nde gol atmış bir kaleci | 2025'e kadar
+Sinan Bolat|sinan = 30
+Hans-Jörg Butt|butt = 60
+Ivan Provedel|provedel = 85
+
+## wcfred | Dünya Kupası finalinde kırmızı kart görmüş bir futbolcu | 2022'ye kadar
+Zinédine Zidane|zidane = 12
+Marcel Desailly|desailly = 55
+John Heitinga|heitinga = 66
+Pedro Monzón|monzon = 92
+Gustavo Dezotti|dezotti = 95
+
+## wcf2g | Tek bir Dünya Kupası finalinde en az 2 gol atmış bir futbolcu | 2022'ye kadar
+Kylian Mbappé|mbappe = 12
+Lionel Messi|messi = 18
+Zinédine Zidane|zidane = 24
+Ronaldo Nazário|ronaldo|r9 = 30
+Pelé|pele = 45
+Geoff Hurst|hurst = 52
+Mario Kempes|kempes = 60
+Vavá|vava = 80
+Helmut Rahn|rahn = 85
+Silvio Piola|piola = 90
+Gino Colaussi|colaussi = 98
+
+## wc8 | Tek bir Dünya Kupası'nda en az 8 gol atmış bir futbolcu | 2022'ye kadar
+Ronaldo Nazário|ronaldo|r9 = 15
+Kylian Mbappé|mbappe = 20
+Just Fontaine|fontaine = 40
+Gerd Müller|muller = 45
+Eusébio|eusebio = 58
+Sándor Kocsis|kocsis = 82
+Ademir = 88
+Guillermo Stábile|stabile = 95
+
+## hostwin | Ev sahipliği yaptığı Dünya Kupası'nı kazanmış bir ülke | 2022'ye kadar
+Fransa|france = 18
+Arjantin|argentina = 30
+İngiltere|england = 32
+Almanya|batı almanya|bati almanya|germany = 36
+İtalya|italy = 55
+Uruguay = 70
+
+## wc4 | Dünya Kupası'nı en az 4 kez kazanmış bir ülke | 2022'ye kadar
+Brezilya|brazil = 12
+Almanya|germany = 28
+İtalya|italy = 40
+
+## penfinal | Dünya Kupası finalini penaltılarla kazanmış bir ülke | 2022'ye kadar
+Arjantin|argentina = 15
+İtalya|italy = 30
+Brezilya|brazil = 55
+
+## playcoachwc | Dünya Kupası'nı hem oyuncu hem teknik direktör olarak kazanmış biri | 2022'ye kadar
+Didier Deschamps|deschamps = 20
+Franz Beckenbauer|beckenbauer = 35
+Mário Zagallo|zagallo = 78
+
+## bdo2 | Ballon d'Or'u birden fazla kez kazanmış bir futbolcu | 2025'e kadar
+Lionel Messi|messi = 10
+Cristiano Ronaldo|ronaldo|cr7 = 14
+Johan Cruyff|cruyff = 40
+Michel Platini|platini = 45
+Marco van Basten|van basten = 48
+Ronaldo Nazário|r9 = 52
+Franz Beckenbauer|beckenbauer = 60
+Alfredo Di Stéfano|di stefano = 68
+Kevin Keegan|keegan = 80
+Karl-Heinz Rummenigge|rummenigge = 85
+
+## bdocoach | Teknik direktörlük de yapmış bir Ballon d'Or sahibi | 2025'e kadar
+Zinédine Zidane|zidane = 10
+Johan Cruyff|cruyff = 24
+Franz Beckenbauer|beckenbauer = 30
+Andriy Shevchenko|shevchenko = 34
+Ruud Gullit|gullit = 40
+Marco van Basten|van basten = 46
+Fabio Cannavaro|cannavaro = 50
+Lothar Matthäus|matthaus = 54
+Michel Platini|platini = 58
+Hristo Stoichkov|stoichkov = 62
+Kevin Keegan|keegan = 66
+Alfredo Di Stéfano|di stefano = 70
+Matthias Sammer|sammer = 74
+Jean-Pierre Papin|papin = 80
+Oleg Blokhin|blokhin = 84
+Bobby Charlton|charlton = 88
+Omar Sívori|sivori = 92
+Luis Suárez Miramontes|miramontes = 95
+Josef Masopust|masopust = 98
+
+## pl30 | Premier Lig'de tek sezonda en az 30 gol atmış bir futbolcu | 2025'e kadar
+Erling Haaland|haaland = 10
+Mohamed Salah|salah = 18
+Cristiano Ronaldo|ronaldo|cr7 = 30
+Alan Shearer|shearer = 34
+Luis Suárez|suarez = 40
+Thierry Henry|henry = 44
+Harry Kane|kane = 46
+Robin van Persie|van persie|rvp = 55
+Andy Cole|cole = 72
+Kevin Phillips|phillips = 92
+
+## ucl2club | Şampiyonlar Ligi'ni en az iki farklı kulüple kazanmış bir futbolcu | 2025'e kadar
+Cristiano Ronaldo|ronaldo|cr7 = 10
+Samuel Eto'o|eto'o|etoo = 26
+Clarence Seedorf|seedorf = 30
+Toni Kroos|kroos = 34
+Xabi Alonso|alonso = 42
+Mateo Kovačić|kovacic = 55
+Didier Deschamps|deschamps = 62
+Marcel Desailly|desailly = 68
+Owen Hargreaves|hargreaves = 78
+Paulo Sousa|sousa = 84
+Christian Panucci|panucci = 86
+Dejan Savićević|savicevic = 90
+Vladimir Jugović|jugovic = 96
+
+## ikiulke | İki farklı ülkenin A milli takımında forma giymiş bir futbolcu | 2025'e kadar
+Diego Costa = 14
+Alfredo Di Stéfano|di stefano = 28
+Declan Rice|rice = 32
+Ferenc Puskás|puskas = 40
+Wilfried Zaha|zaha = 48
+Davor Šuker|suker = 56
+Robert Prosinečki|prosinecki = 64
+Dejan Stanković|stankovic = 68
+Munir El Haddadi|munir = 74
+László Kubala|kubala = 80
+Jermaine Jones = 82
+José Altafini|altafini = 86
+Omar Sívori|sivori = 90
+Luis Monti|monti = 97
+
+## babaogul | Babası da Dünya Kupası'nda oynamış bir futbolcu (soyadı yeter) | 2022'ye kadar
+Maldini|paolo maldini|cesare maldini = 12
+Schmeichel|kasper schmeichel|peter schmeichel = 24
+Thuram|marcus thuram|lilian thuram = 28
+Hernández|chicharito|javier hernandez = 44
+Alonso|xabi alonso|periko alonso = 55
+Forlán|forlan|diego forlan|pablo forlan = 62
+Djorkaeff|youri djorkaeff|jean djorkaeff = 70
+Reyna|giovanni reyna|gio reyna|claudio reyna = 86
+
+## kardes | Kardeşi de A milli takımda oynamış bir futbolcu (soyadı yeter) | 2025'e kadar
+Altıntop|hamit altintop|halil altintop = 12
+Hazard|eden hazard|thorgan hazard = 18
+Neville|gary neville|phil neville = 28
+Touré|toure|yaya toure|kolo toure = 30
+Boateng|jerome boateng|kevin-prince boateng|kevin prince boateng = 34
+Inzaghi|filippo inzaghi|simone inzaghi = 40
+De Boer|frank de boer|ronald de boer = 44
+Hernández|theo hernandez|lucas hernandez = 46
+Xhaka|granit xhaka|taulant xhaka = 52
+Laudrup|michael laudrup|brian laudrup = 56
+Koeman|ronald koeman|erwin koeman = 62
+Charlton|bobby charlton|jack charlton = 66
+Ayew|andre ayew|jordan ayew = 72
+Alcântara|alcantara|thiago|rafinha = 80
+
+## ellakap | Lakabı "El" ile başlayan bir futbolcu (El Niño, El Pistolero…) | 2025'e kadar
+Fernando Torres|torres|el nino = 10
+Luis Suárez|suarez|el pistolero = 16
+Ronaldo Nazário|ronaldo|el fenomeno = 28
+Carlos Tévez|tevez|el apache = 34
+Edinson Cavani|cavani|el matador = 40
+David Villa|villa|el guaje = 46
+Radamel Falcao|falcao|el tigre = 50
+Carlos Valderrama|valderrama|el pibe = 62
+Alexis Sánchez|alexis|el nino maravilla = 66
+René Higuita|higuita|el loco = 70
+Mario Kempes|kempes = 76
+Pablo Aimar|aimar|el payaso = 82
+Enzo Francescoli|francescoli|el principe = 86
+Ariel Ortega|ortega|el burrito = 90
+Sebastián Abreu|abreu = 94
+
+## tekisim | Tek isimle bilinen bir Brezilyalı futbolcu | 2025'e kadar
+Pelé|pele = 10
+Ronaldinho = 12
+Neymar = 14
+Kaká|kaka = 16
+Ronaldo|r9 = 18
+Romário|romario = 24
+Rivaldo = 26
+Cafu = 28
+Zico = 34
+Marcelo = 36
+Casemiro = 38
+Garrincha = 42
+Alex|alex de souza = 44
+Robinho = 46
+Adriano = 48
+Hulk = 50
+Raphinha = 52
+Rodrygo = 54
+Bebeto = 56
+Fred = 57
+Sócrates|socrates = 58
+Fabinho = 60
+Fernandinho = 62
+Willian = 64
+Oscar = 66
+Dunga = 68
+Taffarel = 70
+Elano = 72
+Juninho|juninho pernambucano = 73
+Richarlison = 74
+Antony = 76
+Ramires = 77
+Denílson|denilson = 78
+Rivelino|rivellino = 80
+Jairzinho = 82
+Careca = 84
+Didi = 86
+Vavá|vava = 88
+Fernandão|fernandao = 90
+Giuliano = 92
+Elkeson = 96
+
+## dkstad | Stadyumu bir kişinin adını taşıyan bir kulüp | 2025'e kadar
+Real Madrid = 10
+Fenerbahçe|fb = 16
+Napoli = 22
+Milan|ac milan = 30
+Inter|internazionale = 32
+Ajax = 40
+Sevilla = 48
+Sporting|sporting lizbon|sporting cp = 54
+Real Betis|betis = 58
+Fiorentina = 62
+Göztepe|goztepe = 70
+Bologna = 72
+Kasımpaşa|kasimpasa = 76
+Genoa = 80
+Sampdoria = 82
+Boca Juniors|boca = 84
+Altay = 86
+Hellas Verona|verona = 90
+
+## sayili | Adında bir sayı geçen bir kulüp (Schalke 04 gibi) | 2025'e kadar
+Schalke 04|schalke = 10
+Bayer Leverkusen|leverkusen|bayer 04 = 20
+Mainz 05|mainz = 30
+Hannover 96|hannover = 36
+1. FC Köln|koln|fc koln = 42
+1860 Münih|1860 munih|munih 1860|tsv 1860 = 48
+Hoffenheim|tsg 1899 = 56
+1. FC Kaiserslautern|kaiserslautern = 60
+1. FC Nürnberg|nurnberg = 64
+Union Berlin|1. fc union berlin = 66
+Darmstadt 98|darmstadt = 72
+1922 Konyaspor = 90
+1461 Trabzon = 88
+FC Basel 1893|basel = 92
+
+## united | Adında "United" geçen bir İngiliz kulübü | 2025'e kadar
+Manchester United|man utd|manu = 10
+Newcastle United|newcastle = 20
+West Ham United|west ham = 24
+Leeds United|leeds = 30
+Sheffield United = 46
+Oxford United|oxford = 66
+Cambridge United|cambridge = 72
+Rotherham United|rotherham = 76
+Peterborough United|peterborough = 78
+Southend United|southend = 82
+Hartlepool United|hartlepool = 86
+Carlisle United|carlisle = 88
+Scunthorpe United|scunthorpe = 90
+Colchester United|colchester = 92
+Torquay United|torquay = 96
+
+## plhayvan | İngilizce lakabı bir hayvan olan bir Premier Lig kulübü (Wolves gibi) | 2025'e kadar
+Wolverhampton|wolves = 10
+Leicester City|leicester|foxes = 18
+Crystal Palace|eagles = 34
+Newcastle United|newcastle|magpies = 40
+Brighton|seagulls = 46
+Brentford|bees = 52
+Norwich City|norwich|canaries = 58
+Watford|hornets = 62
+Hull City|hull|tigers = 66
+Swansea City|swansea|swans = 70
+Sunderland|black cats = 74
+Cardiff City|cardiff|bluebirds = 80
+Derby County|derby|rams = 84
+Sheffield Wednesday|owls = 92
+Bradford City|bradford|bantams = 95
+
+## trhayvan | Lakabı ya da maskotu bir hayvan olan bir Süper Lig kulübü | 2025'e kadar
+Galatasaray|gs|aslan = 10
+Fenerbahçe|fb|kanarya = 14
+Beşiktaş|bjk|kartal = 18
+Bursaspor|timsah = 40
+Konyaspor|anadolu kartali = 62
+Antalyaspor|akrep = 74
+Denizlispor|horoz = 82
+
+## trwc02gol | Türkiye'nin 2002 Dünya Kupası'nda gol atmış bir futbolcu | 2002
+Hakan Şükür|hakan sukur = 12
+İlhan Mansız|ilhan mansiz = 18
+Hasan Şaş|hasan sas = 26
+Ümit Davala|umit davala = 40
+Emre Belözoğlu|emre = 54
+Bülent Korkmaz|bulent korkmaz = 66
+
+## tre08gol | Türkiye'nin Euro 2008'de gol atmış bir futbolcu | 2008
+Nihat Kahveci|nihat = 14
+Arda Turan|arda = 18
+Semih Şentürk|semih = 28
+Uğur Boral|ugur boral = 62
+
+## tre24gol | Türkiye'nin Euro 2024'te gol atmış bir futbolcu | 2024
+Arda Güler|arda = 12
+Merih Demiral|merih = 16
+Hakan Çalhanoğlu|calhanoglu = 22
+Kerem Aktürkoğlu|kerem = 34
+Mert Müldür|mert muldur = 50
+Samet Akaydın|samet = 58
+Cenk Tosun|cenk = 66
+
+## gs2000pen | 2000 UEFA Kupası finalinde Galatasaray adına penaltı atışını gole çeviren bir futbolcu | 2000
+Hakan Şükür|hakan sukur = 18
+Ümit Davala|umit davala = 50
+Ergün Penbe|ergun = 62
+Gheorghe Popescu|popescu = 70
+
+## trdeut | Almanya'da doğmuş, Türkiye A Milli Takımı'nda oynamış bir futbolcu | 2025'e kadar
+Hakan Çalhanoğlu|calhanoglu = 10
+Hamit Altıntop|hamit = 16
+Nuri Şahin|nuri sahin = 20
+Kenan Yıldız|kenan yildiz = 24
+Halil Altıntop|halil = 30
+Cenk Tosun|cenk = 36
+Ümit Davala|umit davala = 42
+İlhan Mansız|ilhan mansiz = 48
+Yıldıray Baştürk|basturk = 52
+Ömer Toprak|omer toprak = 56
+Gökhan Töre|gokhan tore = 60
+Salih Özcan|salih ozcan = 62
+Kerem Demirbay|demirbay = 66
+Kenan Karaman|karaman = 68
+Tayfun Korkut|korkut = 72
+Hakan Balta|balta = 76
+Kaan Ayhan|kaan ayhan = 78
+Mehmet Ekici|ekici = 84
+Tunay Torun|torun = 86
+
+## wcsl | Süper Lig'de forma giymiş bir Dünya Kupası şampiyonu | 2025'e kadar
+Mesut Özil|ozil = 12
+Roberto Carlos = 16
+Lukas Podolski|podolski = 20
+Steven Nzonzi|nzonzi = 54
+Adil Rami|rami = 58
+Kléberson|kleberson = 72
+Ricardinho = 90
+
+## realtr | Real Madrid'de forma giymiş ve Türkiye'de de oynamış bir futbolcu | 2025'e kadar
+Mesut Özil|ozil = 12
+Arda Güler|arda = 14
+Roberto Carlos = 20
+Gheorghe Hagi|hagi = 24
+Wesley Sneijder|sneijder = 28
+Pepe = 36
+Guti = 44
+Nicolas Anelka|anelka = 52
+Robinho = 58
+Emmanuel Adebayor|adebayor = 70
+Nuri Şahin|nuri sahin = 74
+
+## sloyhoca | Süper Lig'i hem oyuncu hem teknik direktör olarak kazanmış biri | 2025'e kadar
+Fatih Terim|terim = 12
+Okan Buruk|okan = 18
+Şenol Güneş|senol gunes = 30
+Sergen Yalçın|sergen = 40
+Aykut Kocaman|aykut = 54
+
+## alman3b | Galatasaray, Fenerbahçe ya da Beşiktaş'ı çalıştırmış bir Alman teknik direktör | 2025'e kadar
+Christoph Daum|daum = 10
+Jupp Derwall|derwall = 34
+Joachim Löw|low = 44
+Karl-Heinz Feldkamp|feldkamp = 56
+Bernd Schuster|schuster = 62
+Michael Skibbe|skibbe = 74
+Werner Lorant|lorant = 88
+
+## gre04 | Euro 2004'ü kazanan Yunanistan kadrosundan bir oyuncu | 2004
+Angelos Charisteas|charisteas = 10
+Traianos Dellas|dellas = 24
+Theodoros Zagorakis|zagorakis = 30
+Giorgos Karagounis|karagounis = 32
+Antonios Nikopolidis|nikopolidis = 38
+Kostas Katsouranis|katsouranis = 44
+Angelos Basinas|basinas = 50
+Stelios Giannakopoulos|stelios|giannakopoulos = 54
+Zisis Vryzas|vryzas = 60
+Giourkas Seitaridis|seitaridis = 64
+Vasilios Tsiartas|tsiartas = 68
+Takis Fyssas|fyssas = 72
+Demis Nikolaidis|nikolaidis = 74
+Michalis Kapsis|kapsis = 78
+Nikos Dabizas|dabizas = 80
+Dimitris Papadopoulos = 84
+Giannis Goumas|goumas = 88
+Kostas Chalkias|chalkias = 90
+Pantelis Kafes|kafes = 92
+Stylianos Venetidis|venetidis = 95
+Vassilios Lakis|lakis = 97
+
+## izlanda | Premier Lig'de forma giymiş bir İzlandalı | 2025'e kadar
+Gylfi Sigurðsson|gylfi|sigurdsson = 12
+Eiður Guðjohnsen|eidur gudjohnsen|gudjohnsen = 18
+Jóhann Berg Guðmundsson|johann berg = 46
+Hermann Hreiðarsson|hreidarsson = 64
+Grétar Steinsson|steinsson = 74
+Heiðar Helguson|helguson = 80
+Guðni Bergsson|bergsson = 86
+Ívar Ingimarsson|ingimarsson = 90
+Brynjar Gunnarsson|gunnarsson = 94

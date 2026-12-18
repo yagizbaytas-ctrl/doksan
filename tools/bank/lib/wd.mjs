@@ -19,8 +19,9 @@ async function req(url, opts = {}, tries = 5) {
       const body = await res.text();
       if (/TimeoutException|timeout/i.test(body) && res.status !== 429) throw new Error(`Sorgu 60 sn sınırını aştı: ${url.slice(0, 80)}`);
       if (k >= tries) throw new Error(`${res.status} ${url.slice(0, 120)}`);
-      const ra = +res.headers.get('retry-after') || 0;
-      await sleep(Math.max(ra * 1000, 2000 * 2 ** k)); continue;
+      const ra = +res.headers.get('retry-after') || 0, ms = Math.min(120000, Math.max(ra * 1000, 2000 * 2 ** k));
+      process.stderr.write(`    ↻ ${res.status} (${new URL(url).host}), ${Math.round(ms / 1000)} sn bekleniyor\n`);
+      await sleep(ms); continue;
     }
     return res;
   }

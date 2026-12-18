@@ -8,7 +8,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import * as P from './params.mjs';
-import { sparql, qid, search, pageviews, flushPV, pool } from './lib/wd.mjs';
+import { sparql, qid, pageviews, flushPV, pool } from './lib/wd.mjs';
 import { build, unluler } from './lib/build.mjs';
 import { scoreQuestion, dagilim, tierOf, HEDEF } from './lib/score.mjs';
 import { bankaOku, soruAnahtari } from './lib/banka.mjs';
@@ -26,17 +26,49 @@ const TIP = {
   kulup: ['Q476028'],
   ulke: ['Q6256', 'Q3624078', 'Q3336843', 'Q7275'],
   odul: null,
+  odul2: ['Q618779', 'Q1407225'],   // doğrudan tip; eşleşmezse ilk arama sonucu alınır ve raporda uyarı çıkar
 };
+// Ülke ve ödüller: tüm etiketler tek sorguda (etiket ya da takma ad tam eşleşmesi), tip filtresi, en çok dilde makalesi olan
+async function cozEtiket(items, tip) {
+  const res = {}, uyar = [], ara = items.filter(it => !it.q);
+  for (const it of items) if (it.q) res[it.key] = it.q;
+  const tipKosul = tip === 'odul'
+    ? 'OPTIONAL { ?x wdt:P31/wdt:P279* wd:Q618779 . BIND(wd:Q618779 AS ?t) }'
+    : 'OPTIONAL { ?x wdt:P31 ?t }';
+  const rows = await sparql(`SELECT ?lab ?x ?sl ?t WHERE {
+  VALUES ?lab { ${ara.map(it => JSON.stringify(it.ara) + '@en').join(' ')} }
+  ?x rdfs:label|skos:altLabel ?lab . ?x wikibase:sitelinks ?sl . ${tipKosul} }`, `çöz: ${tip} (${ara.length})`);
+  const tipler = tip === 'odul' ? ['Q618779'] : TIP.ulke;
+  for (const it of ara) {
+    const c = new Map();
+    for (const r of rows) if (r.lab === it.ara) { const x = qid(r.x); const o = c.get(x) || { sl: +r.sl, t: new Set() }; if (r.t) o.t.add(qid(r.t)); c.set(x, o); }
+    const ok = [...c.entries()].filter(([, o]) => tipler.some(t => o.t.has(t))).sort((a, b) => b[1].sl - a[1].sl);
+    if (ok.length) res[it.key] = ok[0][0];
+  }
+  // Etiketle bulunamayanlar için arama servisine düş
+  const kalan = ara.filter(it => !res[it.key]);
+  if (kalan.length) {
+    const r2 = await coz(kalan, tip === 'odul' ? 'odul2' : tip, true);
+    Object.assign(res, r2.res); uyar.push(...r2.uyar.map(u => u + ' (aramayla)'));
+  }
+  return { res, uyar };
+}
+
 async function coz(items, tip, enBuyuk) {
   const res = {}, uyar = [];
   for (const it of items) {
     if (it.q) { res[it.key] = it.q; continue; }
-    const ids = await search(it.ara, 'en');
+    // Arama SPARQL içindeki EntitySearch servisiyle yapılır (ayrı arama API'si hız sınırına takılıyor)
+    const rows = await sparql(`SELECT ?x ?ord ?sl ?t WHERE {
+  SERVICE wikibase:mwapi { bd:serviceParam wikibase:endpoint "www.wikidata.org" ; wikibase:api "EntitySearch" ;
+    mwapi:search ${JSON.stringify(it.ara)} ; mwapi:language "en" ; mwapi:limit "15" .
+    ?x wikibase:apiOutputItem mwapi:item . ?ord wikibase:apiOrdinal true . }
+  OPTIONAL { ?x wikibase:sitelinks ?sl } OPTIONAL { ?x wdt:P31 ?t } }`, `çöz: ${it.ara}`);
+    const info = new Map();
+    for (const r of rows) { const x = qid(r.x); const o = info.get(x) || { ord: +r.ord, sl: +r.sl || 0, t: new Set() }; if (r.t) o.t.add(qid(r.t)); info.set(x, o); }
+    const ids = [...info.keys()].sort((a, b) => info.get(a).ord - info.get(b).ord);
     if (!ids.length) { uyar.push(`bulunamadı: ${it.ara}`); continue; }
     if (!TIP[tip]) { res[it.key] = ids[0]; continue; }
-    const rows = await sparql(`SELECT ?x ?t ?sl WHERE { VALUES ?x { ${vals(ids)} } ?x wikibase:sitelinks ?sl . OPTIONAL { ?x wdt:P31 ?t } }`, `çöz: ${it.ara}`);
-    const info = new Map();
-    for (const r of rows) { const x = qid(r.x); const o = info.get(x) || { sl: +r.sl, t: new Set() }; if (r.t) o.t.add(qid(r.t)); info.set(x, o); }
     let ok = ids.filter(x => info.get(x) && TIP[tip].some(t => info.get(x).t.has(t)));
     if (enBuyuk) ok.sort((a, b) => info.get(b).sl - info.get(a).sl);
     if (!ok.length) { ok = ids; uyar.push(`tip doğrulanamadı, ilk sonuç alındı: ${it.ara} → ${ids[0]}`); }
@@ -47,31 +79,34 @@ async function coz(items, tip, enBuyuk) {
 
 // ---------- 2) Varlık bilgisi (etiket, makale, dil sayısı, uyruk, mevki…) ----------
 async function meta(qs, ent) {
-  const need = [...new Set(qs)].filter(q => !ent[q]);
-  for (const [bi, b] of chunk(need, 60).entries()) {
+  // Çapraz çarpım üretmeyen "x, özellik, değer" satırları: WDQS işlem bütçesini korur
+  const need = [...new Set(qs)].filter(q => !ent[q]), N = 250, parts = chunk(need, N);
+  for (const [bi, b] of parts.entries()) {
     const rows = await sparql(`
-SELECT ?x ?sl ?trL ?enL ?trT ?enT
-  (GROUP_CONCAT(DISTINCT ?alt; separator="||") AS ?alts) (GROUP_CONCAT(DISTINCT ?ns; separator=" ") AS ?nsS)
-  (GROUP_CONCAT(DISTINCT ?cz; separator=" ") AS ?czS) (GROUP_CONCAT(DISTINCT ?t; separator=" ") AS ?tS)
-  (GROUP_CONCAT(DISTINCT ?pos; separator=" ") AS ?posS) (GROUP_CONCAT(DISTINCT ?oc; separator=" ") AS ?ocS)
-WHERE {
+SELECT ?x ?p ?v ?lg WHERE {
   VALUES ?x { ${vals(b)} }
-  OPTIONAL { ?x wikibase:sitelinks ?sl }
-  OPTIONAL { ?x rdfs:label ?trL FILTER(LANG(?trL) = "tr") }
-  OPTIONAL { ?x rdfs:label ?enL FILTER(LANG(?enL) = "en") }
-  OPTIONAL { ?trA schema:about ?x ; schema:isPartOf <https://tr.wikipedia.org/> ; schema:name ?trT }
-  OPTIONAL { ?enA schema:about ?x ; schema:isPartOf <https://en.wikipedia.org/> ; schema:name ?enT }
-  OPTIONAL { ?x skos:altLabel ?alt FILTER(LANG(?alt) = "tr" || LANG(?alt) = "en") }
-  OPTIONAL { ?x wdt:P1532 ?ns } OPTIONAL { ?x wdt:P27 ?cz } OPTIONAL { ?x wdt:P31 ?t }
-  OPTIONAL { ?x wdt:P413 ?pos } OPTIONAL { ?x wdt:P106 ?oc }
-} GROUP BY ?x ?sl ?trL ?enL ?trT ?enT`, `varlık bilgisi ${bi + 1}/${Math.ceil(need.length / 60)}`);
-    const sp = s => (s ? s.split(' ').filter(Boolean).map(qid) : []);
+  { ?x wikibase:sitelinks ?v . BIND("sl" AS ?p) }
+  UNION { ?x rdfs:label ?v . FILTER(LANG(?v) IN ("tr", "en", "mul")) BIND("L" AS ?p) BIND(LANG(?v) AS ?lg) }
+  UNION { ?x skos:altLabel ?v . FILTER(LANG(?v) IN ("tr", "en", "mul")) BIND("A" AS ?p) }
+  UNION { ?a schema:about ?x ; schema:isPartOf <https://tr.wikipedia.org/> ; schema:name ?v . BIND("trT" AS ?p) }
+  UNION { ?a schema:about ?x ; schema:isPartOf <https://en.wikipedia.org/> ; schema:name ?v . BIND("enT" AS ?p) }
+  UNION { ?x wdt:P1532 ?v . BIND("ns" AS ?p) }
+  UNION { ?x wdt:P27 ?v . BIND("cit" AS ?p) }
+  UNION { ?x wdt:P31 ?v . BIND("types" AS ?p) }
+  UNION { ?x wdt:P413 ?v . BIND("pos" AS ?p) }
+  UNION { ?x wdt:P106 ?v . BIND("occ" AS ?p) }
+}`, `varlık bilgisi ${bi + 1}/${parts.length}`);
+    for (const q of b) ent[q] ||= { sl: 0, alts: [], ns: [], cit: [], types: [], pos: [], occ: [] };
     for (const r of rows) {
-      const x = qid(r.x);
-      if (ent[x]) continue;   // aynı öğe için birden çok etiket satırı gelirse ilki yeter
-      ent[x] = { trL: r.trL, enL: r.enL, trT: r.trT, enT: r.enT, sl: +r.sl || 0, alts: r.alts ? r.alts.split('||') : [],
-        ns: sp(r.nsS), cit: sp(r.czS), types: sp(r.tS), pos: sp(r.posS), occ: sp(r.ocS) };
+      const e = ent[qid(r.x)]; if (!e) continue;
+      if (r.p === 'sl') e.sl = +r.v;
+      else if (r.p === 'L') e[r.lg === 'tr' ? 'trL' : r.lg === 'en' ? 'enL' : 'mulL'] = r.v;
+      else if (r.p === 'A') e.alts.push(r.v);
+      else if (r.p === 'trT' || r.p === 'enT') e[r.p] = r.v;
+      else e[r.p].push(qid(r.v));
     }
+    // "mul" (dilden bağımsız) etiket: tr/en yoksa İngilizce yerine geçer
+    for (const q of b) { const e = ent[q]; if (!e.enL && e.mulL) e.enL = e.mulL; delete e.mulL; }
   }
 }
 
@@ -80,23 +115,24 @@ async function hamVeri() {
   const H = fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')) : { ent: {} };
   const save = () => fs.writeFileSync(f, JSON.stringify(H));
   log('1/5 Parametreler çözülüyor…');
-  const a = await coz(P.KULUPLER, 'kulup', true), b = await coz(P.ULKELER, 'ulke', false), c = await coz(P.ODULLER, 'odul', false);
+  const a = await coz(P.KULUPLER, 'kulup', true), b = await cozEtiket(P.ULKELER, 'ulke'), c = await cozEtiket(P.ODULLER, 'odul');
   H.cozum = { kulup: a.res, ulke: b.res, odul: c.res };
   H.cozumUyari = [...a.uyar, ...b.uyar, ...c.uyar];
 
   log('2/5 Kadrolar ve teknik direktörler…');
   H.kadro = {}; H.hoca = {};
-  for (const k of P.KULUPLER) {
-    const q = H.cozum.kulup[k.key]; if (!q) continue;
-    H.kadro[k.key] = (await sparql(`SELECT DISTINCT ?x WHERE { ?x wdt:P54 wd:${q} ; wdt:P106 wd:Q937857 . }`, `kadro: ${k.ad}`)).map(r => qid(r.x));
-    H.hoca[k.key] = (await sparql(`SELECT DISTINCT ?x WHERE { { wd:${q} p:P286/ps:P286 ?x } UNION { ?x wdt:P6087 wd:${q} } }`, `hocalar: ${k.ad}`)).map(r => qid(r.x));
-  }
+  const kq = P.KULUPLER.filter(k => H.cozum.kulup[k.key]), byQ = Object.fromEntries(kq.map(k => [H.cozum.kulup[k.key], k.key]));
+  for (const [i, b] of chunk(kq, 5).entries())
+    for (const r of await sparql(`SELECT DISTINCT ?c ?x WHERE { VALUES ?c { ${vals(b.map(k => H.cozum.kulup[k.key]))} } ?x wdt:P54 ?c ; wdt:P106 wd:Q937857 . }`, `kadrolar ${i + 1}/${Math.ceil(kq.length / 5)}`))
+      (H.kadro[byQ[qid(r.c)]] ||= []).push(qid(r.x));
+  for (const r of await sparql(`SELECT DISTINCT ?c ?x WHERE { VALUES ?c { ${vals(Object.keys(byQ))} } { ?c p:P286/ps:P286 ?x } UNION { ?x wdt:P6087 ?c } }`, 'teknik direktörler'))
+    (H.hoca[byQ[qid(r.c)]] ||= []).push(qid(r.x));
   log('3/5 Ödüller…');
   H.odul = {};
-  for (const o of P.ODULLER) {
-    const q = H.cozum.odul[o.key]; if (!q) continue;
-    H.odul[o.key] = (await sparql(`SELECT DISTINCT ?x WHERE { ?x wdt:P166 wd:${q} . }`, `ödül: ${o.ad}`)).map(r => qid(r.x));
-  }
+  const oq = Object.fromEntries(P.ODULLER.filter(o => H.cozum.odul[o.key]).map(o => [H.cozum.odul[o.key], o.key]));
+  if (Object.keys(oq).length)
+    for (const r of await sparql(`SELECT DISTINCT ?o ?x WHERE { VALUES ?o { ${vals(Object.keys(oq))} } ?x wdt:P166 ?o . }`, 'ödüller'))
+      (H.odul[oq[qid(r.o)]] ||= []).push(qid(r.x));
   await meta([...Object.values(H.kadro).flat(), ...Object.values(H.hoca).flat(), ...Object.values(H.odul).flat()], H.ent);
   save();
 
@@ -124,7 +160,7 @@ async function main() {
   const qs = [...new Set(cands.flatMap(c => c.a.map(x => x.q)))];
   if (MODE === 'pv') {
     log(`5/5 Wikipedia görüntülemeleri (${qs.length} kişi/kulüp, tr+en)…`);
-    await pool(qs, 8, async q => { const e = H.ent[q]; e.pvTr = await pageviews('tr.wikipedia', e.trT); e.pvEn = await pageviews('en.wikipedia', e.enT); },
+    await pool(qs, 4, async q => { const e = H.ent[q]; e.pvTr = await pageviews('tr.wikipedia', e.trT); e.pvEn = await pageviews('en.wikipedia', e.enT); },
       (d, n) => { if (d % 250 === 0 || d === n) log(`   ${d}/${n}`); });
     flushPV();
   }
