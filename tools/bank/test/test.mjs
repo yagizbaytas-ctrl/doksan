@@ -43,7 +43,8 @@ t('Puan eğrisi: log ölçek, 10..100, liste uzunluğundan bağımsız', () => {
   // 3 cevaplı soruda da nadir cevap DOKSAN olabilir (eski formülde imkânsızdı)
   assert.ok(rOf([1000, 500, 1])[2] >= 85);
   assert.equal(zorluk(Array(20).fill(30)), 'N');
-  assert.equal(zorluk(Array(10).fill(30)), 'X');
+  assert.equal(zorluk(Array(10).fill(30)), 'N');                 // kısa ama bilinir
+  assert.equal(zorluk([10, 60, 70, 90, 100]), 'X');              // tek bilinen cevap
 });
 
 // ---- Yapay "ham" veri: Wikidata'dan gelecek yapıyla aynı

@@ -1,0 +1,2677 @@
+# Doksan · Avrupa büyük ligleri (Transfermarkt veri seti, dcaribou/transfermarkt-datasets)
+
+## eu-kk-985-631 | Hem Manchester United hem Chelsea formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Mason Mount = 22
+Jadon Sancho = 24
+Juan Mata = 26
+Romelu Lukaku = 26
+Nemanja Matić = 29
+Alejandro Garnacho = 33
+Radamel Falcao = 48
+
+## eu-kk-985-11 | Hem Manchester United hem Arsenal formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Alexis Sánchez = 10
+Mason Greenwood = 21
+Henrikh Mkhitaryan = 27
+Danny Welbeck = 31
+
+## eu-kk-985-418 | Hem Manchester United hem Real Madrid formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Cristiano Ronaldo = 16
+Casemiro = 18
+Raphaël Varane = 19
+Ángel Di María = 36
+Chicharito = 54
+Sergio Reguilón = 65
+
+## eu-kk-985-131 | Hem Manchester United hem Barcelona formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Marcus Rashford = 10
+Alexis Sánchez = 23
+Memphis Depay = 32
+Víctor Valdés = 48
+
+## eu-kk-985-13 | Hem Manchester United hem Atlético Madrid formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Matheus Cunha = 13
+Memphis Depay = 18
+Radamel Falcao = 20
+Sergio Reguilón = 43
+
+## eu-kk-985-368 | Hem Manchester United hem Sevilla formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Anthony Martial = 10
+Alexis Sánchez = 25
+Alex Telles = 32
+Chicharito = 39
+Sergio Reguilón = 43
+Adnan Januzaj = 45
+Hannibal = 63
+
+## eu-kk-985-1049 | Hem Manchester United hem Valencia formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Edinson Cavani = 10
+Nani = 21
+Andreas Pereira = 24
+Largie Ramazani = 46
+
+## eu-kk-985-506 | Hem Manchester United hem Juventus formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Paul Pogba = 12
+Cristiano Ronaldo = 19
+Matthijs de Ligt = 27
+Ángel Di María = 39
+Patrice Evra = 42
+
+## eu-kk-985-46 | Hem Manchester United hem Inter formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Romelu Lukaku = 20
+Christian Eriksen = 24
+Alexis Sánchez = 27
+Henrikh Mkhitaryan = 33
+Ashley Young = 36
+André Onana = 37
+Matteo Darmian = 43
+Nemanja Vidic = 46
+Alex Telles = 47
+
+## eu-kk-985-6195 | Hem Manchester United hem Napoli formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Scott McTominay = 16
+Romelu Lukaku = 17
+Rasmus Højlund = 23
+Edinson Cavani = 28
+Axel Tuanzebe = 66
+
+## eu-kk-985-12 | Hem Manchester United hem Roma formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Romelu Lukaku = 13
+Nemanja Matić = 21
+Chris Smalling = 24
+Henrikh Mkhitaryan = 26
+
+## eu-kk-985-27 | Hem Manchester United hem Bayern Münih formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Matthijs de Ligt = 17
+Bastian Schweinsteiger = 25
+Joshua Zirkzee = 27
+Noussair Mazraoui = 29
+Marcel Sabitzer = 32
+Daley Blind = 32
+
+## eu-kk-985-16 | Hem Manchester United hem Borussia Dortmund formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Jadon Sancho = 10
+Henrikh Mkhitaryan = 27
+Marcel Sabitzer = 31
+Shinji Kagawa = 35
+Adnan Januzaj = 53
+
+## eu-kk-985-583 | Hem Manchester United hem PSG formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Ángel Di María = 19
+Edinson Cavani = 19
+Zlatan Ibrahimović = 28
+Ander Herrera = 31
+Mason Greenwood = 32
+Manuel Ugarte = 33
+Tahith Chong = 87
+
+## eu-kk-281-31 | Hem Manchester City hem Liverpool formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Raheem Sterling = 10
+James Milner = 32
+Kolo Touré = 52
+Mario Balotelli = 54
+
+## eu-kk-281-631 | Hem Manchester City hem Chelsea formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Raheem Sterling = 15
+Kevin De Bruyne = 16
+Cole Palmer = 29
+Mateo Kovacic = 37
+Nathan Aké = 44
+Frank Lampard = 48
+Liam Delap = 61
+Tosin Adarabioyo = 68
+Willy Caballero = 85
+Claudio Gomes = 100
+
+## eu-kk-281-11 | Hem Manchester City hem Arsenal formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Raheem Sterling = 10
+Gabriel Jesus = 18
+Oleksandr Zinchenko = 34
+Bacary Sagna = 48
+
+## eu-kk-281-131 | Hem Manchester City hem Barcelona formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+İlkay Gündoğan = 18
+João Cancelo = 20
+Ferran Torres = 23
+Eric García = 29
+Nico González = 36
+Claudio Bravo = 49
+
+## eu-kk-281-368 | Hem Manchester City hem Sevilla formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Jesús Navas = 13
+Fernando = 29
+Samir Nasri = 30
+Álvaro Negredo = 36
+Nolito = 39
+Stevan Jovetić = 39
+Kelechi Iheanacho = 43
+Karim Rekik = 47
+Rony Lopes = 56
+
+## eu-kk-281-1049 | Hem Manchester City hem Valencia formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+João Cancelo = 14
+Nicolás Otamendi = 25
+Ferran Torres = 26
+Nico González = 33
+Eliaquim Mangala = 33
+Álvaro Negredo = 37
+Bruno Zuculini = 100
+
+## eu-kk-281-5 | Hem Manchester City hem Milan formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Gianluigi Donnarumma = 16
+Kyle Walker = 19
+Tijjani Reijnders = 23
+Brahim Díaz = 31
+Mario Balotelli = 40
+Nigel de Jong = 46
+
+## eu-kk-281-46 | Hem Manchester City hem Inter formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+João Cancelo = 18
+Mateo Kovacic = 23
+Manuel Akanji = 24
+Edin Dzeko = 26
+Aleksandar Kolarov = 37
+Stevan Jovetić = 41
+Maicon = 59
+
+## eu-kk-281-12 | Hem Manchester City hem Roma formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Edin Dzeko = 10
+Aleksandar Kolarov = 22
+Angeliño = 26
+Maicon = 29
+
+## eu-kk-281-16 | Hem Manchester City hem Borussia Dortmund formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Erling Haaland = 10
+İlkay Gündoğan = 22
+Manuel Akanji = 29
+Felix Nmecha = 39
+Sergio Gómez = 65
+
+## eu-kk-31-631 | Hem Liverpool hem Chelsea formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Mohamed Salah = 10
+Raheem Sterling = 17
+Daniel Sturridge = 46
+Victor Moses = 51
+Dominic Solanke = 59
+
+## eu-kk-31-131 | Hem Liverpool hem Barcelona formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Philippe Coutinho = 11
+Luis Suárez = 16
+Thiago Alcántara = 32
+Arthur Melo = 39
+
+## eu-kk-31-5 | Hem Liverpool hem Milan formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Suso = 11
+Divock Origi = 23
+Mario Balotelli = 24
+Fabio Borini = 37
+Pepe Reina = 38
+
+## eu-kk-31-12 | Hem Liverpool hem Roma formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Mohamed Salah = 10
+Alisson = 18
+Georginio Wijnaldum = 32
+Konstantinos Tsimikas = 52
+
+## eu-kk-31-27 | Hem Liverpool hem Bayern Münih formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Sadio Mané = 17
+Philippe Coutinho = 21
+Thiago Alcántara = 27
+Luis Díaz = 31
+Ryan Gravenberch = 32
+Emre Can = 44
+Xherdan Shaqiri = 52
+Pepe Reina = 69
+
+## eu-kk-31-15 | Hem Liverpool hem Bayer Leverkusen formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Florian Wirtz = 10
+Jeremie Frimpong = 24
+Emre Can = 29
+Jarell Quansah = 36
+
+## eu-kk-631-11 | Hem Chelsea hem Arsenal formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Kai Havertz = 26
+Raheem Sterling = 28
+Jorginho = 29
+Willian = 30
+Pierre-Emerick Aubameyang = 33
+Kepa Arrizabalaga = 37
+Olivier Giroud = 39
+David Luiz = 42
+Petr Cech = 42
+Noni Madueke = 43
+Joe Willock = 55
+
+## eu-kk-631-418 | Hem Chelsea hem Real Madrid formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Eden Hazard = 14
+Thibaut Courtois = 22
+Antonio Rüdiger = 31
+Mateo Kovacic = 35
+Kepa Arrizabalaga = 38
+Álvaro Morata = 38
+Gonzalo Higuaín = 47
+Michael Essien = 62
+
+## eu-kk-631-131 | Hem Chelsea hem Barcelona formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Cesc Fàbregas = 22
+Marcos Alonso = 27
+Andreas Christensen = 28
+Pedro = 28
+João Félix = 29
+Marc Cucurella = 30
+Pierre-Emerick Aubameyang = 40
+Oriol Romeu = 66
+Marc Guiu = 72
+
+## eu-kk-631-13 | Hem Chelsea hem Atlético Madrid formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Saúl Ñíguez = 22
+Thibaut Courtois = 30
+César Azpilicueta = 30
+João Félix = 31
+Diego Costa = 32
+Álvaro Morata = 34
+Fernando Torres = 36
+Conor Gallagher = 41
+Filipe Luís = 46
+Radamel Falcao = 53
+
+## eu-kk-631-506 | Hem Chelsea hem Juventus formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Álvaro Morata = 14
+Gonzalo Higuaín = 17
+Juan Cuadrado = 21
+Denis Zakaria = 47
+Renato Veiga = 56
+Jérémie Boga = 60
+
+## eu-kk-631-5 | Hem Chelsea hem Milan formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Christian Pulisic = 25
+Fikayo Tomori = 29
+Christopher Nkunku = 35
+Ruben Loftus-Cheek = 36
+Olivier Giroud = 37
+João Félix = 37
+Tammy Abraham = 37
+Álvaro Morata = 37
+Fernando Torres = 38
+Tiemoué Bakayoko = 43
+Gonzalo Higuaín = 45
+Michael Essien = 59
+Alexandre Pato = 73
+Asmir Begovic = 73
+Marco van Ginkel = 78
+
+## eu-kk-631-46 | Hem Chelsea hem Inter formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Romelu Lukaku = 10
+Mateo Kovacic = 14
+Victor Moses = 36
+Juan Cuadrado = 49
+
+## eu-kk-631-6195 | Hem Chelsea hem Napoli formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Kalidou Koulibaly = 17
+Jorginho = 19
+Gonzalo Higuaín = 27
+Romelu Lukaku = 30
+Kevin De Bruyne = 38
+Tiemoué Bakayoko = 44
+Billy Gilmour = 56
+Nathaniel Chalobah = 84
+
+## eu-kk-631-12 | Hem Chelsea hem Roma formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Mohamed Salah = 21
+Antonio Rüdiger = 25
+Romelu Lukaku = 28
+Tammy Abraham = 29
+Nemanja Matić = 32
+Pedro = 34
+Emerson = 43
+Ashley Cole = 47
+Davide Zappacosta = 57
+
+## eu-kk-631-16 | Hem Chelsea hem Borussia Dortmund formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Jadon Sancho = 16
+Pierre-Emerick Aubameyang = 22
+Christian Pulisic = 23
+Jamie Gittens = 34
+Michy Batshuayi = 44
+André Schürrle = 44
+Carney Chukwuemeka = 50
+Ian Maatsen = 53
+Aarón Anselmino = 84
+
+## eu-kk-11-418 | Hem Arsenal hem Real Madrid formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Martin Ødegaard = 11
+Mesut Özil = 19
+Dani Ceballos = 22
+Kepa Arrizabalaga = 44
+
+## eu-kk-11-131 | Hem Arsenal hem Barcelona formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Alexis Sánchez = 16
+Pierre-Emerick Aubameyang = 19
+Héctor Bellerín = 25
+Wojciech Szczesny = 31
+Thomas Vermaelen = 45
+Denis Suárez = 50
+Neto = 65
+
+## eu-kk-11-1049 | Hem Arsenal hem Valencia formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Shkodran Mustafi = 19
+Gabriel Paulista = 21
+Cristhian Mosquera = 22
+Francis Coquelin = 23
+Neto = 39
+Mathew Ryan = 61
+
+## eu-kk-11-506 | Hem Arsenal hem Juventus formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Aaron Ramsey = 12
+Wojciech Szczesny = 13
+Stephan Lichtsteiner = 30
+Neto = 57
+Nicklas Bendtner = 65
+
+## eu-kk-11-46 | Hem Arsenal hem Inter formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Alexis Sánchez = 10
+Henrikh Mkhitaryan = 19
+Lukas Podolski = 37
+Cédric Soares = 48
+
+## eu-kk-11-12 | Hem Arsenal hem Roma formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Wojciech Szczesny = 17
+Henrikh Mkhitaryan = 20
+Riccardo Calafiori = 23
+Ainsley Maitland-Niles = 34
+Gervinho = 35
+Thomas Vermaelen = 41
+Mathew Ryan = 81
+
+## eu-kk-11-16 | Hem Arsenal hem Borussia Dortmund formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Pierre-Emerick Aubameyang = 10
+Sokratis Papastathopoulos = 26
+Henrikh Mkhitaryan = 26
+Mikel Merino = 32
+
+## eu-kk-11-15 | Hem Arsenal hem Bayer Leverkusen formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Kai Havertz = 15
+Granit Xhaka = 18
+Bernd Leno = 24
+Piero Hincapié = 26
+
+## eu-kk-148-13 | Hem Tottenham hem Atlético Madrid formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Toby Alderweireld = 17
+Kieran Trippier = 23
+Clément Lenglet = 24
+Conor Gallagher = 26
+Sergio Reguilón = 37
+Matt Doherty = 44
+
+## eu-kk-148-368 | Hem Tottenham hem Sevilla formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Erik Lamela = 16
+Clément Lenglet = 20
+Fernando Llorente = 31
+Sergio Reguilón = 31
+Bryan Gil = 33
+Federico Fazio = 41
+Alejo Veliz = 68
+
+## eu-kk-148-506 | Hem Tottenham hem Juventus formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Rodrigo Bentancur = 14
+Dejan Kulusevski = 16
+Randal Kolo Muani = 27
+Fernando Llorente = 35
+Radu Drăgușin = 47
+
+## eu-kk-148-6195 | Hem Tottenham hem Napoli formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Tanguy Ndombélé = 10
+Fernando Llorente = 21
+Vlad Chiricheș = 36
+Pierluigi Gollini = 49
+
+## eu-kk-148-12 | Hem Tottenham hem Roma formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Erik Lamela = 10
+Federico Fazio = 21
+Iago Falque = 40
+Pierluigi Gollini = 63
+
+## eu-kk-148-27 | Hem Tottenham hem Bayern Münih formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Harry Kane = 10
+Eric Dier = 30
+Pierre-Emile Højbjerg = 37
+Mathys Tel = 39
+João Palhinha = 45
+Ivan Perišić = 47
+
+## eu-kk-148-583 | Hem Tottenham hem PSG formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Lucas Moura = 15
+Randal Kolo Muani = 23
+Giovani Lo Celso = 24
+Xavi Simons = 30
+Serge Aurier = 35
+Benjamin Stambouli = 57
+
+## eu-kk-418-13 | Hem Real Madrid hem Atlético Madrid formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Thibaut Courtois = 13
+Marcos Llorente = 15
+Álvaro Morata = 22
+Sergio Reguilón = 58
+Antonio Adán = 85
+
+## eu-kk-418-368 | Hem Real Madrid hem Sevilla formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Isco = 10
+Sergio Ramos = 17
+Mariano Díaz = 46
+Sergio Reguilón = 48
+Chicharito = 52
+Diego López = 54
+Óscar Rodríguez = 60
+Denis Cheryshev = 81
+
+## eu-kk-418-506 | Hem Real Madrid hem Juventus formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Cristiano Ronaldo = 12
+Álvaro Morata = 26
+Gonzalo Higuaín = 29
+Ángel Di María = 34
+Sami Khedira = 38
+Danilo = 40
+Dean Huijsen = 47
+
+## eu-kk-418-5 | Hem Real Madrid hem Milan formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Luka Modrić = 17
+Theo Hernández = 24
+Brahim Díaz = 28
+Álvaro Morata = 34
+Luka Jović = 38
+Gonzalo Higuaín = 39
+Kaká = 40
+Michael Essien = 50
+Diego López = 56
+
+## eu-kk-418-6195 | Hem Real Madrid hem Napoli formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Gonzalo Higuaín = 10
+José Callejón = 17
+Raúl Albiol = 27
+Miguel Gutiérrez = 43
+
+## eu-kk-418-12 | Hem Real Madrid hem Roma formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Antonio Rüdiger = 10
+Dean Huijsen = 20
+Diego Llorente = 36
+Borja Mayoral = 38
+
+## eu-kk-418-27 | Hem Real Madrid hem Bayern Münih formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Toni Kroos = 13
+David Alaba = 16
+James Rodríguez = 25
+Xabi Alonso = 36
+Álvaro Odriozola = 55
+
+## eu-kk-418-583 | Hem Real Madrid hem PSG formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Kylian Mbappé = 12
+Marco Asensio = 26
+Ángel Di María = 29
+Sergio Ramos = 31
+Achraf Hakimi = 33
+Keylor Navas = 50
+Alphonse Areola = 63
+Jesé = 65
+Lassana Diarra = 81
+
+## eu-kk-131-13 | Hem Barcelona hem Atlético Madrid formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Antoine Griezmann = 11
+Luis Suárez = 23
+João Félix = 31
+Clément Lenglet = 35
+Memphis Depay = 48
+Arda Turan = 48
+David Villa = 49
+Peru Nolaskoain = 100
+
+## eu-kk-131-368 | Hem Barcelona hem Sevilla formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Ivan Rakitic = 13
+Jules Koundé = 22
+Clément Lenglet = 27
+Alexis Sánchez = 32
+Denis Suárez = 52
+Munir El Haddadi = 54
+Luuk de Jong = 56
+Gerard Deulofeu = 58
+Aleix Vidal = 58
+Sandro Ramírez = 71
+Peru Nolaskoain = 100
+
+## eu-kk-131-1049 | Hem Barcelona hem Valencia formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Ferran Torres = 20
+João Cancelo = 23
+Paco Alcácer = 30
+André Gomes = 36
+Nico González = 41
+Hugo Duro = 42
+Jérémy Mathieu = 45
+Neto = 48
+Jasper Cillessen = 48
+Martín Montoya = 49
+Ilaix Moriba = 49
+Munir El Haddadi = 55
+Oriol Romeu = 61
+Jeison Murillo = 65
+
+## eu-kk-131-506 | Hem Barcelona hem Juventus formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Miralem Pjanić = 21
+Wojciech Szczesny = 25
+Arturo Vidal = 26
+Arthur Melo = 26
+Dani Alves = 29
+João Cancelo = 30
+Neto = 60
+
+## eu-kk-131-5 | Hem Barcelona hem Milan formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Franck Kessié = 10
+João Félix = 19
+Sergiño Dest = 33
+Kevin-Prince Boateng = 42
+Gerard Deulofeu = 45
+Emerson Royal = 46
+Alen Halilovic = 83
+
+## eu-kk-131-46 | Hem Barcelona hem Inter formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Philippe Coutinho = 15
+Alexis Sánchez = 18
+Arturo Vidal = 29
+João Cancelo = 30
+Rafinha = 42
+Jeison Murillo = 52
+Martín Montoya = 57
+
+## eu-kk-131-12 | Hem Barcelona hem Roma formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Miralem Pjanić = 12
+Pedro = 24
+Wojciech Szczesny = 25
+Lucas Digne = 31
+Thomas Vermaelen = 44
+Carles Pérez = 49
+
+## eu-kk-131-27 | Hem Barcelona hem Bayern Münih formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Robert Lewandowski = 12
+Philippe Coutinho = 22
+Thiago Alcántara = 25
+Arturo Vidal = 34
+João Cancelo = 39
+
+## eu-kk-131-16 | Hem Barcelona hem Borussia Dortmund formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Ousmane Dembélé = 17
+Robert Lewandowski = 18
+Pierre-Emerick Aubameyang = 23
+İlkay Gündoğan = 33
+Paco Alcácer = 40
+Marc Bartra = 47
+
+## eu-kk-131-583 | Hem Barcelona hem PSG formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Lionel Messi = 12
+Neymar = 17
+Ousmane Dembélé = 25
+Dani Alves = 44
+Rafinha = 57
+Lucas Digne = 59
+Dro Fernández = 94
+
+## eu-kk-13-368 | Hem Atlético Madrid hem Sevilla formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Saúl Ñíguez = 11
+Clément Lenglet = 31
+Vitolo = 32
+Kévin Gameiro = 37
+Geoffrey Kondogbia = 41
+Óliver Torres = 41
+César Azpilicueta = 44
+Sergio Reguilón = 54
+Luciano Vietto = 55
+Matías Kranevitter = 73
+Javi Montero = 89
+Peru Nolaskoain = 100
+
+## eu-kk-13-1049 | Hem Atlético Madrid hem Valencia formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Rodrigo De Paul = 19
+Geoffrey Kondogbia = 25
+Gabriel Paulista = 28
+Kévin Gameiro = 28
+Samuel Lino = 30
+Daniel Wass = 41
+Luciano Vietto = 46
+Mario Suárez = 50
+Guilherme Siqueira = 62
+Germán Valera = 80
+
+## eu-kk-13-5 | Hem Atlético Madrid hem Milan formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+João Félix = 13
+Álvaro Morata = 17
+Fernando Torres = 22
+Nikola Kalinic = 47
+Alessio Cerci = 53
+José Sosa = 61
+
+## eu-kk-13-46 | Hem Atlético Madrid hem Inter formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Diego Godín = 11
+Miranda = 23
+Geoffrey Kondogbia = 24
+Sime Vrsaljko = 30
+
+## eu-kk-368-1049 | Hem Sevilla hem Valencia formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Kévin Gameiro = 23
+Éver Banega = 25
+Geoffrey Kondogbia = 28
+Álvaro Negredo = 32
+Rafa Mir = 37
+Bryan Gil = 38
+Munir El Haddadi = 40
+Adil Rami = 41
+Denis Cheryshev = 45
+Luciano Vietto = 46
+
+## eu-kk-368-5 | Hem Sevilla hem Milan formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Suso = 14
+Lucas Ocampos = 19
+André Silva = 33
+Carlos Bacca = 36
+Simon Kjær = 40
+Adil Rami = 44
+Gerard Deulofeu = 48
+Diego López = 54
+
+## eu-kk-368-46 | Hem Sevilla hem Inter formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Alexis Sánchez = 16
+Joaquín Correa = 24
+Éver Banega = 28
+Geoffrey Kondogbia = 35
+Alex Telles = 37
+Gary Medel = 41
+Stevan Jovetić = 41
+Lucien Agoumé = 46
+Marco Andreolli = 73
+
+## eu-kk-368-12 | Hem Sevilla hem Roma formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Steven Nzonzi = 17
+Erik Lamela = 21
+Diego Perotti = 22
+Federico Fazio = 24
+Maxime Gonalons = 45
+
+## eu-kk-368-583 | Hem Sevilla hem PSG formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Pablo Sarabia = 17
+Sergio Ramos = 26
+Kévin Gameiro = 28
+Sergio Rico = 30
+Grzegorz Krychowiak = 31
+Salvatore Sirigu = 32
+Tanguy Nianzou = 49
+
+## eu-kk-1049-506 | Hem Valencia hem Juventus formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+João Cancelo = 10
+Simone Zaza = 26
+Neto = 28
+Enzo Barrenechea = 43
+
+## eu-kk-1049-5 | Hem Valencia hem Milan formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Yunus Musah = 18
+Patrick Cutrone = 22
+Alessandro Florenzi = 22
+Samu Castillejo = 24
+Adil Rami = 34
+
+## eu-kk-1049-46 | Hem Valencia hem Inter formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+João Cancelo = 11
+Geoffrey Kondogbia = 20
+Éver Banega = 32
+Jeison Murillo = 34
+Martín Montoya = 40
+
+## eu-kk-1049-12 | Hem Valencia hem Roma formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Alessandro Florenzi = 10
+Justin Kluivert = 20
+Seydou Keita = 34
+Umar Sadiq = 38
+Mathew Ryan = 54
+
+## eu-kk-1049-583 | Hem Valencia hem PSG formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Edinson Cavani = 16
+Carlos Soler = 21
+Gonçalo Guedes = 28
+Kang-in Lee = 32
+Kévin Gameiro = 37
+Juan Bernat = 38
+Alessandro Florenzi = 49
+
+## eu-kk-506-5 | Hem Juventus hem Milan formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Leonardo Bonucci = 22
+Álvaro Morata = 26
+Gonzalo Higuaín = 27
+Adrien Rabiot = 28
+Manuel Locatelli = 31
+Pierre Kalulu = 36
+Mario Mandzukic = 40
+Mattia De Sciglio = 46
+Alessandro Matri = 61
+Marco Storari = 88
+
+## eu-kk-506-46 | Hem Juventus hem Inter formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Juan Cuadrado = 17
+Arturo Vidal = 18
+João Cancelo = 26
+Kwadwo Asamoah = 28
+Hernanes = 37
+Daniel Osvaldo = 52
+Emil Audero = 74
+
+## eu-kk-506-6195 | Hem Juventus hem Napoli formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Gonzalo Higuaín = 10
+Arkadiusz Milik = 21
+Fernando Llorente = 37
+Leonardo Spinazzola = 38
+Emanuele Giaccherini = 60
+
+## eu-kk-506-12 | Hem Juventus hem Roma formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Paulo Dybala = 12
+Miralem Pjanić = 22
+Wojciech Szczesny = 30
+Leandro Paredes = 38
+Leonardo Spinazzola = 45
+Matías Soulé = 47
+Medhi Benatia = 50
+Dean Huijsen = 59
+Daniel Osvaldo = 65
+Luca Pellegrini = 74
+
+## eu-kk-506-398 | Hem Juventus hem Lazio formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Hernanes = 18
+Nicolò Rovella = 18
+Luca Pellegrini = 26
+Alessandro Matri = 29
+Martín Cáceres = 32
+Rômulo = 56
+
+## eu-kk-506-27 | Hem Juventus hem Bayern Münih formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Kingsley Coman = 18
+Matthijs de Ligt = 24
+Arturo Vidal = 28
+Douglas Costa = 28
+Mario Mandzukic = 34
+João Cancelo = 40
+Medhi Benatia = 46
+Emre Can = 49
+
+## eu-kk-506-583 | Hem Juventus hem PSG formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Adrien Rabiot = 22
+Ángel Di María = 22
+Blaise Matuidi = 31
+Gianluigi Buffon = 31
+Moise Kean = 34
+Randal Kolo Muani = 36
+Leandro Paredes = 39
+Dani Alves = 45
+Kingsley Coman = 52
+Timothy Weah = 55
+
+## eu-kk-5-6195 | Hem Milan hem Napoli formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Gonzalo Higuaín = 10
+Tiemoué Bakayoko = 25
+Pepe Reina = 26
+Noah Okafor = 39
+Andrea Petagna = 39
+Pablo Armero = 55
+Gabriel = 87
+
+## eu-kk-5-12 | Hem Milan hem Roma formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Alessio Romagnoli = 22
+Stephan El Shaarawy = 24
+Alessandro Florenzi = 26
+Bryan Cristante = 28
+Tammy Abraham = 29
+Alexis Saelemaekers = 35
+Mattia Destro = 52
+Nikola Kalinic = 53
+Antonio Mirante = 75
+
+## eu-kk-5-398 | Hem Milan hem Lazio formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Alessio Romagnoli = 10
+Lucas Biglia = 29
+Francesco Acerbi = 34
+Pepe Reina = 41
+Mateo Musacchio = 42
+Alessandro Matri = 49
+Daniel Maldini = 59
+Luka Romero = 73
+
+## eu-kk-5-583 | Hem Milan hem PSG formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Gianluigi Donnarumma = 14
+Adrien Rabiot = 25
+Zlatan Ibrahimović = 26
+Christopher Nkunku = 29
+Alessandro Florenzi = 41
+Jérémy Ménez = 48
+Alex = 49
+Yacine Adli = 63
+
+## eu-kk-46-6195 | Hem Inter hem Napoli formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Piotr Zielinski = 14
+Romelu Lukaku = 16
+Matteo Politano = 25
+Juan Jesus = 39
+Walter Gargano = 59
+Rolando = 62
+Hugo Campagnaro = 67
+
+## eu-kk-46-12 | Hem Inter hem Roma formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Romelu Lukaku = 19
+Edin Dzeko = 26
+Radja Nainggolan = 26
+Henrikh Mkhitaryan = 27
+Juan Jesus = 43
+Nicola Zalewski = 45
+Aleksandar Kolarov = 46
+Maicon = 47
+Adem Ljajic = 53
+Davide Santon = 57
+Daniel Osvaldo = 59
+Dodô = 69
+
+## eu-kk-46-398 | Hem Inter hem Lazio formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Stefan de Vrij = 14
+Joaquín Correa = 29
+Antonio Candreva = 29
+Matías Vecino = 33
+Keita Baldé = 36
+Francesco Acerbi = 37
+Hernanes = 41
+Felipe Caicedo = 53
+Juan Pablo Carrizo = 76
+Tommaso Rocchi = 77
+
+## eu-kk-46-27 | Hem Inter hem Bayern Münih formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Ivan Perišić = 21
+Benjamin Pavard = 22
+Philippe Coutinho = 23
+Arturo Vidal = 26
+João Cancelo = 36
+Xherdan Shaqiri = 42
+Yann Sommer = 45
+
+## eu-kk-46-16 | Hem Inter hem Borussia Dortmund formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Ivan Perišić = 18
+Henrikh Mkhitaryan = 19
+Achraf Hakimi = 21
+Manuel Akanji = 22
+
+## eu-kk-46-583 | Hem Inter hem PSG formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Mauro Icardi = 12
+Achraf Hakimi = 18
+Milan Škriniar = 19
+Rafinha = 52
+
+## eu-kk-6195-12 | Hem Napoli hem Roma formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Konstantinos Manolas = 17
+Romelu Lukaku = 19
+Leonardo Spinazzola = 28
+Mário Rui = 35
+Juan Jesus = 36
+Amadou Diawara = 36
+Morgan De Sanctis = 52
+Pierluigi Gollini = 66
+
+## eu-kk-12-27 | Hem Roma hem Bayern Münih formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Mats Hummels = 10
+Medhi Benatia = 24
+Renato Sanches = 26
+Bryan Zaragoza = 58
+
+## eu-kk-12-15 | Hem Roma hem Bayer Leverkusen formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Patrik Schick = 10
+Leon Bailey = 18
+Mario Hermoso = 35
+Sardar Azmoun = 36
+Tin Jedvaj = 45
+
+## eu-kk-12-583 | Hem Roma hem PSG formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Marquinhos = 10
+Alessandro Florenzi = 29
+Leandro Paredes = 29
+Javier Pastore = 33
+Georginio Wijnaldum = 42
+Lucas Digne = 44
+Renato Sanches = 55
+
+## eu-kk-27-16 | Hem Bayern Münih hem Borussia Dortmund formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Robert Lewandowski = 17
+Mats Hummels = 23
+Niklas Süle = 30
+Mario Götze = 32
+Raphaël Guerreiro = 34
+Emre Can = 38
+Marcel Sabitzer = 41
+Ivan Perišić = 53
+Sebastian Rode = 71
+
+## eu-kk-27-15 | Hem Bayern Münih hem Bayer Leverkusen formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Jonathan Tah = 10
+Josip Stanisic = 22
+Emre Can = 36
+Malik Tillman = 37
+Mitchell Weiser = 42
+
+## eu-kk-27-583 | Hem Bayern Münih hem PSG formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Kingsley Coman = 11
+Lucas Hernández = 16
+Juan Bernat = 33
+Renato Sanches = 40
+Eric-Maxim Choupo-Moting = 47
+Tanguy Nianzou = 63
+
+## eu-kk-16-15 | Hem Borussia Dortmund hem Bayer Leverkusen formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Julian Brandt = 12
+Emre Can = 24
+Sven Bender = 35
+Ömer Toprak = 36
+Gonzalo Castro = 40
+André Schürrle = 41
+Jonas Hofmann = 44
+Kevin Kampl = 46
+Manuel Friedrich = 76
+Ayman Azhil = 100
+
+## eu-kk-16-583 | Hem Borussia Dortmund hem PSG formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Ousmane Dembélé = 13
+Achraf Hakimi = 14
+Thomas Meunier = 30
+Abdou Diallo = 37
+
+## eu-kk-15-583 | Hem Bayer Leverkusen hem PSG formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Moussa Diaby = 10
+Nordi Mukiele = 30
+Mitchel Bakker = 32
+Axel Tape = 68
+
+## eu-tk-141-985 | Hem Galatasaray hem Manchester United formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Juan Mata = 10
+Radamel Falcao = 23
+Alex Telles = 25
+Wilfried Zaha = 30
+
+## eu-tk-141-281 | Hem Galatasaray hem Manchester City formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Leroy Sané = 12
+İlkay Gündoğan = 12
+Fernando = 38
+Angeliño = 48
+Nigel de Jong = 60
+
+## eu-tk-141-631 | Hem Galatasaray hem Chelsea formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Hakim Ziyech = 21
+Álvaro Morata = 23
+Juan Mata = 27
+Michy Batshuayi = 28
+Radamel Falcao = 30
+Didier Drogba = 30
+
+## eu-tk-141-148 | Hem Galatasaray hem Tottenham formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Davinson Sánchez = 10
+Tanguy Ndombélé = 19
+Serge Aurier = 36
+Carlos Vinícius = 50
+Gedson Fernandes = 50
+DeAndre Yedlin = 75
+
+## eu-tk-141-131 | Hem Galatasaray hem Barcelona formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+İlkay Gündoğan = 10
+Arda Turan = 13
+Iñaki Peña = 38
+
+## eu-tk-141-13 | Hem Galatasaray hem Atlético Madrid formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Álvaro Morata = 15
+Lucas Torreira = 16
+Radamel Falcao = 25
+Arda Turan = 27
+
+## eu-tk-141-368 | Hem Galatasaray hem Sevilla formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Steven Nzonzi = 18
+Fernando = 22
+Alex Telles = 22
+Marcão = 26
+Mariano = 35
+Lionel Carole = 58
+
+## eu-tk-141-46 | Hem Galatasaray hem Inter formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Mauro Icardi = 10
+Wesley Sneijder = 28
+Alex Telles = 40
+Yuto Nagatomo = 41
+Felipe Melo = 42
+Lukas Podolski = 45
+
+## eu-tk-141-6195 | Hem Galatasaray hem Napoli formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Victor Osimhen = 10
+Dries Mertens = 17
+Tanguy Ndombélé = 33
+Goran Pandev = 47
+Noa Lang = 51
+Blerim Dzemaili = 54
+
+## eu-tk-141-12 | Hem Galatasaray hem Roma formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Nicolò Zaniolo = 12
+Angeliño = 22
+Victor Nelsson = 27
+Steven Nzonzi = 32
+Sérgio Oliveira = 35
+
+## eu-tk-141-16 | Hem Galatasaray hem Borussia Dortmund formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+İlkay Gündoğan = 10
+Michy Batshuayi = 23
+Emre Mor = 54
+Koray Günter = 55
+
+## eu-tk-36-985 | Hem Fenerbahçe hem Manchester United formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Fred = 12
+Robin van Persie = 19
+Nani = 34
+Altay Bayındır = 37
+Sofyan Amrabat = 37
+Joshua King = 48
+
+## eu-tk-36-31 | Hem Fenerbahçe hem Liverpool formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Martin Skrtel = 10
+Victor Moses = 26
+Lazar Markovic = 26
+Ryan Kent = 42
+
+## eu-tk-36-631 | Hem Fenerbahçe hem Chelsea formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+N'Golo Kanté = 10
+Michy Batshuayi = 27
+Victor Moses = 36
+Raúl Meireles = 44
+
+## eu-tk-36-418 | Hem Fenerbahçe hem Real Madrid formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Marco Asensio = 10
+Arda Güler = 17
+Mesut Özil = 32
+
+## eu-tk-36-13 | Hem Fenerbahçe hem Atlético Madrid formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Çağlar Söyüncü = 12
+Diego = 17
+Emre Belözoglu = 27
+José Sosa = 32
+
+## eu-tk-36-368 | Hem Fenerbahçe hem Sevilla formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Youssef En-Nesyri = 11
+Diego Carlos = 16
+Simon Kjær = 35
+Adil Rami = 41
+Diego Perotti = 43
+
+## eu-tk-36-1049 | Hem Fenerbahçe hem Valencia formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Michy Batshuayi = 15
+Roberto Soldado = 17
+Nani = 19
+Adil Rami = 38
+
+## eu-tk-36-506 | Hem Fenerbahçe hem Juventus formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Leonardo Bonucci = 10
+Filip Kostić = 21
+Mauricio Isla = 37
+
+## eu-tk-36-5 | Hem Fenerbahçe hem Milan formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Leonardo Bonucci = 15
+Simon Kjær = 18
+Rade Krunic = 25
+José Sosa = 33
+Adil Rami = 35
+
+## eu-tk-36-46 | Hem Fenerbahçe hem Inter formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Milan Škriniar = 10
+Edin Dzeko = 21
+Victor Moses = 46
+
+## eu-tk-36-12 | Hem Fenerbahçe hem Roma formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Edin Dzeko = 10
+Cengiz Ünder = 20
+Diego Perotti = 26
+Salih Uçan = 54
+
+## eu-tk-36-398 | Hem Fenerbahçe hem Lazio formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Mattéo Guendouzi = 10
+Nani = 20
+Vedat Muriqi = 28
+
+## eu-tk-36-583 | Hem Fenerbahçe hem PSG formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Marco Asensio = 10
+Milan Škriniar = 13
+Gregory van der Wiel = 35
+
+## eu-tk-114-985 | Hem Beşiktaş hem Manchester United formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Eric Bailly = 10
+Shinji Kagawa = 21
+Wout Weghorst = 22
+
+## eu-tk-114-631 | Hem Beşiktaş hem Chelsea formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Tammy Abraham = 11
+Michy Batshuayi = 14
+Demba Ba = 25
+
+## eu-tk-114-11 | Hem Beşiktaş hem Arsenal formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Alex Oxlade-Chamberlain = 10
+Gabriel Paulista = 23
+Mohamed Elneny = 26
+
+## eu-tk-114-148 | Hem Beşiktaş hem Tottenham formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Dele Alli = 10
+Gedson Fernandes = 33
+Georges-Kevin N'Koudou = 48
+
+## eu-tk-114-131 | Hem Beşiktaş hem Barcelona formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Adriano = 11
+Miralem Pjanić = 11
+Kevin-Prince Boateng = 42
+Douglas = 65
+
+## eu-tk-114-13 | Hem Beşiktaş hem Atlético Madrid formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Gabriel Paulista = 12
+José Sosa = 15
+Javi Montero = 23
+
+## eu-tk-114-368 | Hem Beşiktaş hem Sevilla formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Ciro Immobile = 13
+Álvaro Negredo = 16
+Gary Medel = 23
+Javi Montero = 39
+
+## eu-tk-114-1049 | Hem Beşiktaş hem Valencia formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Gabriel Paulista = 12
+Álvaro Negredo = 20
+Michy Batshuayi = 22
+Víctor Ruiz = 34
+
+## eu-tk-114-5 | Hem Beşiktaş hem Milan formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Ante Rebić = 11
+Tammy Abraham = 17
+Kevin-Prince Boateng = 29
+José Sosa = 36
+
+## eu-tk-114-46 | Hem Beşiktaş hem Inter formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+João Mário = 14
+Gary Medel = 22
+Kristjan Asllani = 23
+Adem Ljajic = 25
+
+## eu-tk-114-12 | Hem Beşiktaş hem Roma formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Miralem Pjanić = 11
+Tammy Abraham = 20
+Cengiz Ünder = 27
+Adem Ljajic = 35
+Salih Uçan = 50
+
+## eu-tk-114-16 | Hem Beşiktaş hem Borussia Dortmund formasıyla resmi maça çıkmış bir futbolcu | 2012–2026
+Ciro Immobile = 13
+Shinji Kagawa = 15
+Michy Batshuayi = 20
+
+## eu-der-418-131 | El Clásico (Real Madrid–Barcelona) maçında gol atmış bir futbolcu | 2012–2026
+Lionel Messi = 23
+Vinicius Junior = 32
+Cristiano Ronaldo = 35
+Karim Benzema = 40
+Luis Suárez = 41
+Federico Valverde = 49
+Kylian Mbappé = 50
+Neymar = 52
+Raphinha = 53
+Jude Bellingham = 53
+Lamine Yamal = 53
+Robert Lewandowski = 54
+Rodrygo = 54
+Pedri = 56
+Raphaël Varane = 61
+Marco Asensio = 61
+Sergio Ramos = 63
+Gareth Bale = 63
+Ivan Rakitic = 64
+Andrés Iniesta = 66
+Ferran Torres = 66
+Casemiro = 67
+Jordi Alba = 67
+Marcelo = 69
+Fermín López = 69
+Sergi Roberto = 70
+Gerard Piqué = 71
+Lucas Vázquez = 71
+Aurélien Tchouaméni = 71
+Philippe Coutinho = 72
+Ansu Fati = 73
+Gavi = 74
+Ronald Araujo = 75
+Jules Koundé = 77
+Ángel Di María = 78
+James Rodríguez = 79
+Alejandro Balde = 80
+Xavi = 81
+David Alaba = 82
+Alexis Sánchez = 84
+Eric García = 86
+Cesc Fàbregas = 87
+Pepe = 89
+Marcus Rashford = 90
+Arturo Vidal = 91
+Pedro = 91
+Andreas Christensen = 92
+Gonzalo Higuaín = 93
+Pierre-Emerick Aubameyang = 94
+İlkay Gündoğan = 97
+Franck Kessié = 98
+Jérémy Mathieu = 100
+Luuk de Jong = 100
+Aleix Vidal = 100
+Marc Bartra = 100
+Jesé = 100
+Mariano Díaz = 100
+Malcom = 100
+Óscar Mingueza = 100
+Gonzalo García = 100
+
+## eu-der-418-13 | Madrid derbisinde gol atmış bir futbolcu | 2012–2026
+Antoine Griezmann = 25
+Cristiano Ronaldo = 26
+Vinicius Junior = 38
+Karim Benzema = 43
+Federico Valverde = 43
+Rodrygo = 45
+Koke = 50
+Sergio Ramos = 51
+Saúl Ñíguez = 52
+Casemiro = 55
+Álvaro Morata = 55
+Kylian Mbappé = 56
+Gareth Bale = 57
+Toni Kroos = 58
+Isco = 59
+Julián Alvarez = 59
+Diego Costa = 60
+Marcos Llorente = 61
+Marco Asensio = 61
+Daniel Carvajal = 62
+Marcelo = 63
+José María Giménez = 63
+Ángel Correa = 65
+Yannick Carrasco = 68
+Brahim Díaz = 68
+Éder Militão = 70
+Fernando Torres = 71
+Ángel Di María = 72
+James Rodríguez = 73
+Arda Güler = 73
+Diego Godín = 74
+Ferland Mendy = 74
+Mario Hermoso = 75
+Antonio Rüdiger = 76
+Nahuel Molina = 76
+Pepe = 77
+Luis Suárez = 77
+Alexander Sørloth = 86
+Conor Gallagher = 86
+Robin Le Normand = 88
+Mesut Özil = 90
+Radamel Falcao = 91
+Samuel Lino = 91
+Gabi = 92
+Miranda = 95
+Rodrigo Riquelme = 96
+Ademola Lookman = 97
+Chicharito = 100
+Joselu = 100
+Jesé = 100
+Luciano Vietto = 100
+Álvaro Rodríguez = 100
+
+## eu-der-985-281 | Manchester derbisinde gol atmış bir futbolcu | 2012–2026
+Phil Foden = 26
+Erling Haaland = 28
+Kevin De Bruyne = 35
+Sergio Agüero = 37
+Marcus Rashford = 37
+Bernardo Silva = 40
+Bruno Fernandes = 42
+Anthony Martial = 45
+İlkay Gündoğan = 50
+Paul Pogba = 53
+Wayne Rooney = 57
+David Silva = 58
+Riyad Mahrez = 60
+Yaya Touré = 63
+Jack Grealish = 63
+Leroy Sané = 65
+Juan Mata = 67
+Luke Shaw = 67
+Scott McTominay = 67
+Jadon Sancho = 67
+Alejandro Garnacho = 68
+Nicolás Otamendi = 69
+Josko Gvardiol = 69
+Jérémy Doku = 69
+Kobbie Mainoo = 73
+Chris Smalling = 74
+Antony = 74
+Vincent Kompany = 76
+Ashley Young = 77
+Edin Dzeko = 77
+Robin van Persie = 78
+Amad Diallo = 79
+Marouane Fellaini = 80
+Bryan Mbeumo = 84
+Samir Nasri = 85
+Pablo Zabaleta = 85
+James Milner = 88
+Zlatan Ibrahimović = 88
+Patrick Dorgu = 92
+Kelechi Iheanacho = 97
+
+## eu-der-11-148 | Kuzey Londra derbisi (Arsenal–Tottenham) maçında gol atmış bir futbolcu | 2012–2026
+Harry Kane = 14
+Heung-min Son = 28
+Bukayo Saka = 37
+Martin Ødegaard = 49
+Alexandre Lacazette = 50
+Pierre-Emerick Aubameyang = 51
+Christian Eriksen = 53
+Dele Alli = 55
+Gabriel = 59
+Alexis Sánchez = 60
+Aaron Ramsey = 60
+Toby Alderweireld = 64
+Granit Xhaka = 64
+Eric Dier = 64
+Mesut Özil = 65
+Gareth Bale = 65
+Eberechi Eze = 65
+Kai Havertz = 67
+Olivier Giroud = 68
+Leandro Trossard = 68
+Cristian Romero = 68
+Gabriel Jesus = 68
+Richarlison = 69
+Santi Cazorla = 71
+Thomas Partey = 71
+Viktor Gyökeres = 72
+Erik Lamela = 73
+Alex Oxlade-Chamberlain = 74
+Per Mertesacker = 76
+Lucas Torreira = 77
+Theo Walcott = 78
+Shkodran Mustafi = 79
+Emile Smith Rowe = 79
+Randal Kolo Muani = 80
+Tomas Rosicky = 89
+Kieran Gibbs = 89
+Emmanuel Adebayor = 90
+Aaron Lennon = 90
+Lukas Podolski = 90
+Nacer Chadli = 92
+
+## eu-der-31-985 | Liverpool–Manchester United maçında gol atmış bir futbolcu | 2012–2026
+Mohamed Salah = 13
+Marcus Rashford = 33
+Roberto Firmino = 41
+Sadio Mané = 45
+Bruno Fernandes = 46
+Cody Gakpo = 51
+Virgil van Dijk = 53
+Luis Díaz = 53
+Philippe Coutinho = 55
+Anthony Martial = 56
+Juan Mata = 58
+Wayne Rooney = 61
+Harry Maguire = 62
+Diogo Jota = 63
+Dominik Szoboszlai = 64
+Alexis Mac Allister = 64
+Darwin Núñez = 64
+Steven Gerrard = 66
+Jadon Sancho = 67
+Scott McTominay = 68
+Kobbie Mainoo = 68
+Robin van Persie = 69
+Daniel Sturridge = 70
+Jesse Lingard = 72
+Luis Suárez = 73
+Naby Keïta = 73
+Amad Diallo = 73
+Antony = 74
+Mason Greenwood = 75
+James Milner = 77
+Lisandro Martínez = 78
+Ander Herrera = 79
+Harvey Elliott = 80
+Adam Lallana = 83
+Daley Blind = 85
+Bryan Mbeumo = 85
+Matheus Cunha = 85
+Benjamin Sesko = 87
+Zlatan Ibrahimović = 89
+Xherdan Shaqiri = 89
+Nemanja Vidic = 90
+Christian Benteke = 95
+Rafael = 99
+
+## eu-der-5-46 | Milano derbisinde gol atmış bir futbolcu | 2012–2026
+Lautaro Martínez = 19
+Mauro Icardi = 34
+Rafael Leão = 38
+Romelu Lukaku = 40
+Marcelo Brozović = 43
+Stefan de Vrij = 44
+Hakan Çalhanoğlu = 45
+Federico Dimarco = 51
+Ivan Perišić = 54
+Christian Pulisic = 54
+Marcus Thuram = 54
+Suso = 55
+Theo Hernández = 56
+Henrikh Mkhitaryan = 57
+Alessio Romagnoli = 59
+Tijjani Reijnders = 59
+Zlatan Ibrahimović = 61
+Fikayo Tomori = 61
+Olivier Giroud = 65
+Edin Dzeko = 66
+Christian Eriksen = 66
+Antonio Candreva = 68
+Matías Vecino = 71
+Ante Rebić = 71
+Luka Jović = 71
+Davide Frattesi = 73
+Tammy Abraham = 74
+Tiemoué Bakayoko = 79
+Patrick Cutrone = 79
+Matteo Gabbia = 79
+Fredy Guarín = 81
+Stephan El Shaarawy = 81
+Francesco Acerbi = 82
+Robin Gosens = 82
+Nigel de Jong = 83
+Rodrigo Palacio = 83
+Carlos Bacca = 83
+Cristian Zapata = 85
+Mateo Musacchio = 88
+M'Baye Niang = 90
+Walter Samuel = 92
+Jérémy Ménez = 93
+Mehdi Taremi = 93
+Pervis Estupiñán = 93
+Alex = 95
+Joel Obi = 100
+Ezequiel Schelotto = 100
+
+## eu-der-506-46 | Derby d'Italia (Juventus–Inter) maçında gol atmış bir futbolcu | 2012–2026
+Lautaro Martínez = 30
+Paulo Dybala = 33
+Mauro Icardi = 35
+Cristiano Ronaldo = 41
+Nicolò Barella = 44
+Álvaro Morata = 46
+Dušan Vlahović = 47
+Ivan Perišić = 48
+Marcelo Brozović = 48
+Arturo Vidal = 50
+Juan Cuadrado = 50
+Hakan Çalhanoğlu = 50
+Romelu Lukaku = 52
+Kenan Yıldız = 52
+Gonzalo Higuaín = 55
+Leonardo Bonucci = 55
+Alex Sandro = 57
+Federico Dimarco = 58
+Marcus Thuram = 61
+Alexis Sánchez = 62
+Adrien Rabiot = 62
+Piotr Zielinski = 63
+Giorgio Chiellini = 65
+Manuel Locatelli = 66
+Henrikh Mkhitaryan = 68
+Denzel Dumfries = 68
+Weston McKennie = 68
+Claudio Marchisio = 69
+Douglas Costa = 70
+Stephan Lichtsteiner = 71
+Andrea Cambiaso = 71
+Mario Mandzukic = 73
+Filip Kostić = 73
+Carlos Tevez = 75
+Khéphren Thuram = 75
+Aaron Ramsey = 77
+Edin Dzeko = 78
+Francisco Conceição = 78
+Rodrigo Palacio = 79
+Nicolò Fagioli = 81
+Pio Esposito = 81
+Diego Milito = 84
+Radja Nainggolan = 84
+Timothy Weah = 87
+Lloyd Kelly = 88
+Fabio Quagliarella = 93
+Alessandro Matri = 97
+Rolando = 100
+Vasilije Adžić = 100
+
+## eu-der-12-398 | Roma derbisinde gol atmış bir futbolcu | 2012–2026
+Ciro Immobile = 30
+Sergej Milinković-Savić = 30
+Lorenzo Pellegrini = 36
+Luis Alberto = 38
+Felipe Anderson = 40
+Mohamed Salah = 44
+Gianluca Mancini = 47
+Edin Dzeko = 48
+Radja Nainggolan = 50
+Stephan El Shaarawy = 50
+Francesco Totti = 52
+Miralem Pjanić = 53
+Pedro = 54
+Tammy Abraham = 56
+Daniele De Rossi = 57
+Alessio Romagnoli = 57
+Mattia Zaccagni = 57
+Alessandro Florenzi = 58
+Keita Baldé = 61
+Antonio Candreva = 65
+Diego Perotti = 66
+Jordan Veretout = 66
+Miroslav Klose = 67
+Henrikh Mkhitaryan = 67
+Senad Lulic = 67
+Roger Ibañez = 67
+Kevin Strootman = 68
+Aleksandar Kolarov = 69
+Matías Soulé = 71
+Francesco Acerbi = 74
+Danilo Cataldi = 75
+Federico Fazio = 76
+Hernanes = 76
+Marco Parolo = 76
+Gervinho = 79
+Stefano Mauri = 82
+Felipe Caicedo = 82
+Erik Lamela = 83
+Adem Ljajic = 84
+Dusan Basta = 87
+Alexis Saelemaekers = 87
+Filip Djordjevic = 97
+Federico Balzaretti = 98
+Mapou Yanga-Mbiwa = 99
+
+## eu-der-27-16 | Der Klassiker (Bayern–Dortmund) maçında gol atmış bir futbolcu | 2012–2026
+Robert Lewandowski = 17
+Thomas Müller = 29
+Marco Reus = 42
+Harry Kane = 45
+Joshua Kimmich = 45
+Serge Gnabry = 47
+Erling Haaland = 49
+Pierre-Emerick Aubameyang = 50
+Jamal Musiala = 53
+Mats Hummels = 56
+Arjen Robben = 57
+David Alaba = 58
+Leroy Sané = 58
+Leon Goretzka = 59
+Kingsley Coman = 59
+Mario Götze = 60
+Julian Brandt = 60
+Jadon Sancho = 64
+Franck Ribéry = 67
+Raphaël Guerreiro = 67
+Michael Olise = 67
+Javi Martínez = 69
+Jérôme Boateng = 71
+Emre Can = 71
+Dayot Upamecano = 71
+İlkay Gündoğan = 75
+Karim Adeyemi = 76
+Nico Schlotterbeck = 77
+Toni Kroos = 78
+Henrikh Mkhitaryan = 78
+Christian Pulisic = 78
+Ousmane Dembélé = 79
+James Rodríguez = 82
+Donyell Malen = 82
+Arturo Vidal = 83
+Corentin Tolisso = 83
+Jamie Gittens = 83
+Mario Mandzukic = 87
+Paco Alcácer = 87
+Maximilian Beier = 88
+Julian Ryerson = 89
+Youssoufa Moukoko = 91
+Waldemar Anton = 96
+Mario Gómez = 100
+Jonas Hofmann = 100
+Kevin Großkreutz = 100
+Anthony Modeste = 100
+Andriy Yarmolenko = 100
+Marc Bartra = 100
+Daniel Svensson = 100
+
+## eu-der-31-631 | Liverpool–Chelsea maçında gol atmış bir futbolcu | 2012–2026
+Mohamed Salah = 25
+Sadio Mané = 29
+Eden Hazard = 32
+Trent Alexander-Arnold = 43
+Virgil van Dijk = 44
+Philippe Coutinho = 46
+Roberto Firmino = 46
+Willian = 51
+N'Golo Kanté = 54
+Enzo Fernández = 55
+Luis Díaz = 58
+Cole Palmer = 59
+Georginio Wijnaldum = 60
+Moisés Caicedo = 60
+Dominik Szoboszlai = 61
+Mason Mount = 62
+Jordan Henderson = 63
+Jorginho = 63
+Christian Pulisic = 63
+Luis Suárez = 64
+Kai Havertz = 64
+Cody Gakpo = 64
+Ryan Gravenberch = 64
+Diego Costa = 66
+Curtis Jones = 66
+Diogo Jota = 67
+Mateo Kovacic = 68
+John Terry = 69
+Naby Keïta = 70
+Oscar = 71
+Olivier Giroud = 73
+Steven Gerrard = 74
+Daniel Sturridge = 74
+Emre Can = 74
+Alex Oxlade-Chamberlain = 75
+David Luiz = 76
+Christopher Nkunku = 77
+Nicolas Jackson = 77
+Gary Cahill = 78
+Ramires = 78
+Tammy Abraham = 79
+Estêvão = 81
+Dejan Lovren = 82
+Ross Barkley = 85
+Martin Skrtel = 86
+Christian Benteke = 86
+Axel Disasi = 86
+Conor Bradley = 88
+Samuel Eto'o = 92
+Demba Ba = 97
+
+## eu-der-11-631 | Arsenal–Chelsea maçında gol atmış bir futbolcu | 2012–2026
+Eden Hazard = 24
+Bukayo Saka = 38
+Kai Havertz = 44
+Martin Ødegaard = 46
+Gabriel Martinelli = 48
+Pierre-Emerick Aubameyang = 50
+César Azpilicueta = 51
+Jorginho = 51
+Alexandre Lacazette = 54
+Ben White = 54
+Declan Rice = 55
+Marcos Alonso = 56
+Gabriel = 56
+William Saliba = 56
+Alexis Sánchez = 57
+Cole Palmer = 57
+Diego Costa = 59
+Reece James = 59
+Granit Xhaka = 60
+Héctor Bellerín = 60
+Olivier Giroud = 61
+Mesut Özil = 62
+Aaron Ramsey = 63
+Oscar = 63
+Cesc Fàbregas = 64
+Gabriel Jesus = 64
+Leandro Trossard = 65
+Pedro = 67
+Christian Pulisic = 67
+Eddie Nketiah = 67
+Theo Walcott = 69
+Timo Werner = 69
+Alex Iwobi = 70
+Tammy Abraham = 70
+Emile Smith Rowe = 70
+Jurriën Timber = 70
+Noni Madueke = 70
+Alex Oxlade-Chamberlain = 71
+Mikel Merino = 71
+Pedro Neto = 71
+Trevoh Chalobah = 72
+Fernando Torres = 73
+Juan Mata = 73
+Laurent Koscielny = 73
+Romelu Lukaku = 73
+Álvaro Morata = 74
+Kurt Zouma = 74
+Martín Zubimendi = 74
+Viktor Gyökeres = 75
+Mykhaylo Mudryk = 76
+Frank Lampard = 77
+Jack Wilshere = 77
+Alejandro Garnacho = 78
+Mohamed Salah = 79
+Victor Moses = 84
+Henrikh Mkhitaryan = 85
+Sead Kolasinac = 85
+André Schürrle = 87
+Samuel Eto'o = 89
+Gervinho = 100
+
+## eu-kral-GB1 | Premier Lig gol krallığı yaşamış bir futbolcu | 2012–2026
+Harry Kane = 24
+Mohamed Salah = 24
+Sadio Mané = 26
+Erling Haaland = 30
+Heung-min Son = 31
+Sergio Agüero = 36
+Pierre-Emerick Aubameyang = 44
+Luis Suárez = 51
+Jamie Vardy = 52
+Robin van Persie = 57
+
+## eu-20-GB1 | Premier Lig'de tek sezonda en az 20 gol atmış bir futbolcu | 2012–2026
+Mohamed Salah = 28
+Harry Kane = 30
+Raheem Sterling = 32
+Erling Haaland = 34
+Sadio Mané = 36
+Romelu Lukaku = 40
+Heung-min Son = 40
+Sergio Agüero = 44
+Alexander Isak = 49
+Cole Palmer = 49
+Bryan Mbeumo = 52
+Alexis Sánchez = 53
+Pierre-Emerick Aubameyang = 54
+Luis Suárez = 56
+Jamie Vardy = 61
+Diego Costa = 62
+Robin van Persie = 64
+Gareth Bale = 64
+Yaya Touré = 64
+Danny Ings = 67
+Ivan Toney = 68
+Chris Wood = 68
+Igor Thiago = 70
+Daniel Sturridge = 71
+
+## eu-4g-GB1 | Premier Lig'de tek maçta en az 4 gol atmış bir futbolcu | 2012–2026
+Harry Kane = 27
+Mohamed Salah = 27
+Kevin De Bruyne = 28
+Heung-min Son = 34
+Erling Haaland = 34
+Romelu Lukaku = 35
+Sergio Agüero = 40
+Gabriel Jesus = 40
+Cole Palmer = 42
+Georginio Wijnaldum = 48
+Luis Suárez = 54
+Michail Antonio = 60
+
+## eu-kral-ES1 | La Liga gol krallığı yaşamış bir futbolcu | 2012–2026
+Lionel Messi = 15
+Cristiano Ronaldo = 27
+Luis Suárez = 27
+Karim Benzema = 31
+Kylian Mbappé = 32
+Robert Lewandowski = 35
+Artem Dovbyk = 65
+
+## eu-20-ES1 | La Liga'da tek sezonda en az 20 gol atmış bir futbolcu | 2012–2026
+Lionel Messi = 19
+Antoine Griezmann = 28
+Cristiano Ronaldo = 30
+Luis Suárez = 34
+Neymar = 40
+Kylian Mbappé = 42
+Karim Benzema = 43
+Robert Lewandowski = 47
+Gerard Moreno = 51
+Diego Costa = 54
+Iago Aspas = 55
+Radamel Falcao = 56
+Álvaro Negredo = 62
+Roberto Soldado = 63
+Alexander Sørloth = 65
+Ante Budimir = 70
+Vedat Muriqi = 72
+Cristhian Stuani = 73
+Aritz Aduriz = 77
+Artem Dovbyk = 79
+
+## eu-4g-ES1 | La Liga'da tek maçta en az 4 gol atmış bir futbolcu | 2012–2026
+Antoine Griezmann = 20
+Lionel Messi = 22
+Cristiano Ronaldo = 33
+Neymar = 33
+Luis Suárez = 34
+Gareth Bale = 39
+Santi Mina = 49
+Radamel Falcao = 51
+Yéremy Pino = 54
+Álvaro Negredo = 55
+Alexander Sørloth = 58
+Carlos Vela = 60
+Taty Castellanos = 75
+Alberto Bueno = 76
+
+## eu-kral-IT1 | Serie A gol krallığı yaşamış bir futbolcu | 2012–2026
+Lautaro Martínez = 23
+Mauro Icardi = 26
+Gonzalo Higuaín = 30
+Ciro Immobile = 31
+Victor Osimhen = 32
+Cristiano Ronaldo = 34
+Edin Dzeko = 40
+Fabio Quagliarella = 46
+Luca Toni = 52
+Mateo Retegui = 53
+Edinson Cavani = 56
+
+## eu-20-IT1 | Serie A'da tek sezonda en az 20 gol atmış bir futbolcu | 2012–2026
+Paulo Dybala = 31
+Lautaro Martínez = 34
+Mauro Icardi = 35
+Ciro Immobile = 36
+Gonzalo Higuaín = 36
+Dušan Vlahović = 40
+Cristiano Ronaldo = 41
+Romelu Lukaku = 41
+Victor Osimhen = 42
+Andrea Belotti = 44
+Duván Zapata = 44
+Edin Dzeko = 48
+Dries Mertens = 48
+Luis Muriel = 52
+Fabio Quagliarella = 56
+Krzysztof Piatek = 61
+Mateo Retegui = 63
+Luca Toni = 64
+Edinson Cavani = 65
+Carlos Tevez = 68
+Antonio Di Natale = 73
+Francesco Caputo = 77
+Simy = 86
+
+## eu-4g-IT1 | Serie A'da tek maçta en az 4 gol atmış bir futbolcu | 2012–2026
+Lautaro Martínez = 21
+Mauro Icardi = 25
+Ciro Immobile = 29
+Duván Zapata = 30
+Domenico Berardi = 34
+Dries Mertens = 37
+Giovanni Simeone = 39
+Miroslav Klose = 50
+Mateo Retegui = 51
+Marco Parolo = 56
+
+## eu-kral-L1 | Bundesliga gol krallığı yaşamış bir futbolcu | 2012–2026
+Robert Lewandowski = 14
+Harry Kane = 21
+Pierre-Emerick Aubameyang = 26
+Christopher Nkunku = 28
+Stefan Kießling = 48
+Niclas Füllkrug = 49
+Alexander Meier = 67
+
+## eu-20-L1 | Bundesliga'da tek sezonda en az 20 gol atmış bir futbolcu | 2012–2026
+Robert Lewandowski = 22
+Timo Werner = 31
+Harry Kane = 31
+Thomas Müller = 33
+Erling Haaland = 35
+Pierre-Emerick Aubameyang = 38
+Andrej Kramaric = 44
+Patrik Schick = 46
+Christopher Nkunku = 46
+André Silva = 48
+Serhou Guirassy = 48
+Loïs Openda = 54
+Anthony Modeste = 56
+Wout Weghorst = 57
+Stefan Kießling = 63
+
+## eu-4g-L1 | Bundesliga'da tek maçta en az 4 gol atmış bir futbolcu | 2012–2026
+Robert Lewandowski = 18
+Erling Haaland = 25
+Pierre-Emerick Aubameyang = 30
+Andrej Kramaric = 30
+Patrik Schick = 34
+Serhou Guirassy = 39
+Luka Jović = 46
+Max Kruse = 49
+Bas Dost = 50
+Claudio Pizarro = 55
+
+## eu-cl-ht | Şampiyonlar Ligi'nde hat-trick yapmış bir futbolcu | 2012–2026
+Kylian Mbappé = 30
+Cristiano Ronaldo = 31
+Lionel Messi = 32
+Robert Lewandowski = 36
+Neymar = 40
+Erling Haaland = 47
+Harry Kane = 49
+Raheem Sterling = 51
+Mohamed Salah = 51
+Vinicius Junior = 51
+Karim Benzema = 54
+Sadio Mané = 56
+Federico Valverde = 56
+Ousmane Dembélé = 57
+Vitinha = 58
+Sergio Agüero = 60
+Rodrygo = 60
+Lautaro Martínez = 60
+Gabriel Jesus = 61
+Philippe Coutinho = 62
+Serge Gnabry = 62
+Paulo Dybala = 63
+Marcus Rashford = 68
+Luis Díaz = 68
+Arturo Vidal = 70
+Pierre-Emerick Aubameyang = 70
+Victor Osimhen = 70
+Raphinha = 71
+Fermín López = 71
+Christopher Nkunku = 74
+Olivier Giroud = 75
+Lucas Moura = 76
+Diogo Jota = 76
+Karim Adeyemi = 76
+Mesut Özil = 78
+Edin Dzeko = 78
+Zlatan Ibrahimović = 79
+Viktor Gyökeres = 80
+Morgan Rogers = 83
+Serhou Guirassy = 83
+Anthony Gordon = 83
+João Mário = 85
+Arkadiusz Milik = 87
+Evanilson = 87
+Wissam Ben Yedder = 90
+Vangelis Pavlidis = 90
+Sébastien Haller = 92
+Robin van Persie = 93
+Arda Turan = 93
+Layvin Kurzawa = 93
+Alexander Sørloth = 93
+Burak Yilmaz = 95
+Luiz Adriano = 95
+Álvaro Negredo = 97
+Roberto Soldado = 100
+Claudio Pizarro = 100
+Konstantinos Mitroglou = 100
+Danny Welbeck = 100
+Lucas Pérez = 100
+Josip Ilicic = 100
+Alassane Pléa = 100
+İrfan Can Kahveci = 100
+
+## eu-cl-final | Şampiyonlar Ligi finalinde gol atmış bir futbolcu | 2012–2026
+Cristiano Ronaldo = 31
+Vinicius Junior = 32
+Neymar = 38
+Mohamed Salah = 38
+Gareth Bale = 42
+Sadio Mané = 43
+Rodri = 46
+Marco Asensio = 49
+Sergio Ramos = 50
+Luis Suárez = 50
+Khvicha Kvaratskhelia = 50
+Casemiro = 51
+Ivan Rakitic = 51
+Kai Havertz = 51
+Achraf Hakimi = 51
+Désiré Doué = 51
+Karim Benzema = 52
+Álvaro Morata = 52
+Daniel Carvajal = 52
+İlkay Gündoğan = 53
+Marcelo = 54
+Kingsley Coman = 54
+Mario Mandzukic = 64
+Yannick Carrasco = 65
+Diego Godín = 66
+Arjen Robben = 68
+Senny Mayulu = 80
+Divock Origi = 81
+
+## eu-el-final | Avrupa Ligi finalinde gol atmış bir futbolcu | 2012–2026
+Eden Hazard = 31
+Paulo Dybala = 32
+Paul Pogba = 33
+Romelu Lukaku = 36
+Antoine Griezmann = 38
+Ademola Lookman = 38
+Henrikh Mkhitaryan = 42
+Pedro = 46
+Gerard Moreno = 49
+Kévin Gameiro = 50
+Olivier Giroud = 51
+Fernando Torres = 52
+Edinson Cavani = 53
+Nikola Kalinic = 54
+Brennan Johnson = 55
+Diego Godín = 56
+Grzegorz Krychowiak = 58
+Luuk de Jong = 58
+Alex Iwobi = 58
+Branislav Ivanovic = 59
+Óscar Cardozo = 60
+Joe Aribo = 61
+Rafael Borré = 63
+Daniel Sturridge = 66
+Coke = 76
+Gabi = 78
+Ruslan Rotan = 78
+
+## eu-ku-985-net | Manchester United'da forma giymiş bir Hollandalı futbolcu | 2012–2026
+Robin van Persie = 24
+Matthijs de Ligt = 25
+Joshua Zirkzee = 28
+Donny van de Beek = 29
+Daley Blind = 30
+Memphis Depay = 31
+Tyrell Malacia = 45
+Wout Weghorst = 46
+Timothy Fosu-Mensah = 66
+Alexander Büttner = 71
+
+## eu-ku-985-bra | Manchester United'da forma giymiş bir Brezilyalı futbolcu | 2012–2026
+Casemiro = 17
+Fred = 20
+Antony = 24
+Matheus Cunha = 35
+Alex Telles = 41
+Andreas Pereira = 47
+Anderson = 49
+Rafael = 49
+Fábio = 97
+
+## eu-ku-281-spa | Manchester City'de forma giymiş bir İspanyol futbolcu | 2012–2026
+Rodri = 12
+David Silva = 25
+Aymeric Laporte = 26
+Jesús Navas = 40
+Nico González = 47
+Ferran Torres = 50
+Javi García = 56
+Eric García = 57
+Álvaro Negredo = 58
+Sergio Gómez = 64
+Nolito = 68
+Angeliño = 70
+Aleix García = 80
+José Pozo = 100
+Mahamadou Susoho = 100
+Manu García = 100
+
+## eu-ku-281-arg | Manchester City'de forma giymiş bir Arjantinli futbolcu | 2012–2026
+Sergio Agüero = 11
+Julián Alvarez = 22
+Nicolás Otamendi = 29
+Pablo Zabaleta = 39
+Carlos Tevez = 44
+Martín Demichelis = 48
+Willy Caballero = 75
+Máximo Perrone = 80
+Claudio Echeverri = 86
+Pablo Maffeo = 98
+Bruno Zuculini = 100
+
+## eu-ku-31-spa | Liverpool'da forma giymiş bir İspanyol futbolcu | 2012–2026
+Thiago Alcántara = 11
+Alberto Moreno = 29
+Suso = 35
+Pepe Reina = 38
+Luis Alberto = 40
+José Enrique = 41
+Iago Aspas = 48
+Stefan Bajcetic = 54
+Adrián San Miguel = 57
+Javier Manquillo = 66
+Pedro Chirivella = 72
+Sergi Canós = 81
+Dani Pacheco = 100
+Wellity Lucky = 100
+
+## eu-ku-31-wal | Liverpool'da forma giymiş bir Galli futbolcu | 2012–2026
+Joe Allen = 10
+Neco Williams = 19
+Harry Wilson = 52
+Ben Woodburn = 54
+Danny Ward = 60
+Lewis Koumas = 77
+Owen Beck = 89
+Morgan Boyes = 97
+
+## eu-ku-631-fra | Chelsea'de forma giymiş bir Fransız futbolcu | 2012–2026
+N'Golo Kanté = 12
+Wesley Fofana = 34
+Christopher Nkunku = 35
+Kurt Zouma = 35
+Malo Gusto = 36
+Olivier Giroud = 41
+Benoît Badiashile = 44
+Axel Disasi = 44
+Tiemoué Bakayoko = 49
+Loïc Rémy = 58
+Lesley Ugochukwu = 67
+Malang Sarr = 69
+Mathis Amougou = 100
+Claudio Gomes = 100
+
+## eu-ku-631-spa | Chelsea'de forma giymiş bir İspanyol futbolcu | 2012–2026
+César Azpilicueta = 24
+Cesc Fàbregas = 31
+Kepa Arrizabalaga = 32
+Marcos Alonso = 33
+Marc Cucurella = 34
+Diego Costa = 36
+Pedro = 39
+Fernando Torres = 40
+Álvaro Morata = 41
+Juan Mata = 45
+Robert Sánchez = 45
+Saúl Ñíguez = 51
+Marc Guiu = 79
+Oriol Romeu = 91
+
+## eu-ku-11-spa | Arsenal'de forma giymiş bir İspanyol futbolcu | 2012–2026
+Héctor Bellerín = 23
+David Raya = 29
+Martín Zubimendi = 30
+Santi Cazorla = 30
+Mikel Merino = 33
+Dani Ceballos = 35
+Nacho Monreal = 37
+Mikel Arteta = 42
+Cristhian Mosquera = 46
+Kepa Arrizabalaga = 52
+Lucas Pérez = 66
+Denis Suárez = 77
+Pablo Marí = 78
+Ignasi Miquel = 100
+
+## eu-ku-11-fra | Arsenal'de forma giymiş bir Fransız futbolcu | 2012–2026
+William Saliba = 16
+Alexandre Lacazette = 20
+Olivier Giroud = 31
+Laurent Koscielny = 33
+Mattéo Guendouzi = 36
+Francis Coquelin = 41
+Bacary Sagna = 50
+Mathieu Flamini = 53
+Mathieu Debuchy = 67
+Jeff Reine-Adélaïde = 78
+Abou Diaby = 79
+Yaya Sanogo = 92
+Sébastien Squillaci = 96
+
+## eu-ku-148-fra | Tottenham'da forma giymiş bir Fransız futbolcu | 2012–2026
+Hugo Lloris = 17
+Tanguy Ndombélé = 26
+Moussa Sissoko = 29
+Randal Kolo Muani = 31
+Mathys Tel = 34
+Clément Lenglet = 38
+Wilson Odobert = 47
+Younès Kaboul = 57
+William Gallas = 58
+Étienne Capoue = 59
+Benjamin Stambouli = 67
+
+## eu-ku-148-net | Tottenham'da forma giymiş bir Hollandalı futbolcu | 2012–2026
+Micky van de Ven = 13
+Xavi Simons = 20
+Steven Bergwijn = 24
+Arnaut Danjuma = 41
+Vincent Janssen = 45
+Michel Vorm = 52
+Rafael van der Vaart = 68
+
+## eu-ku-418-bra | Real Madrid'de forma giymiş bir Brezilyalı futbolcu | 2012–2026
+Vinicius Junior = 14
+Rodrygo = 24
+Casemiro = 27
+Marcelo = 29
+Éder Militão = 36
+Endrick = 57
+Kaká = 59
+Danilo = 66
+Fabinho = 92
+Lucas Silva = 96
+Vinícius Tobias = 100
+Willian José = 100
+
+## eu-ku-418-fra | Real Madrid'de forma giymiş bir Fransız futbolcu | 2012–2026
+Raphaël Varane = 23
+Karim Benzema = 24
+Kylian Mbappé = 25
+Eduardo Camavinga = 25
+Aurélien Tchouaméni = 27
+Ferland Mendy = 36
+Theo Hernández = 60
+Alphonse Areola = 89
+Lassana Diarra = 99
+Enzo Zidane = 100
+
+## eu-ku-131-bra | Barcelona'da forma giymiş bir Brezilyalı futbolcu | 2012–2026
+Neymar = 14
+Philippe Coutinho = 24
+Raphinha = 25
+Dani Alves = 37
+Arthur Melo = 40
+Rafinha = 51
+Adriano = 52
+Paulinho = 53
+Malcom = 59
+Vitor Roque = 66
+Neto = 74
+Emerson Royal = 88
+Douglas = 100
+Matheus Fernandes = 100
+Marlon = 100
+
+## eu-ku-131-fra | Barcelona'da forma giymiş bir Fransız futbolcu | 2012–2026
+Ousmane Dembélé = 18
+Antoine Griezmann = 22
+Jules Koundé = 26
+Samuel Umtiti = 29
+Clément Lenglet = 29
+Lucas Digne = 52
+Jérémy Mathieu = 56
+Jean-Clair Todibo = 78
+Éric Abidal = 86
+
+## eu-ku-13-arg | Atlético Madrid'de forma giymiş bir Arjantinli futbolcu | 2012–2026
+Ángel Correa = 17
+Julián Alvarez = 24
+Nahuel Molina = 27
+Rodrigo De Paul = 30
+Giuliano Simeone = 37
+Nico González = 50
+Nico Gaitán = 50
+Thiago Almada = 54
+Luciano Vietto = 59
+Juan Musso = 63
+Augusto Fernández = 73
+José Sosa = 74
+Emiliano Insúa = 78
+Cata Díaz = 80
+Matías Kranevitter = 86
+Axel Werner = 100
+
+## eu-ku-13-bra | Atlético Madrid'de forma giymiş bir Brezilyalı futbolcu | 2012–2026
+Renan Lodi = 21
+Filipe Luís = 23
+Matheus Cunha = 25
+Felipe = 28
+Samuel Lino = 32
+Miranda = 35
+Diego = 51
+Gabriel Paulista = 70
+Léo Baptistão = 77
+Guilherme Siqueira = 77
+Caio Henrique = 85
+
+## eu-ku-368-fra | Sevilla'da forma giymiş bir Fransız futbolcu | 2012–2026
+Jules Koundé = 23
+Wissam Ben Yedder = 26
+Clément Lenglet = 31
+Steven Nzonzi = 34
+Kévin Gameiro = 35
+Loïc Badé = 38
+Lucien Agoumé = 49
+Boubakary Soumaré = 51
+Anthony Martial = 51
+Adil Rami = 51
+Samir Nasri = 54
+Tanguy Nianzou = 56
+Benoît Trémoulinas = 58
+Timothée Kolodziejczak = 59
+Ibrahim Amadou = 61
+Neal Maupay = 67
+Joris Gnagnon = 68
+Batista Mendy = 68
+Maxime Gonalons = 71
+Sébastien Corchia = 75
+Lionel Carole = 94
+
+## eu-ku-368-arg | Sevilla'da forma giymiş bir Arjantinli futbolcu | 2012–2026
+Lucas Ocampos = 19
+Éver Banega = 30
+Franco Vázquez = 34
+Erik Lamela = 36
+Joaquín Correa = 36
+Marcos Acuña = 38
+Papu Gómez = 44
+Gonzalo Montiel = 46
+Federico Fazio = 50
+Diego Perotti = 52
+Nicolás Pareja = 53
+Gabriel Mercado = 55
+Luciano Vietto = 55
+Guido Pizarro = 56
+Valentín Barco = 60
+Matías Kranevitter = 67
+Alejo Veliz = 82
+Walter Montoya = 91
+Federico Gattoni = 93
+Mariano Barbosa = 100
+
+## eu-ku-1049-arg | Valencia'da forma giymiş bir Arjantinli futbolcu | 2012–2026
+Ezequiel Garay = 25
+Enzo Pérez = 29
+Rodrigo De Paul = 29
+Nicolás Otamendi = 32
+Éver Banega = 35
+Pablo Piatti = 38
+Lucas Beltrán = 45
+Guido Rodríguez = 45
+Enzo Barrenechea = 46
+Fernando Gago = 48
+Tino Costa = 49
+Luciano Vietto = 49
+Fede Cartabia = 57
+Lucas Orbán = 59
+Facundo Roncaglia = 71
+Renzo Saravia = 82
+Bruno Zuculini = 98
+Kevin Sibille = 100
+
+## eu-ku-1049-bra | Valencia'da forma giymiş bir Brezilyalı futbolcu | 2012–2026
+Gabriel Paulista = 15
+Diego Alves = 29
+Samuel Lino = 31
+Neto = 31
+Jonas = 35
+Andreas Pereira = 41
+Marcos André = 46
+Danilo Barbosa = 49
+Aderllan Santos = 50
+Guilherme Siqueira = 52
+Vinícius Araújo = 80
+Filipe Augusto = 85
+
+## eu-ku-506-bra | Juventus'ta forma giymiş bir Brezilyalı futbolcu | 2012–2026
+Alex Sandro = 16
+Bremer = 26
+Douglas Costa = 29
+Danilo = 31
+Arthur Melo = 31
+Douglas Luiz = 42
+Dani Alves = 49
+Hernanes = 53
+Neto = 63
+Kaio Jorge = 66
+Lúcio = 78
+Rubinho = 100
+Wesley Gasolina = 100
+
+## eu-ku-506-fra | Juventus'ta forma giymiş bir Fransız futbolcu | 2012–2026
+Paul Pogba = 14
+Adrien Rabiot = 22
+Blaise Matuidi = 35
+Khéphren Thuram = 35
+Pierre Kalulu = 38
+Randal Kolo Muani = 43
+Patrice Evra = 43
+Kingsley Coman = 46
+Nicolas Anelka = 79
+Marley Aké = 100
+
+## eu-ku-5-fra | Milan'da forma giymiş bir Fransız futbolcu | 2012–2026
+Theo Hernández = 17
+Mike Maignan = 24
+Pierre Kalulu = 35
+Olivier Giroud = 37
+Christopher Nkunku = 37
+Youssouf Fofana = 40
+Tiemoué Bakayoko = 40
+Adrien Rabiot = 45
+Philippe Mexès = 46
+Jérémy Ménez = 55
+Adil Rami = 59
+Mathieu Flamini = 68
+Soualiho Meïté = 69
+Warren Bondo = 89
+
+## eu-ku-5-bra | Milan'da forma giymiş bir Brezilyalı futbolcu | 2012–2026
+Lucas Paquetá = 19
+Kaká = 20
+Robinho = 24
+Emerson Royal = 36
+Alex = 38
+Junior Messias = 46
+Luiz Adriano = 48
+Alexandre Pato = 49
+Léo Duarte = 67
+Rodrigo Ely = 79
+Gabriel = 82
+
+## eu-ku-46-arg | Inter'de forma giymiş bir Arjantinli futbolcu | 2012–2026
+Lautaro Martínez = 10
+Mauro Icardi = 18
+Joaquín Correa = 42
+Esteban Cambiasso = 47
+Rodrigo Palacio = 51
+Diego Milito = 56
+Ricardo Álvarez = 60
+Walter Samuel = 60
+Éver Banega = 64
+Javier Zanetti = 65
+Cristian Ansaldi = 74
+Juan Pablo Carrizo = 80
+Hugo Campagnaro = 80
+Matías Silvestre = 81
+Valentín Carboni = 83
+Rubén Botta = 95
+Lisandro López = 100
+Tomás Palacios = 100
+
+## eu-ku-46-bra | Inter'de forma giymiş bir Brezilyalı futbolcu | 2012–2026
+Philippe Coutinho = 23
+Carlos Augusto = 25
+Miranda = 29
+Juan Jesus = 33
+Hernanes = 37
+Luis Henrique = 39
+Alex Telles = 41
+Felipe Melo = 45
+Rafinha = 49
+Jonathan = 52
+Dalbert = 56
+Gabriel Barbosa = 56
+Dodô = 62
+Maicon = 74
+Wallace Oliveira = 83
+Felipe = 85
+
+## eu-ku-6195-spa | Napoli'de forma giymiş bir İspanyol futbolcu | 2012–2026
+Fabián Ruiz = 16
+José Callejón = 19
+Raúl Albiol = 29
+Pepe Reina = 29
+David López = 45
+Fernando Llorente = 47
+Miguel Gutiérrez = 47
+Michu = 76
+Rafa Marín = 78
+Toni Doblas = 100
+
+## eu-ku-6195-bra | Napoli'de forma giymiş bir Brezilyalı futbolcu | 2012–2026
+Allan = 10
+David Neres = 27
+Juan Jesus = 33
+Natan = 47
+Alisson Santos = 50
+Henrique = 53
+Giovane = 63
+Rafael Cabral = 63
+Gabriel = 94
+Bruno Uvini = 99
+
+## eu-ku-12-bra | Roma'da forma giymiş bir Brezilyalı futbolcu | 2012–2026
+Alisson = 20
+Roger Ibañez = 26
+Marquinhos = 31
+Maicon = 34
+Wesley = 37
+Bruno Peres = 38
+Juan Jesus = 41
+Leandro Castán = 43
+Gerson = 43
+Rodrigo Taddei = 57
+Michel Bastos = 60
+Dodô = 63
+Marquinho = 66
+Daniel Fuzato = 100
+
+## eu-ku-12-spa | Roma'da forma giymiş bir İspanyol futbolcu | 2012–2026
+Angeliño = 23
+Mario Hermoso = 29
+Pau López = 29
+Diego Llorente = 33
+Pedro = 34
+Dean Huijsen = 34
+Gonzalo Villar = 39
+Borja Mayoral = 41
+Carles Pérez = 42
+Iago Falque = 46
+Iván Marcano = 65
+Bryan Zaragoza = 68
+Moustapha Seck = 100
+
+## eu-ku-12-tür | Roma'da forma giymiş bir Türk futbolcu | 2012–2026
+Cengiz Ünder = 10
+Zeki Çelik = 11
+Salih Uçan = 61
+Mert Çetin = 70
+
+## eu-ku-398-arg | Lazio'da forma giymiş bir Arjantinli futbolcu | 2012–2026
+Joaquín Correa = 13
+Taty Castellanos = 20
+Lucas Biglia = 21
+Gonzalo Escalante = 57
+Mauro Zárate = 57
+Mateo Musacchio = 60
+Luka Romero = 63
+Santiago Gentiletti = 66
+Diego Novaretti = 66
+Lionel Scaloni = 72
+Albano Bizzarri = 73
+Juan Pablo Carrizo = 86
+
+## eu-ku-398-bra | Lazio'da forma giymiş bir Brezilyalı futbolcu | 2012–2026
+Felipe Anderson = 10
+Lucas Leiva = 27
+Hernanes = 33
+Andreas Pereira = 47
+Wallace = 49
+Ederson = 50
+Maurício = 59
+Marcos Antônio = 59
+André Dias = 61
+
+## eu-ku-27-fra | Bayern Münih'te forma giymiş bir Fransız futbolcu | 2012–2026
+Kingsley Coman = 22
+Michael Olise = 24
+Dayot Upamecano = 28
+Franck Ribéry = 30
+Benjamin Pavard = 35
+Lucas Hernández = 35
+Corentin Tolisso = 40
+Mathys Tel = 43
+Sacha Boey = 64
+Tanguy Nianzou = 76
+Michaël Cuisance = 85
+
+## eu-ku-27-spa | Bayern Münih'te forma giymiş bir İspanyol futbolcu | 2012–2026
+Thiago Alcántara = 11
+Javi Martínez = 18
+Xabi Alonso = 30
+Juan Bernat = 38
+Marc Roca = 51
+Álvaro Odriozola = 69
+Pepe Reina = 78
+Bryan Zaragoza = 78
+
+## eu-ku-16-bel | Borussia Dortmund'da forma giymiş bir Belçikalı futbolcu | 2012–2026
+Axel Witsel = 15
+Thorgan Hazard = 15
+Thomas Meunier = 23
+Michy Batshuayi = 43
+Julien Duranville = 57
+Adnan Januzaj = 58
+
+## eu-ku-16-spa | Borussia Dortmund'da forma giymiş bir İspanyol futbolcu | 2012–2026
+Paco Alcácer = 10
+Marc Bartra = 20
+Mikel Merino = 29
+Mateu Morey = 41
+Sergio Gómez = 53
+
+## eu-ku-16-tür | Borussia Dortmund'da forma giymiş bir Türk futbolcu | 2012–2026
+Salih Özcan = 10
+Ömer Toprak = 14
+Emre Mor = 44
+
+## eu-ku-15-spa | Bayer Leverkusen'de forma giymiş bir İspanyol futbolcu | 2012–2026
+Alejandro Grimaldo = 10
+Daniel Carvajal = 23
+Aleix García = 24
+Lucas Vázquez = 43
+Borja Iglesias = 49
+Mario Hermoso = 50
+Iker Bravo = 88
+
+## eu-ku-15-fra | Bayer Leverkusen'de forma giymiş bir Fransız futbolcu | 2012–2026
+Moussa Diaby = 10
+Martin Terrier = 30
+Loïc Badé = 35
+Nordi Mukiele = 42
+Jeanuël Belocian = 47
+Axel Tape = 70
+
+## eu-ku-15-tür | Bayer Leverkusen'de forma giymiş bir Türk futbolcu | 2012–2026
+Hakan Çalhanoğlu = 10
+Ömer Toprak = 14
+Emrehan Gedikli = 93
+Cem Türkmen = 100
+Samed Onur = 100
+
+## eu-ku-583-bra | PSG'de forma giymiş bir Brezilyalı futbolcu | 2012–2026
+Marquinhos = 16
+Neymar = 16
+Thiago Silva = 32
+Lucas Moura = 36
+Dani Alves = 51
+David Luiz = 51
+Lucas Beraldo = 51
+Maxwell = 52
+Alex = 61
+Rafinha = 61
+Nenê = 83
+
+## eu-ku-583-spa | PSG'de forma giymiş bir İspanyol futbolcu | 2012–2026
+Fabián Ruiz = 18
+Marco Asensio = 27
+Pablo Sarabia = 31
+Carlos Soler = 32
+Sergio Ramos = 33
+Ander Herrera = 35
+Juan Bernat = 37
+Yuri Berchiche = 55
+Sergio Rico = 60
+Dro Fernández = 72
+Arnau Tenas = 88
+

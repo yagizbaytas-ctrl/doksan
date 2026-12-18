@@ -20,9 +20,12 @@ export function rOf(ws, K = 33.3) {
   return ws.map(w => Math.min(100, Math.max(10, Math.round(K * Math.log10(S / Math.max(w, 1e-9))))));
 }
 
-// Normal: en az 15 cevap ve en az 5 "bilinen" (puanı < 50) cevap. Değilse Niş.
+// Normal: uzun listede en az 5 "bilinen" (puanı < 50) cevap, ya da kısa listede bile en az 3 iyi bilinen (puanı < 40) cevap.
+// Değilse Niş (yalnızca odada Niş/Karışık ayarında çıkar).
 export function zorluk(r) {
-  return r.length >= 15 && r.filter(x => x < 50).length >= 5 ? 'N' : 'X';
+  const uzun = r.length >= 15 && r.filter(x => x < 50).length >= 5;
+  const kisaAmaBilinir = r.filter(x => x < 40).length >= 3;
+  return uzun || kisaAmaBilinir ? 'N' : 'X';
 }
 
 // Aday soru + varlık bilgisi + görüntülemeler → oyunun banka satırı
