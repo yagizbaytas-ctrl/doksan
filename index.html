@@ -91,6 +91,7 @@ button:active:not(:disabled){transform:translateY(4px);box-shadow:0 1px 0 var(--
 .ghost,#superBtn{background:#14361f;color:var(--ink);border:3px solid var(--kenar);box-shadow:inset 0 0 0 2px var(--chalk),0 5px 0 var(--kenar)}
 #superBtn{color:var(--acc);box-shadow:inset 0 0 0 2px var(--acc),0 5px 0 var(--kenar)}
 #superBtn[aria-pressed=true]{background:var(--acc);color:var(--kenar)}
+#superBtn:disabled{opacity:.5;color:var(--mute);box-shadow:inset 0 0 0 2px #4c7d5a,0 5px 0 var(--kenar);text-decoration:line-through}
 #mute{border-radius:0;border:3px solid var(--kenar);background:#14361f;box-shadow:inset 0 0 0 2px var(--chalk),0 4px 0 var(--kenar);text-transform:none}
 #skip{box-shadow:none;border:0;text-transform:none;font-family:VT323,monospace;font-size:21px}
 input,select{font-family:VT323,monospace;font-size:26px;border-radius:0;border:3px solid var(--kenar);background:#06140c;color:#9dff9d;caret-color:var(--acc);box-shadow:inset 0 0 0 2px #2d5e3e}
@@ -168,7 +169,8 @@ details{font-size:19px}
   <div class="timer" role="progressbar" aria-label="Kalan süre"><div id="bar"></div></div>
   <form id="ansForm" autocomplete="off">
     <input id="ans" placeholder="Cevabın" spellcheck="false" autocorrect="off" autocapitalize="off" enterkeyhint="send" aria-label="Cevabın">
-    <div class="row"><button id="shoot" class="cta" type="submit">ŞUT ÇEK</button><button id="superBtn" type="button" aria-pressed="false">SÜPER ×2</button></div>
+    <div class="row"><button id="shoot" class="cta" type="submit">ŞUT ÇEK</button><button id="superBtn" type="button" aria-pressed="false">SÜPER ×2 · 1 HAK</button></div>
+    <p class="muted" id="superHint" style="margin:8px 0 0;text-align:center"></p>
     <button id="skip" type="button">Bilmiyorum · pas geç</button>
   </form>
   <div id="wrong" style="margin-top:8px;font-weight:700;color:#ffb3ad" aria-live="polite"></div>
@@ -562,6 +564,7 @@ function render(){
     const answered=!!m?.answered||!!myLocal;
     $('ansForm').querySelectorAll('input,button').forEach(e=>e.disabled=answered);
     if(!answered&&m?.su)$('superBtn').disabled=true;
+    superYaz(!!m?.su);
     if(myLocal&&myLocal.i>=0){const r=scoreOf(q,myLocal.i);$('mine').innerHTML=`${esc(canon(q.a[myLocal.i]))} ✓ `+tagHTML(r.tier,`${r.tier.name} +${r.pts*(myLocal.s?2:1)}${myLocal.s?' ×2':''}`)+` <div class="muted" style="margin-top:4px">${nadir(r.n,true)}</div>`}
     else $('mine').textContent=myLocal?'Pas geçtin.':'';
     $('qPlayersLbl').classList.toggle('hide',solo);$('qPlayers').classList.toggle('hide',solo);
@@ -622,7 +625,11 @@ $('btnShare').onclick=()=>{const m=me();const rank=[...V.players].sort((a,b)=>b.
 $('btnDailyShare').onclick=()=>{const r=dailyRecs()[today()];if(r)doShare(shareText('daily',{no:dayNo(today()),score:r.score,hist:r.hist}))};
 $('ansForm').onsubmit=e=>{e.preventDefault();const t=$('ans').value.trim();if(t)shot(t)};
 $('skip').onclick=()=>shot('');
-$('superBtn').onclick=()=>{const b=$('superBtn');b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true');$('ans').focus({preventScroll:true})};
+// Süper: maç başına bir kez; yalnızca doğru cevapla harcanır (yanlışta ya da pasta hak gitmez)
+function superYaz(kullanildi){const b=$('superBtn'),acik=b.getAttribute('aria-pressed')==='true';
+  b.textContent=kullanildi?'SÜPER KULLANILDI':acik?'SÜPER AÇIK · ×2':'SÜPER ×2 · 1 HAK';
+  $('superHint').textContent=kullanildi?'Süper hakkını bu maçta kullandın.':acik?'Doğru cevabın ×2 sayılacak. Vazgeçmek için tekrar bas.':'Süper maçta bir kez kullanılır: doğru cevabın puanı ikiye katlanır. Yanlışta ya da pasta hakkın gitmez.'}
+$('superBtn').onclick=()=>{const b=$('superBtn');if(b.disabled)return;b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true');superYaz(false);$('ans').focus({preventScroll:true})};
 $('btnInvite').onclick=async()=>{
   const base=location.protocol.startsWith('http')?location.origin+location.pathname:'';
   const url=base?`${base}?oda=${code}`:'';const text=`Doksan'da maç var! Oda kodu: ${code}`;
