@@ -6,6 +6,12 @@
 <meta name="theme-color" content="#1d6b35">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <title>Doksan · Futbol bilgi yarışması</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="simge/favicon-64.png">
+<link rel="apple-touch-icon" href="simge/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="Doksan">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="mobile-web-app-capable" content="yes">
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Figtree:wght@400;600;800&family=Pixelify+Sans:wght@400;600;700&family=VT323&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#0f5a32;--ink:#f4f7f2;--mute:#bcd3c3;--chalk:rgba(255,255,255,.55);--acc:#ffcf1f;--red:#ff5a4e;--card:rgba(0,0,0,.2)}
@@ -633,5 +639,6 @@ if(urlCode){$('codeIn').value=urlCode;$('btnJoin').className='cta';$('btnCreate'
 renderEnter();
 }
 </script>
+<script>if('serviceWorker' in navigator&&(location.protocol==='https:'||location.hostname==='localhost'))navigator.serviceWorker.register('sw.js').catch(()=>{})</script>
 </body>
 </html>
