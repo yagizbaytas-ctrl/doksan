@@ -278,6 +278,8 @@ $('mute').textContent=muted?'🔇':'🔊';
 $('mute').onclick=()=>{muted=!muted;LS.set('doksan-mute',muted);$('mute').textContent=muted?'🔇':'🔊'};
 let wakeLock=null,wantWake=false;
 async function wake(on){wantWake=on;try{if(on&&!wakeLock&&navigator.wakeLock){wakeLock=await navigator.wakeLock.request('screen');wakeLock.addEventListener('release',()=>wakeLock=null)}if(!on&&wakeLock){await wakeLock.release();wakeLock=null}}catch(e){}}
+// "1/357" yerine anlaşılır cümle
+function nadir(n,uzun){n=Math.round(n);if(n<=1)return uzun?'Bu cevap herkesin aklına gelir':'herkes bilir';return uzun?`Bu cevabı her ${n.toLocaleString('tr')} kişiden 1'i verir`:`${n.toLocaleString('tr')} kişide 1`}
 function flash(t,c){const f=$('flash');f.innerHTML=`<span style="color:${c}">${esc(t)}</span>`;clearTimeout(flash.h);flash.h=setTimeout(()=>f.innerHTML='',950)}
 // ================= RETRO ŞUT ANİMASYONU =================
 // Her seviyenin kendi golü: burun dibi (yakın plase), direkten (direğe çarpıp içeri), füze (alevli şut),
@@ -296,8 +298,9 @@ function golAnim(k,ad,renk){
            o:{yol:[[80,92,GX+GW-2,32,6],[GX+GW-2,32,92,46,0]],dalis:-1,sure:1100,direk:true},
            s:{yol:[[80,92,58,30,0]],dalis:1,sure:520,alev:true},
            p:{yol:[[80,92,80,46,46]],dalis:1,sure:1300},
-           d:{yol:[[80,92,GX+GW-5,GY+4,14]],dalis:-1,sure:800,falso:-22,konfeti:true}}[k]||{yol:[[80,92,80,40,0]],sure:900};
-  const t0=performance.now(),SON=P.sure+1100,iz=[],konf=[];
+           d:{yol:[[80,92,GX+GW-5,GY+4,14]],dalis:-1,sure:800,falso:-22,konfeti:true},
+           x:{yol:[[80,92,107,47,6]],dalis:1,sure:520,kurtaris:true}}[k]||{yol:[[80,92,80,40,0]],sure:900};
+  const t0=performance.now(),SON=P.sure+(P.kurtaris?650:1100),iz=[],konf=[];
   if(P.konfeti)for(let i=0;i<70;i++)konf.push({x:GX+GW-6,y:GY+4,vx:(Math.random()-.6)*2.6,vy:-Math.random()*2.4-.4,c:['#ff5fa2','#ffd54a','#4fc3f7','#7be07b','#fff'][i%5]});
   let sarsildi=false,direkAni=0;
   const ciz=now=>{
@@ -312,7 +315,7 @@ function golAnim(k,ad,renk){
     for(let y=GY+2;y<GY+GH;y+=4)px(GX,y+(y<GY+16?sallan:0),GW,1,'rgba(255,255,255,.35)');
     px(GX-2,GY-2,GW+4,3,'#fff');px(GX-2,GY,3,GH,'#fff');px(GX+GW-1,GY,3,GH,direkAni&&e-direkAni<160?'#ffd54a':'#fff');
     // kaleci: ortada bekler, şutla birlikte bir yana uçar
-    const kd=P.dalis*ease(Math.min(1,Math.max(0,(t-.15)/.6)))*26,kx=78+kd,ky=GY+GH-14+Math.abs(kd)*.25;
+    const kd=P.dalis*ease(Math.min(1,Math.max(0,P.kurtaris?t/.9:(t-.15)/.6)))*26,kx=78+kd,ky=GY+GH-14+Math.abs(kd)*.25;
     px(kx,ky,5,4,'#ffcc80');px(kx-1,ky+4,7,6,'#ff7043');px(kx,ky+10,2,4,'#263238');px(kx+3,ky+10,2,4,'#263238');
     if(kd)px(kx+(kd<0?-4:6),ky+3,4,2,'#ff7043');
     // top
@@ -322,7 +325,7 @@ function golAnim(k,ad,renk){
     const [x0,y0,x1,y1,yay]=P.yol[parca],et=parca===0&&!P.direk?ease(tt):tt;
     const bx=lerp(x0,x1,et)+(P.falso?Math.sin(et*Math.PI)*P.falso:0),by=lerp(y0,y1,et)-Math.sin(et*Math.PI)*yay,bs=t<1&&parca===0?Math.max(3,6-3*et):3;
     if(P.alev&&t<1){iz.push([bx,by]);if(iz.length>9)iz.shift();iz.forEach(([x,y],i)=>px(x-1,y+2,3,3,i<4?'#ff7043':'#ffd54a'))}
-    px(bx-1,by+bs+1,bs+1,1,'rgba(0,0,0,.35)');px(bx,by,bs,bs,'#fff');px(bx+1,by+1,1,1,'#263238');
+    if(!(P.kurtaris&&t>=1)){px(bx-1,by+bs+1,bs+1,1,'rgba(0,0,0,.35)');px(bx,by,bs,bs,'#fff');px(bx+1,by+1,1,1,'#263238')}
     // gol anı
     if(t>=1){
       if(!sarsildi){sarsildi=true;if(k==='d'||k==='s')f.classList.add('sarsil')}
@@ -330,6 +333,7 @@ function golAnim(k,ad,renk){
       const yan=Math.floor(e/120)%2;g.font='bold 15px monospace';g.textAlign='center';
       const yazi=ad.toLocaleUpperCase('tr'),y=GY+GH+30;
       g.fillStyle='#0b2a17';g.fillText(yazi,81,y+1);g.fillStyle=k==='d'&&yan?'#fff':renk;g.fillText(yazi,80,y);
+      if(P.kurtaris){px(kx+6,ky+1,4,4,'#fff');px(kx+7,ky+2,1,1,'#263238')}
       if(k==='d'){g.font='bold 8px monospace';g.fillStyle='#ffd54a';g.fillText('★ GOOOL ★',80,GY-6+yan)}
     }
     // tarama çizgileri (eski tüplü televizyon)
@@ -410,15 +414,16 @@ function hostAnswer(pid,m){
   const online=Object.keys(H.players).filter(k=>H.players[k].online);
   if(online.every(k=>H.ans[k]))hostEndQ();else broadcast();
 }
-function pickList(n,diff){
-  let pool=BANK.map(p=>p.id);if(diff==='normal')pool=pool.filter(id=>!isNiche(id));if(diff==='nis')pool=pool.filter(isNiche);
+function karistir(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function pickList(n,diff,haric=[]){
+  let pool=BANK.map(p=>p.id).filter(id=>!haric.includes(id));if(diff==='normal')pool=pool.filter(id=>!isNiche(id));if(diff==='nis')pool=pool.filter(isNiche);
   const recent=LS.get('doksan-recent',[]);const fresh=pool.filter(id=>!recent.includes(id));const src=fresh.length>=n?fresh:pool;
-  const list=src.sort(()=>Math.random()-.5).slice(0,n);LS.set('doksan-recent',[...list,...recent].slice(0,Math.floor(BANK.length*.7)));return list;
+  const list=karistir([...src]).slice(0,n);LS.set('doksan-recent',[...list,...recent].slice(0,Math.floor(BANK.length*.7)));return list;
 }
 function hostStart(){
   H.set={n:+$('qCount').value,dur:+$('qDur').value,diff:$('qDiff').value};
   for(const p of Object.values(H.players)){p.score=0;p.goals=0;p.ms=0;p.superUsed=false;p.delta=0}
-  H.list=pickList(H.set.n,H.set.diff);H.qi=-1;hostNextQ();
+  H.list=pickList(H.set.n,H.set.diff,dailySet(today()));H.qi=-1;hostNextQ();
 }
 function hostNextQ(){
   clearTimeout(revealTimer);
@@ -551,7 +556,7 @@ function render(){
     const answered=!!m?.answered||!!myLocal;
     $('ansForm').querySelectorAll('input,button').forEach(e=>e.disabled=answered);
     if(!answered&&m?.su)$('superBtn').disabled=true;
-    if(myLocal&&myLocal.i>=0){const r=scoreOf(q,myLocal.i);$('mine').innerHTML=`${esc(canon(q.a[myLocal.i]))} ✓ `+tagHTML(r.tier,`${r.tier.name} +${r.pts*(myLocal.s?2:1)}${myLocal.s?' ×2':''}`)+` <span class="muted">1/${r.n}</span>`}
+    if(myLocal&&myLocal.i>=0){const r=scoreOf(q,myLocal.i);$('mine').innerHTML=`${esc(canon(q.a[myLocal.i]))} ✓ `+tagHTML(r.tier,`${r.tier.name} +${r.pts*(myLocal.s?2:1)}${myLocal.s?' ×2':''}`)+` <div class="muted" style="margin-top:4px">${nadir(r.n,true)}</div>`}
     else $('mine').textContent=myLocal?'Pas geçtin.':'';
     $('qPlayersLbl').classList.toggle('hide',solo);$('qPlayers').classList.toggle('hide',solo);
     $('qPlayers').innerHTML=V.players.filter(p=>p.online).map(p=>`<span class="${p.answered?'ok':''}">${esc(p.name)}${p.answered?' ✓':''}</span>`).join('');
@@ -571,7 +576,7 @@ function render(){
   if(end){$('rEndBig').textContent=`${m?.score||0} PUAN`;$('rEndGrid').textContent=hist.map(h=>h&&h.ok?(TIERS.find(t=>t.k===h.k)?.e||'⚽')+(h.s?'⚡':''):'❌').join(' ');
     $('rEndSub').textContent=solo?`${m?.goals||0} gol · Seri: ${streak()} gün`:`${rank}. sıradasın · ${m?.goals||0} gol`}
   $('rRows').innerHTML=end?'':(V.rows||[]).filter(r=>!solo||r.id===PID).map(r=>{
-    const tag=r.ok?tagHTML(r.tier,`${r.tier.name} +${r.base*(r.s?2:1)}${r.s?' ×2':''}`)+(r.uniq?`<span class="bonus">TEK SEN +${UNIQ}</span>`:'')+` <span class="muted">1/${r.n}</span>`:`<span class="tag x">PAS</span>`;
+    const tag=r.ok?tagHTML(r.tier,`${r.tier.name} +${r.base*(r.s?2:1)}${r.s?' ×2':''}`)+(r.uniq?`<span class="bonus">TEK SEN +${UNIQ}</span>`:'')+` <span class="muted">${nadir(r.n)}</span>`:`<span class="tag x">PAS</span>`;
     return`<div class="ans"><span><b>${esc(r.name)}</b>: ${esc(r.ok?canon(q.a[r.i]):'—')}</span><span>${tag}</span></div>`}).join('')
     +(end?'':`<details><summary>Tüm geçerli cevaplar (az bilinene doğru)</summary>${q.a.map((x,i)=>`${esc(canon(x))} <span style="color:${scoreOf(q,i).tier.c}">●</span>`).join(' · ')}</details>`);
   $('boardTitle').classList.toggle('hide',solo);$('boardTbl').classList.toggle('hide',solo);
@@ -589,7 +594,7 @@ function shot(t){
   if(r.i>=0){commit(r.i,sup);return}
   if(r.multi){pending=r.multi;$('choices').innerHTML='<div class="muted" style="width:100%;flex-basis:100%">Hangisini kastettin?</div>'+r.multi.map(i=>`<button type="button" class="ghost" data-i="${i}">${esc(canon(q.a[i]))}</button>`).join('');
     $('choices').classList.remove('hide');$('choices').querySelectorAll('button').forEach(b=>b.onclick=()=>commit(+b.dataset.i,$('superBtn').getAttribute('aria-pressed')==='true'));return}
-  $('wrong').textContent=r.known?`${r.known} bu soruya uymuyor. Tekrar dene!`:`“${t}” tanınmadı ya da bu soruya uymuyor. Yazımı kontrol et, tekrar dene!`;$('ans').value='';SFX.wrong();buzz(80);
+  $('wrong').textContent=r.known?`${r.known} bu soruya uymuyor. Tekrar dene!`:`“${t}” tanınmadı ya da bu soruya uymuyor. Yazımı kontrol et, tekrar dene!`;$('ans').value='';SFX.wrong();buzz(80);golAnim('x','KURTARDI!','#ff4d4d');
   $('ans').classList.remove('shake');void $('ans').offsetWidth;$('ans').classList.add('shake');$('ans').focus({preventScroll:true});
 }
 function commit(i,s){if(myLocal)return;pending=null;$('choices').classList.add('hide');$('wrong').textContent='';myLocal={i,s};sendAns(i,s);
