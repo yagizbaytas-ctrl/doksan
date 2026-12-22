@@ -6,7 +6,15 @@ const B=JSON.parse(h.match(RE)[2]),G=Object.fromEntries(B.map(p=>[p.id,p]));
 // Silinenler
 const S={
 'sm-it2':'Luigi Allemandi',         // Juventus şampiyonluğu 1925–26, Serie A'dan önce (Wikipedia)
-'afrikayilin':'Laurent Pokou'};     // ödülü hiç kazanmadı (Wikipedia)
+'afrikayilin':'Laurent Pokou',      // ödülü hiç kazanmadı (Wikipedia)
+'tekkulup':'Cüneyt Tanman',         // 1975–76'da Giresunspor'da kiralık oynadı (Wikipedia, Wikidata)
+'hayvanlakap':'René Higuita',       // lakabı "El Loco"; akrep, vuruşunun adı (Wikipedia)
+'stadfut':'Carlos Belmonte;Dino Manuzzi', // biri belediye başkanı ve mimar (La Liga), öbürü iş insanı ve başkan (Cesena)
+'no-bjk10':'Daniel Pancu',          // 9 ve 1 numarayı giydi (Hürriyet)
+'emekliforma':'Cobi Jones;Andrés Escobar'}; // kulüpleri 13'ü ve 2'yi resmen emekli etmedi (lagalaxy.com, Infobae)
+// Soru metni: listede piyasa değeri tam 50 milyon €'ya çıkmış sekiz futbolcu var (Transfermarkt), "aşmış" onları dışarıda bırakıyordu
+const Q={
+'tm-sl50m':"Süper Lig'de forma giymiş, piyasa değeri bir dönem en az 50 milyon € olmuş bir futbolcu"};
 // Mevcut cevaba eklenen takma adlar
 const T={
 'afrikayilin':{'Badou Zaki':'Ezzaki Badou'},
@@ -42,7 +50,8 @@ const E={
 const nrm=s=>s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/ı/g,'i').replace(/ø/g,'o').replace(/đ/g,'d').replace(/ł/g,'l');
 const ad=x=>nrm(x.split('|')[0]);
 let n=0,s=0;
-for(const[id,v]of Object.entries(S)){const p=G[id],i=p.a.findIndex(x=>ad(x)===nrm(v));if(i<0)continue;p.a.splice(i,1);if(p.r)p.r.splice(i,1);s++}
+for(const[id,v]of Object.entries(S))for(const k of v.split(';')){const p=G[id],i=p.a.findIndex(x=>ad(x)===nrm(k));if(i<0)continue;p.a.splice(i,1);if(p.r)p.r.splice(i,1);s++}
+for(const[id,v]of Object.entries(Q))G[id].q=v;
 for(const[id,v]of Object.entries(T))for(const[k,t]of Object.entries(v)){const p=G[id],i=p.a.findIndex(x=>ad(x)===nrm(k));if(i<0)console.log('YOK',id,k);else if(!p.a[i].split('|').includes(t))p.a[i]+='|'+t}
 for(const[id,v]of Object.entries(E)){const p=G[id];
  for(const x of v.split(';')){const[t,r]=x.split('=');if(p.a.some(y=>ad(y)===ad(t)))continue;
