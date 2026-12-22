@@ -23,6 +23,13 @@ const DENEME = {
   'ct-che': { 'obi mikel': 'Mikel John Obi', 'drogba': 'Didier Drogba', 'ake': 'Nathan Aké' },
   'eu-kk-610-131': { 'de boer': '?', 'frenkie de jong': 'Frenkie de Jong', 'kruyf': 'Johan Cruyff' },
   'eu-kk-506-46': { 'baggio': 'Roberto Baggio', 'kapello': null },
+  // başka birinin / başka kulübün tam adı bu sorudaki benzerine sayılmasın
+  'trcup': { '1461 trabzon': null, 'trabzonspor': 'Trabzonspor' },
+  'villa': { 'york city': null, 'new york city': 'New York City' },
+  'kr-zlatan': { 'paris fc': null, 'juventus stadium': null, 'psg': 'PSG' },
+  'dk-penkac': { 'frank de boer': null, 'ronald de boer': 'Ronald de Boer' },
+  'trcoach': { 'papara park': null },
+  'finalstad': { 'johan cruyff stadyumu': 'Johan Cruyff Arena' },
 };
 let n = 0; const hata = [];
 for (const [id, l] of Object.entries(DENEME)) {

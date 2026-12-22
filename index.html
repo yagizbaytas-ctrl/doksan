@@ -54,7 +54,7 @@
 </section>
 
 <!-- SORU -->
-<section class="ek" id="sQ"><div class="ust"><span class="nok" id="nok" role="img"></span><span id="myPts"></span></div>
+<section class="ek" id="sQ"><div class="ust"><button class="ses sol cik" type="button">Çık</button><span class="nok" id="nok" role="img"></span><span id="myPts"></span></div>
   <h2 id="prompt"></h2><p class="not" id="note"></p>
   <form id="ansForm" autocomplete="off"><input id="ans" placeholder="Bir isim yaz" aria-labelledby="prompt" spellcheck="false" autocorrect="off" autocapitalize="words" enterkeyhint="go"><button id="shoot" class="dug" type="submit">Vur</button></form>
   <div class="sur" id="sur" role="progressbar" aria-label="Kalan süre"><i id="bar"></i></div>
@@ -69,7 +69,7 @@
 </section>
 
 <!-- ARKADAŞ MAÇI: SIRALAMA -->
-<section class="ek" id="sR"><div class="ust"><span id="rNo"></span><button class="ses" type="button">Ses açık</button></div><p class="bas2" id="rBas"></p><div class="bos"></div>
+<section class="ek" id="sR"><div class="ust"><button class="ses sol cik" type="button">Çık</button><span id="rNo"></span><button class="ses" type="button">Ses açık</button></div><p class="bas2" id="rBas"></p><div class="bos"></div>
   <div class="pan" id="rPan"><div id="rRows"><ol class="tb" id="board"></ol></div><details class="tumu" id="rTum"><summary>Bütün cevaplar</summary><div></div></details>
     <div id="rBtns"><button class="dug" id="btnNext2"></button><button class="dug" id="btnAgain">Bir maç daha</button><p class="notk" id="rHint" style="margin-top:10px"></p>
     <div class="iki" id="rSon"><button id="btnShare">Sonucu gönder</button><button id="btnHome">Ana ekran</button></div></div></div>
@@ -213,11 +213,15 @@ const EKSOZ=new Set('van von der den de di da do dos del della el al ter ten le 
 // tek başına hangi kulüp olduğu belli olmayan sözcükler ("inter" → Inter Miami sayılmasın)
 const BELIRSIZ=new Set('inter real united city town county athletic atletico sporting racing club albion rovers wanderers red bull'.split(' '));
 let ESM=null;
+// iki yazılış aynı kişinin mi: ortak bir ad sözcüğü olmalı; stadyum, kitap ("Papara Park|Şenol Güneş") ve ortak soyadı ("De Boer") kişi sayılmaz
+const STAD=new Set('stadyumu stadyum stadi stadion stadium park arena'.split(' '));
+function kisiAdi(ad,t){const c=normT(ad).split(' '),oz=l=>l.filter(w=>!EKSOZ.has(w));
+  return oz(c).length>1&&oz(t).length>1&&!ad.includes(':')&&!(c.some(w=>STAD.has(w))&&!t.some(w=>STAD.has(w)))&&oz(t).some(w=>c.includes(w))}
 function esadlar(c){
   if(!ESM){ESM=new Map();const koy=(k,x)=>{(ESM.get(k)||ESM.set(k,new Set()).get(k)).add(x)},AD=new Set(),bag=[];
     for(const p of BANK)for(const a of p.a){const v=a.split('|'),c=normT(v[0]),k=c.replace(/ /g,'');AD.add(k);
       // tek adlı cevapta soyadlı yazılışı başka soruya taşıma: "Alex" her soruda Alex de Souza değil
-      for(const x of v.slice(1)){const t=normT(x).split(' ');if(!(t.length>1&&t.includes(c)))koy(k,x);if(t.length>1&&c!==k)bag.push([k,v[0],t.join(''),x])}}
+      for(const x of v.slice(1)){const t=normT(x).split(' ');if(!(t.length>1&&t.includes(c)))koy(k,x);if(kisiAdi(v[0],t))bag.push([k,v[0],t.join(''),x])}}
     for(const g of ESAD)for(const k of g)for(const x of g)koy(norm(k),x);
     // aynı kişi bir soruda "Mikel John Obi", ötekinde "John Obi Mikel" ise yazılışları birleştir
     for(const[k,c,z,x]of bag)if(z!==k&&AD.has(z)){const A=[c,...ESM.get(k)||[]],B=[x,...ESM.get(z)||[]];for(const y of A)koy(z,y);for(const y of B)koy(k,y)}}
@@ -256,14 +260,19 @@ const sozcuk=x=>normT(x).split(' ').map(t=>t==='i'?'1':t.replace(/^0+(?=\d)/,'')
 function uyar(p,i,raw,sayili){const ts=sozcuk(raw),son=tekSon(ts),A=p.a[i].split('|').map(sozcuk);
   if(sayili&&ts.some(t=>/^[a-z]*\d$/.test(t)&&!A.some(a=>a.includes(t))))return false;
   const v=son?A.map(tekSon).filter(Boolean):[];return!v.length||v.includes(son)}
+// Yazılan, bankada başka birinin/başka kulübün tam adı mı? ("Paris FC" PSG değil, "York City" New York City değil)
+const stadsiz=x=>normT(x).split(' ').filter(w=>!STAD.has(w)).join('');
+const ayni=(a,b)=>norm(a)===norm(b)||stadsiz(b)!==norm(b)&&stadsiz(a)===stadsiz(b)||[...esadlar(a)].some(x=>norm(x)===norm(b))||[...esadlar(b)].some(x=>norm(x)===norm(a));
+function baskasi(p,i,raw){const nm=globalKeys().get(norm(raw));return nm&&normT(raw).includes(' ')&&!ayni(nm,canon(p.a[i]))?nm:null}
 function resolve(p,raw){
   // cevaplarında çokça sayı olan soruda (Ligue 1, K League 1…) tek rakam atılamaz: "Bundesliga 2" en üst lig değil
   const n=p.a.filter(a=>/\d/.test(canon(a))).length,sayili=n>2&&n>p.a.length*.09,say=t=>/^\d+$/.test(t)&&(t.length>1||!sayili),ek=t=>FAZLA.has(t)||/^[a-z]$/.test(t);
-  const r=resolve1(p,raw);if(r.multi||r.i>=0&&(r.tam||uyar(p,r.i,raw,sayili)))return r;
+  const r=resolve1(p,raw);if(r.multi)return r;
+  if(r.i>=0){const b=r.f?null:baskasi(p,r.i,raw);if(b)return{i:-1,known:b};if(r.tam||uyar(p,r.i,raw,sayili))return r}
   // "FIFA 2000", "PES 6", "N. Aké", "Fulham FC", "The Gunners", "Anfield stadı", "Brezilya milli takımı": sayıyı, baş harfi ve eki atıp yeniden dene
-  const ts=normT(raw).split(' ');
+  const ts=normT(raw).split(' ');if(/^\d{3,}$/.test(ts[0]))return r.i>=0?{i:-1}:r; // "1461 Trabzon", "1860 Münih": baştaki yıl adın parçası
   for(const at of[say,ek,t=>say(t)||ek(t)]){const kisa=ts.filter(t=>!at(t));
-    if(kisa.length&&kisa.length<ts.length){const r2=resolve1(p,kisa.join(' '));if(r2.multi||r2.i>=0&&uyar(p,r2.i,raw,sayili))return r2}}
+    if(kisa.length&&kisa.length<ts.length){const r2=resolve1(p,kisa.join(' '));if(r2.multi)return r2;if(r2.i>=0&&uyar(p,r2.i,raw,sayili)){const b=baskasi(p,r2.i,raw);return b?{i:-1,known:b}:r2}}}
   return r.i>=0?{i:-1}:r;
 }
 function resolve1(p,raw){
@@ -271,7 +280,7 @@ function resolve1(p,raw){
   const{keys,amb}=keysOf(p);
   // birden çok sözcük yazıldıysa önce birebir yazılış: "4-4-2" ile "4-2-4", "Athletic Bilbao" ile "Bilbao Athletic" karışmasın
   const bul=f=>new Set(keys.filter(f).map(x=>x.i)),tam=/[a-z0-9] [a-z0-9]/.test(normT(raw))?bul(x=>x.f&&x.k===s):new Set(),exact=tam.size===1?tam:bul(x=>x.k===s||x.k===st);
-  if(exact.size===1)return{i:[...exact][0],tam:1};
+  if(exact.size===1){const i=[...exact][0];return{i,tam:1,f:keys.some(x=>x.i===i&&x.f&&x.k===s)}}
   if(amb.has(s))return{multi:amb.get(s)};
   if(exact.size>1)return{multi:[...exact]};
   if(globalKeys().has(s))return{i:-1,known:globalKeys().get(s)};
@@ -372,8 +381,8 @@ async function doShare(text){try{if(navigator.share){await navigator.share({text
   try{await navigator.clipboard.writeText(text);toast('Sonuç panoya kopyalandı')}catch(e){prompt0(text)}}
 function prompt0(t){toast(t.split('\n')[0])}
 function renderEnter(){
-  const recs=dailyRecs(),r=recs[today()],s=streak(),var_=Object.keys(recs).length;
-  $('tarih').textContent=gunYaz();$('btnDaily').innerHTML=r?`Bugünkü sonucun<small>${r.score} puan. Yeni maç gece yarısı.</small>`:'Günün maçı<small>7 soru, herkese aynı</small>';$('dailyDoneRow').classList.toggle('hide',!r);
+  const y=yarimGun(),recs=dailyRecs(),r=recs[today()],s=streak(),var_=Object.keys(recs).length;
+  $('tarih').textContent=gunYaz();$('btnDaily').innerHTML=r?`Bugünkü sonucun<small>${r.score} puan. Yeni maç gece yarısı.</small>`:y?`Maça devam et<small>Soru ${y.qi+1} / ${y.list.length}. Süre işliyor.</small>`:'Günün maçı<small>7 soru, herkese aynı</small>';$('dailyDoneRow').classList.toggle('hide',!r);
   $('btnAlbum').textContent=`Gol albümü ${Sahne.albumSay()}/${Sahne.GN}`;$('streakLine').textContent=s?`Seri: ${s} gün`:var_?'Seri bitti, bugün yenisi başlasın':'';
   $('haf').hidden=!var_;if(var_){const g0=(new Date().getDay()+6)%7,w=(Sahne.en()-50)/7;
     $('haf').replaceChildren(...['Pt','Sa','Ça','Pe','Cu','Ct','Pz'].map((x,i)=>{const d=document.createElement('div'),t=new Date();t.setHours(12,0,0,0);t.setDate(t.getDate()+i-g0);const y=recs[`${t.getFullYear()}-${pad(t.getMonth()+1)}-${pad(t.getDate())}`];if(i===g0)d.className='bu';const e=y&&(enIyi({hist:y.hist||[]})||{ok:true});d.append(e?resim(e,w,innerHeight<=700?.8:1.12):document.createElement('i'),x);return d}))}
@@ -396,8 +405,8 @@ function cleanName(n,pid){n=String(n||'').trim().slice(0,16)||'Oyuncu';const tak
 function addPlayer(pid,name){const p=H.players[pid];if(p){p.online=true;p.name=cleanName(name,pid)}else H.players[pid]={name:cleanName(name,pid),score:0,goals:0,ms:0,online:true,superUsed:false,delta:0}}
 function ranking(){return Object.entries(H.players).sort((a,b)=>b[1].score-a[1].score||b[1].goals-a[1].goals||a[1].ms-b[1].ms).map(([k])=>k)}
 function viewFor(){
-  const players=Object.entries(H.players).map(([id,p])=>({id,name:p.name,score:p.score,goals:p.goals,ms:p.ms,online:p.online,answered:!!H.ans[id],delta:p.delta||0,su:p.superUsed}));
-  return{mode:H.mode,phase:H.phase,code,qi:H.qi,total:H.list.length,pid:H.list[H.qi]||null,remaining:Math.max(0,H.deadline-Date.now()),dur:H.set.dur*1000,set:H.set,players,rows:H.phase!=='q'?H.rows:null,host:H.hostPid,
+  const players=Object.entries(H.players).map(([id,p])=>({id,name:p.name,score:p.score,goals:p.goals,ms:p.ms,online:p.online,answered:!!H.ans[id],delta:p.delta||0,su:p.superUsed,hist:H.phase!=='q'?p.hist:undefined}));
+  return{mode:H.mode,ds:H.ds,phase:H.phase,code,qi:H.qi,total:H.list.length,pid:H.list[H.qi]||null,remaining:Math.max(0,H.deadline-Date.now()),dur:H.set.dur*1000,set:H.set,players,rows:H.phase!=='q'?H.rows:null,host:H.hostPid,
     // sorunun kendisi: misafirin sayfası eski sürümse listesi farklıdır, cevap sıra numaraları ancak bu listeyle tutar
     soru:H.mode==='room'&&H.list[H.qi]?BY[H.list[H.qi]]:undefined};
 }
@@ -405,11 +414,21 @@ function viewFor(){
 function soruyuAl(q){
   if(isHost||!q||typeof q.id!=='string'||typeof q.q!=='string'||!Array.isArray(q.a)||!q.a.every(a=>typeof a==='string'))return;
   const b=BY[q.id];if(b&&b.q===q.q&&b.a.length===q.a.length&&b.a.every((a,i)=>a===q.a[i])&&String(b.r)===String(q.r))return;
-  BY[q.id]=q;delete KC[q.id];
+  BY[q.id]=q;delete KC[q.id];PUANLAR.delete(q.id);
 }
-let saveT=0;
-function persist(){if(H.mode!=='room'||H.phase==='end')return;const now=Date.now();if(now-saveT<400)return;saveT=now;LS.set('doksan-host',{code,saved:now,H})}
+function persist(){if(H.mode==='daily'){if(H.phase==='end')LS.del('doksan-yarim');else LS.set('doksan-yarim',H);return}
+  if(H.phase!=='end')LS.set('doksan-host',{code,saved:Date.now(),H})}
 function broadcast(){const v=viewFor();for(const c of Object.values(conns))if(c&&c.open)try{c.send({type:'state',v})}catch(e){}persist();onState(v)}
+// Beklenen herkes cevapladı mı? Bağlantısı yeni kopan oyuncu geri dönebilsin diye birkaç saniye beklenir.
+const DONUS=6000;
+function hepsiCevapladi(){const ks=Object.keys(H.players).filter(k=>H.players[k].online||Date.now()-(H.players[k].koptu||0)<DONUS);return ks.length>0&&ks.every(k=>H.ans[k])}
+// Kaldığı yerden: soru süresi dolmadıysa soru sürer
+function sorudanDevam(){
+  clearTimeout(qTimer);clearTimeout(revealTimer);
+  if(H.phase==='q'){if(Date.now()>=H.deadline){hostEndQ();return}qTimer=setTimeout(hostEndQ,H.deadline-Date.now()+GRACE)}
+  else if(H.phase==='reveal'&&H.mode==='room')revealTimer=setTimeout(hostNextQ,REVEAL);
+  broadcast();
+}
 function hostMsg(conn,m){
   if(!m||typeof m!=='object')return;
   const pid=String(m.pid||peerToPid[conn.peer]||'').slice(0,20);if(!pid)return;
@@ -430,8 +449,7 @@ function hostAnswer(pid,m){
   const s=!!m.s&&i>=0&&!p.superUsed;if(s)p.superUsed=true;
   const ms=Math.max(0,Math.min(H.set.dur*1000,Number(m.ms)||H.set.dur*1000));
   H.ans[pid]={i,s,ms};
-  const online=Object.keys(H.players).filter(k=>H.players[k].online);
-  if(online.every(k=>H.ans[k]))hostEndQ();else broadcast();
+  if(hepsiCevapladi())hostEndQ();else broadcast();
 }
 function karistir(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
 function pickList(n,diff,haric=[]){
@@ -441,7 +459,7 @@ function pickList(n,diff,haric=[]){
 }
 function hostStart(){
   H.set={n:+$('qCount').value,dur:+$('qDur').value,diff:$('qDiff').value};
-  for(const p of Object.values(H.players)){p.score=0;p.goals=0;p.ms=0;p.superUsed=false;p.delta=0}
+  for(const p of Object.values(H.players)){p.score=0;p.goals=0;p.ms=0;p.superUsed=false;p.delta=0;p.hist=[]}
   H.list=pickList(H.set.n,H.set.diff,dailySet(today()));H.qi=-1;hostNextQ();
 }
 function hostNextQ(){
@@ -457,6 +475,7 @@ function hostEndQ(){
   for(const id of ids){
     const a=H.ans[id],p=H.players[id];let r=null,pts=0,uniq=false;
     if(a&&a.i>=0){r=scoreOf(q,a.i);uniq=ids.length>1&&correct.filter(x=>x.i===a.i).length===1;pts=r.pts*(a.s?2:1)+(uniq?UNIQ:0);p.goals++;p.score+=pts}
+    (p.hist=p.hist||[])[H.qi]={ok:!!r,k:r?r.tier.k:'',s:!!(a&&a.s),pts,ad:r?canon(q.a[a.i]):'',id:q.id};
     p.ms+=a?a.ms:H.set.dur*1000;
     rows.push({id,name:p.name,i:a?a.i:-2,ok:!!r,pts,base:r?r.pts:0,n:r?r.n:0,tier:r&&{k:r.tier.k,name:r.tier.name,c:r.tier.c},s:!!(a&&a.s),uniq});
   }
@@ -469,16 +488,17 @@ function heartbeat(){
     const now=Date.now();let changed=false;
     for(const[pid,c]of Object.entries(conns)){if(c&&c.open)try{c.send({type:'ping'})}catch(e){}
       if(now-(lastSeen[pid]||now)>8000&&H.players[pid]?.online){H.players[pid].online=false;changed=true;try{c.close()}catch(e){}delete conns[pid]}}
-    if(changed){if(H.phase==='q'){const on=Object.keys(H.players).filter(k=>H.players[k].online);if(on.length&&on.every(k=>H.ans[k])){hostEndQ();return}}broadcast()}
+    if(H.phase==='q'&&hepsiCevapladi()){hostEndQ();return}
+    if(changed)broadcast();
   },2000);
 }
 function hostPeer(resumeCode,tries=0){
   if(!window.Peer){toast('Bağlantı kütüphanesi yüklenemedi, sayfayı yenile');lockEnter(false);return}
   code=resumeCode||newCode();$('net').textContent=resumeCode?'Oda geri açılıyor…':'Oda kuruluyor…';
   peer=new Peer(PREFIX+code,PEERCFG);
-  peer.on('open',()=>{isHost=true;$('net').textContent='Oda sahibi · bağlı';heartbeat();wake(true);
-    if(H.phase==='q')hostEndQ();else if(H.phase==='reveal'){revealTimer=setTimeout(hostNextQ,REVEAL);broadcast()}else broadcast()});
-  peer.on('connection',c=>{c.on('data',m=>hostMsg(c,m));c.on('close',()=>{const pid=peerToPid[c.peer];if(pid&&conns[pid]===c){delete conns[pid];if(H.players[pid]){H.players[pid].online=false;broadcast()}}})});
+  let acildi=false; // sunucu bağlantısı kopup dönünce 'open' yeniden gelir: maç akışına dokunma
+  peer.on('open',()=>{$('net').textContent='Oda sahibi · bağlı';if(acildi)return;acildi=true;clearTimeout(kurT);isHost=true;heartbeat();wake(true);sorudanDevam()});
+  peer.on('connection',c=>{c.on('data',m=>hostMsg(c,m));c.on('close',()=>{const pid=peerToPid[c.peer];if(pid&&conns[pid]===c){delete conns[pid];if(H.players[pid]){H.players[pid].online=false;H.players[pid].koptu=Date.now();broadcast()}}})});
   peer.on('error',e=>{
     if(e.type==='unavailable-id'){try{peer.destroy()}catch(x){}
       if(resumeCode&&tries<12){$('net').textContent=`Oda kodu serbest kalınca açılacak… (${tries+1})`;setTimeout(()=>hostPeer(resumeCode,tries+1),2500);return}
@@ -488,13 +508,25 @@ function hostPeer(resumeCode,tries=0){
   });
   peer.on('disconnected',()=>{if(leaving)return;$('net').textContent='Sunucu bağlantısı koptu, yeniden bağlanıyor…';setTimeout(()=>{try{peer.reconnect()}catch(x){}},1500)});
 }
-function startHost(){const nick=getNick();if(!nick)return;lockEnter(true);hostInit('room');addPlayer(PID,nick);hostPeer(null)}
+function startHost(){const nick=getNick();if(!nick)return;lockEnter(true);hostInit('room');addPlayer(PID,nick);hostPeer(null);kurBekle(20000)}
+// Sunucuya ulaşılamazsa düğmeler kilitli kalmasın
+let kurT=null;
+function kurBekle(ms){clearTimeout(kurT);if(peer)kurT=setTimeout(()=>{toast('Oda açılamadı, sunucuya ulaşılamıyor. Biraz sonra tekrar dene.');resetToEnter()},ms)}
 function resumeHost(){const s=LS.get('doksan-host',null);if(!s){renderEnter();return}const nick=getNick();if(!nick)return;lockEnter(true);H=s.H;H.hostPid=PID;
-  for(const p of Object.values(H.players))p.online=false;addPlayer(PID,nick);hostPeer(s.code)}
+  for(const p of Object.values(H.players)){p.koptu=p.online?Date.now():0;p.online=false}addPlayer(PID,nick);hostPeer(s.code);kurBekle(45000)}
+// Yarım kalan günlük maç: sayfa yenilenirse kaldığı sorudan, süresi işlemeye devam ederek sürer.
+// Başka günden kaldıysa oynanan kadarı kendi gününe yazılır.
+function yarimGun(){
+  const h=LS.get('doksan-yarim',null);if(!h)return null;const p=h.players?.[PID],r=dailyRecs();
+  if(p&&h.ds===today()&&!r[h.ds]&&h.list.every(id=>BY[id]))return h;
+  if(p?.hist?.length&&!r[h.ds]){r[h.ds]={score:p.score,goals:p.goals,hist:p.hist.map(x=>x||{ok:false})};LS.set('doksan-daily',r)}
+  LS.del('doksan-yarim');return null;
+}
 function startDaily(){
-  const ds=today();if(dailyRecs()[ds]){renderEnter();return}
+  const ds=today(),y=yarimGun();if(dailyRecs()[ds]){renderEnter();return}
+  if(y){H=y;isHost=true;code='';hist=[];wake(true);H.deadline=Math.min(H.deadline,Date.now()+H.set.dur*1000);sorudanDevam();return}
   hostInit('daily');H.set={n:7,dur:25,diff:'normal'};addPlayer(PID,LS.get('doksan-nick','')||'Sen');isHost=true;code='';hist=[];
-  H.list=dailySet(ds);H.qi=-1;wake(true);hostNextQ();
+  H.ds=ds;H.list=dailySet(ds);H.qi=-1;wake(true);hostNextQ();
 }
 // ---------- İSTEMCİ ----------
 let myNick='',reconnectTries=0,lastHostMsg=0,watch=null,rcT=null,resendPending=false;
@@ -520,11 +552,11 @@ function connectHost(){
 }
 function watchHost(){clearInterval(watch);watch=setInterval(()=>{if(!leaving&&hostConn&&Date.now()-lastHostMsg>8000){try{hostConn.close()}catch(e){}scheduleReconnect()}},2000)}
 function scheduleReconnect(){
-  if(leaving||rcT)return;clearInterval(watch);hostConn=null;reconnectTries++;
+  if(leaving||rcT||!peer)return;clearInterval(watch);hostConn=null;reconnectTries++;
   if(reconnectTries>15){$('ovTxt').textContent='Oda sahibine ulaşılamıyor. Oda kapanmış olabilir.';return}
   $('overlay').classList.remove('hide');$('ovTxt').textContent=`Yeniden bağlanılıyor… (${reconnectTries})`;
   rcT=setTimeout(()=>{rcT=null;if(leaving)return;if(!peer||peer.destroyed){peer=new Peer(PEERCFG);peer.on('open',()=>connectHost());peer.on('error',()=>scheduleReconnect());return}
-    if(peer.disconnected){try{peer.reconnect()}catch(e){}setTimeout(()=>{if(!leaving)connectHost()},1200)}else connectHost()},Math.min(1000*reconnectTries,5000));
+    if(peer.disconnected){try{peer.reconnect()}catch(e){}setTimeout(()=>{if(!leaving&&peer)connectHost()},1200)}else connectHost()},Math.min(1000*reconnectTries,5000));
 }
 function sendAns(i,s){
   const m={type:'ans',pid:PID,qi:V.qi,i,s,ms:Math.round(performance.now()-qShownAt)};
@@ -551,20 +583,22 @@ function onState(v){
   }
   if(resendPending&&v.phase==='q'&&myLocal&&!isHost&&!v.players.find(p=>p.id===PID)?.answered){resendPending=false;sendAns(myLocal.i,myLocal.s||false)}else if(v.phase!=='q')resendPending=false;
   if(v.phase==='reveal'&&prev?.phase==='q'){const r=(v.rows||[]).find(x=>x.id===PID);
-    hist[v.qi]={ok:!!r?.ok,k:r?.tier?.k,s:!!r?.s,pts:r?.pts||0,g:r?.ok&&gol&&!gol.kim?gol.k:-1,ad:r?.ok?canon(BY[v.pid].a[r.i]||''):'',id:v.pid};if(v.mode==='daily')saveDaily();
+    hist[v.qi]={ok:!!r?.ok,k:r?.tier?.k,s:!!r?.s,pts:r?.pts||0,g:r?.ok&&gol&&!gol.kim?gol.k:-1,ad:r?.ok?canon(BY[v.pid].a[r.i]||''):'',id:v.pid};
+    if(isHost){const k=H.players[PID]?.hist?.[v.qi];if(k){k.g=hist[v.qi].g;persist()}} // yenilenen sayfa hangi golün oynadığını bilsin
     // cevap veremeyen, odadaki en iyi golü izler
     if(v.mode==='room'&&!r?.ok){const e=(v.rows||[]).find(x=>x.ok);if(e){golAnim(e.i,e.name);return}}
     if(v.mode==='room'&&!oynuyor)tabloBekle(r?.ok?1400:0)}
+  const mh=v.players.find(p=>p.id===PID)?.hist;if(mh&&v.phase!=='q')hist=Array.from({length:v.qi+1},(_,i)=>mh[i]?{...mh[i],g:hist[i]?.g??mh[i].g??-1}:{ok:false}); // yenilenen sayfa geçmişini kurucudan alır
   if(v.phase==='end'&&prev?.phase!=='end'){golDur();SFX.end();if(v.mode==='daily')saveDaily()}
   if(v.phase==='lobby'&&prev&&prev.phase!=='lobby'){hist=[];golDur()}
   render();
 }
 const me=()=>V?.players.find(p=>p.id===PID);
-function saveDaily(){const m=me();const r=dailyRecs();r[today()]={score:m.score,goals:m.goals,hist:hist.map(h=>h||{ok:false})};LS.set('doksan-daily',r)}
+function saveDaily(){const m=me();const r=dailyRecs();r[V.ds]={score:m.score,goals:m.goals,hist:hist.map(h=>h||{ok:false})};LS.set('doksan-daily',r)}
 const sirali=()=>[...V.players].sort((a,b)=>b.score-a.score||b.goals-a.goals||a.ms-b.ms);
 // gol: cevabın seviyesine uyan bir gol seçer ve oynatır; kim verilirse golü o oyuncu atmıştır. Bitince puan ekranı gelir.
 function golAnim(i,kim){
-  const q=BY[V.pid],r=scoreOf(q,i),x=Sahne.sec(sevNo(r.tier.k),q,i);gol={...x,i,kim};sonGol=x.k;oynuyor=true;show('');
+  const q=BY[V.pid],r=scoreOf(q,i),x=Sahne.sec(sevNo(r.tier.k),q,i,!kim);gol={...x,i,kim};sonGol=x.k;oynuyor=true;show('');
   Sahne.oyna(x.k,()=>{oynuyor=false;if(!V)return;puanYaz(r,i,kim);if(V.phase==='reveal'&&V.mode==='room')tabloBekle(2300);render();if(!kim)puanSay(r.pts*(myLocal?.s?2:1))});
 }
 function golDur(){Sahne.kes();oynuyor=false;gol=null;clearTimeout(tabloT);tabloT=0}
@@ -590,9 +624,10 @@ function render(){
   if(oynuyor)return;                       // gol bitince yeniden çizilir
   const q=BY[V.pid],end=V.phase==='end',yanit=!!m?.answered||!!myLocal;
   if(V.phase==='q'&&!yanit){soruCiz(q,m,solo);return}
-  if(end){if(solo){const r=dailyRecs()[today()];if(r)gunCiz(r);return}tabloCiz(true);return}
+  if(end){if(solo){const r=dailyRecs()[V.ds];if(r)gunCiz(r);return}tabloCiz(true);return}
   if(V.phase==='q'||solo||tabloT){         // puan ekranı: arkadaş maçında ötekiler beklenir, günün maçında oyuncu ilerletir
-    if(!gol&&!(V.phase==='reveal'&&!solo))golYok(q);
+    if(!gol&&!(V.phase==='reveal'&&!solo)){const b=(V.rows||[]).find(x=>x.id===PID);
+      if(b?.ok){const g=hist[V.qi]?.g;gol={k:g>=0?g:Sahne.sec(sevNo(b.tier.k),q,b.i).k,i:b.i};myLocal={i:b.i,s:b.s};Sahne.bekle(gol.k);puanYaz(scoreOf(q,b.i),b.i)}else golYok(q)}
     const bek=V.phase==='q'&&!solo;$('gKisi').innerHTML=bek?V.players.filter(p=>p.online&&p.id!==PID).map(p=>`<span class="${p.answered?'cv':''}">${esc(p.name)} ${p.answered?'cevapladı':'düşünüyor'}</span>`).join(''):'';
     $('gTum').hidden=!solo||V.phase==='q';if(!$('gTum').hidden)tumCevap($('gTum'),q);
     $('btnNext').hidden=!solo||V.phase==='q';$('btnNext').textContent=V.qi>=V.total-1?'Maç sonucu':'Sonraki soru';
@@ -619,7 +654,7 @@ function soruCiz(q,m,solo){
   $('qPlayers').innerHTML=solo?'':V.players.filter(p=>p.online&&p.id!==PID).map(p=>`<span class="${p.answered?'cv':''}">${esc(p.name)} ${p.answered?'cevapladı':'düşünüyor'}</span>`).join('');
   const upd=()=>{const left=localDeadline-Date.now(),sec=Math.ceil(left/1000);$('bar').style.transform=`scaleX(${Math.min(1,Math.max(0,left/V.dur))})`;
     if(left<6000&&left>0&&sec!==lastTickSec&&!myLocal){lastTickSec=sec;SFX.tick()}
-    if(left<=0&&!myLocal)shot('',1)};
+    if(left<=0&&!myLocal)sureBitti(left)};
   show('sQ');tick=setInterval(upd,50);upd();
   if(!pending&&document.activeElement!==$('ans'))$('ans').focus({preventScroll:true});
 }
@@ -639,6 +674,7 @@ function tabloCiz(end){
 const golNo=h=>h&&h.ok&&h.g>=0&&Sahne.YER[h.g]?h.g:-1,enIyi=r=>r.hist.reduce((a,h)=>h&&h.ok&&(!a||h.pts>a.pts)?h:a,null);
 function resim(h,w,oran){const k=golNo(h);if(k>=0)return Sahne.kucuk(k,w,w*oran);const i=document.createElement('i');if(h&&h.ok)i.className='oyn';return i}
 function gunCiz(r){
+  gunCiz.r=r;
   const s=streak(),w=(Sahne.en()-30)/7,e=enIyi(r);
   $('bPuan').textContent=r.score;$('bNot').textContent=`puan, 7 soruda ${r.goals} gol`;$('bSeri').textContent=s===1?'Seri başladı. Yarın da gel.':`${s} gündür aralıksız oynuyorsun`;
   $('bGol').replaceChildren(...r.hist.map(h=>{const d=document.createElement('div'),p=document.createElement('span');p.textContent=h.ok?h.pts??'':'Yok';if(!h.ok)d.style.color='#6A5B49';d.append(resim(h,w,1.4),p);return d}));
@@ -661,7 +697,7 @@ function izle(k,sev,ad,pu,not,dug,f){albumNo++;geri=f;show('');Sahne.oyna(k,()=>
 // ---------- paylaşım ----------
 let kartB=null,payYazi='';
 function paylas(o,yazi,don){const c=Sahne.kartYap(o);payYazi=yazi;kartB=null;$('kagit').src=c.toDataURL('image/jpeg',.9);$('kagit').alt='Paylaşım kartı: '+o.puan+' puan';c.toBlob(b=>kartB=b,'image/jpeg',.92);$('pGeri').onclick=don;show('sP')}
-function gunPaylas(){const r=dailyRecs()[today()];if(!r)return;const e=enIyi(r),s=streak();
+function gunPaylas(){const r=gunCiz.r;const e=enIyi(r),s=streak();
   paylas({puan:r.score,ust:gunYaz()+' maçı',alt:s>1?`${s} gündür aralıksız`:e?TIERS[sevNo(e.k)].name:'',g:e?Math.max(golNo(e),e.k==='d'&&golNo(e)<0?4:-1):-1,h:r.hist.map(h=>({t:h.ok?sevNo(h.k):-1}))},shareText('daily',{score:r.score,hist:r.hist,g:e?golNo(e):-1}),()=>gunCiz(r))}
 function macPaylas(){const m=me(),n=sirali().findIndex(p=>p.id===PID)+1,h=Array.from(hist,x=>x||{ok:false}),e=enIyi({hist:h});
   paylas({puan:m.score,ust:'Arkadaş maçı',alt:`${V.players.length} kişi arasında ${n}. oldum`,g:e?golNo(e):-1,h:h.map(x=>({t:x.ok?sevNo(x.k):-1}))},shareText('room',{score:m.score,rank:n,hist:h,g:e?golNo(e):-1}),()=>{if(V)render();else resetToEnter()})}
@@ -676,6 +712,9 @@ function shot(t,sure){
   pending=null;$('choices').classList.add('hide');$('wrong').textContent=`${r.known||t} bu soruya uymuyor`;SFX.wrong();buzz(80);
   const f=$('ansForm');f.classList.remove('sal');void f.offsetWidth;f.classList.add('sal');$('ans').focus({preventScroll:true});$('ans').select();
 }
+// Süre biterken kutuda yazılı duran cevap doğruysa sayılır
+function sureBitti(left){const t=$('ans').value.trim(),r=t&&left>-GRACE?resolve(BY[V.pid],t):null;
+  if(r&&r.i>=0)commit(r.i,$('superBtn').getAttribute('aria-pressed')==='true');else shot('',1)}
 function commit(i,s){if(myLocal)return;pending=null;$('choices').classList.add('hide');$('wrong').textContent='';myLocal={i,s};clearInterval(tick);$('ans').blur();golAnim(i);sendAns(i,s)}
 function kick(pid){if(!isHost||!H.players[pid])return;H.banned.push(pid);const c=conns[pid];if(c){try{c.send({type:'kicked'})}catch(e){}setTimeout(()=>{try{c.close()}catch(e){}},300)}delete conns[pid];delete H.players[pid];broadcast()}
 
@@ -683,6 +722,9 @@ function kick(pid){if(!isHost||!H.players[pid])return;H.banned.push(pid);const c
 $('btnDaily').onclick=()=>{const r=dailyRecs()[today()];r?gunCiz(r):startDaily()};
 $('btnOda').onclick=odaCiz;$('btnAlbum').onclick=albumCiz;
 for(const b of document.querySelectorAll('.eve'))b.onclick=resetToEnter;
+// maçın ortasında çıkış: yanlışlıkla olmasın diye ikinci dokunuş ister
+for(const b of document.querySelectorAll('.cik'))b.onclick=()=>{if(V?.phase==='end'||b.dataset.emin){delete b.dataset.emin;b.textContent='Çık';resetToEnter();return}
+  b.dataset.emin=1;b.textContent='Çıkılsın mı?';toast(V?.mode==='daily'?'Çıkarsan süre işlemeye devam eder. Çıkmak için bir daha dokun.':isHost?'Çıkarsan oda kapanır. Çıkmak için bir daha dokun.':'Çıkmak için bir daha dokun.');setTimeout(()=>{delete b.dataset.emin;b.textContent='Çık'},3500)};
 $('ayar').onclick=e=>{const b=e.target.closest('button');if(b){$(b.parentNode.dataset.a).value=b.dataset.v;ayarYaz()}};
 const ayarYaz=()=>$('ayar').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===$(b.parentNode.dataset.a).value));ayarYaz();
 $('btnCreate').onclick=startHost;
@@ -691,10 +733,10 @@ $('btnJoin').onclick=startJoin;
 $('codeIn').addEventListener('keydown',e=>{if(e.key==='Enter')startJoin()});
 $('btnStart').onclick=()=>{if(isHost)hostStart()};
 $('btnNext').onclick=()=>{if(geri){const f=geri;geri=null;f();return}if(isHost&&V?.phase==='reveal')hostNextQ()};$('btnNext2').onclick=()=>{if(isHost&&V?.phase==='reveal')hostNextQ()};
-$('btnAgain').onclick=()=>{if(isHost){H.phase='lobby';H.list=[];H.qi=0;H.rows=null;for(const p of Object.values(H.players)){p.score=0;p.goals=0;p.ms=0;p.superUsed=false;p.delta=0}broadcast()}};
+$('btnAgain').onclick=()=>{if(isHost){H.phase='lobby';H.list=[];H.qi=0;H.rows=null;for(const p of Object.values(H.players)){p.score=0;p.goals=0;p.ms=0;p.superUsed=false;p.delta=0;p.hist=[]}broadcast()}};
 $('btnHome').onclick=resetToEnter;$('ovQuit').onclick=resetToEnter;
 $('btnShare').onclick=macPaylas;$('btnDailyShare').onclick=gunPaylas;
-$('btnTekrar').onclick=()=>{const r=dailyRecs()[today()],e=enIyi(r);izle(e.g,'Maçın golü',e.ad,'+'+e.pts,TIERS[sevNo(e.k)].name,'Sonuca dön',()=>gunCiz(r))};
+$('btnTekrar').onclick=()=>{const r=gunCiz.r,e=enIyi(r);izle(e.g,'Maçın golü',e.ad,'+'+e.pts,TIERS[sevNo(e.k)].name,'Sonuca dön',()=>gunCiz(r))};
 $('pKop').onclick=async()=>{try{await navigator.clipboard.writeText(payYazi);toast('Kopyalandı')}catch(e){prompt0(payYazi)}};
 $('pGon').onclick=async()=>{try{const f=kartB&&new File([kartB],'rovesata.jpg',{type:'image/jpeg'});if(f&&navigator.canShare&&navigator.canShare({files:[f]})){await navigator.share({files:[f],text:payYazi});return}}catch(e){if(e&&e.name==='AbortError')return}doShare(payYazi)};
 $('ansForm').onsubmit=e=>{e.preventDefault();const t=$('ans').value.trim();if(t)shot(t)};
@@ -713,7 +755,7 @@ document.addEventListener('visibilitychange',()=>{if(document.visibilityState===
 window.addEventListener('beforeunload',e=>{if(isHost&&H&&H.mode==='room'&&Object.keys(conns).length){e.preventDefault();e.returnValue=''}});
 // davet linkiyle gelindiyse
 const urlCode=(new URLSearchParams(location.search).get('oda')||'').toUpperCase().replace(/[^A-Z0-9]/g,'').slice(0,5);
-if(urlCode){$('codeIn').value=urlCode;$('davetli').textContent=`${urlCode} odasına çağrıldın. Adını yaz, Katıl'a bas.`;$('davetli').classList.remove('hide')}
+if(urlCode){$('codeIn').value=urlCode;$('davetli').textContent=`${urlCode} odasına çağrıldın. Adını yaz, Katıl'a bas.`;$('davetli').classList.remove('hide');$('joinPanel').classList.add('cagri')}
 Sahne.kur({BANK,normT,canon,ses:()=>!muted});Sahne.degisti=()=>{merdiven();if($('sEnter').classList.contains('ac'))renderEnter()};
 merdiven();urlCode?odaCiz():anaCiz();
 }

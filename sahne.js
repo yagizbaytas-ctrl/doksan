@@ -349,7 +349,7 @@ const dis={
   albumde:k=>K.alb.includes(k),albumSay:()=>K.alb.length,
   yeniMac(){atilan=[]},                                       // maç içinde aynı gol iki kez çıkmasın
   /* golü seçer (seviye, soru, cevabın sırası) ve albüme ekler: {k, yeni} */
-  sec(sv,p,i){const k=golSec(sv,p,i),yeni=!K.alb.includes(k);if(yeni){K.alb.push(k);yaz()}return{k,yeni}},
+  sec(sv,p,i,benim=true){const k=golSec(sv,p,i),yeni=benim&&!K.alb.includes(k);if(yeni){K.alb.push(k);yaz()}return{k,yeni}},
   oyna:golAni,kes:()=>kes(),
   soru(i){uyku=false;plan(bekle,yerSec(i))},bekle(k){uyku=false;plan(bekle,k)},lobi(k,oy){uyku=false;plan(lobi,k,oy)},kutla(k,y){uyku=false;plan(kutla,k,y)},
   flas,uyu(b){uyku=b},kucuk,kartYap,en,
