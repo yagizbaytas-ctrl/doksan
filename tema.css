@@ -94,3 +94,7 @@ form .dug{width:auto;padding:0 22px;min-height:58px}
 .cagri #btnJoin{background:var(--dug);color:#241708}.cagri #btnCreate{background:rgba(36,23,8,.1);box-shadow:none}
 @media (max-height:700px){.sg button{min-height:42px}.sg{gap:5px 12px;margin-bottom:9px}.kodu{font-size:76px}.tumu div{max-height:22vh}.pan{padding-top:12px}.tb li{padding:5px 0}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* ---------- seri: yedek oyuncu, bağlantı yapıştırma ---------- */
+.haf i.yed{display:flex;align-items:center;justify-content:center;font:700 11px/1 "Sofia Sans",sans-serif;font-style:normal;outline:2px dashed rgba(255,247,230,.6);outline-offset:-2px}
+.cizgi{min-height:44px;font-weight:700;text-decoration:underline;text-underline-offset:3px;width:100%}
+#ekleKart{margin-top:8px}#ekleKart>div{max-height:none}#ekleKart ol{padding-left:22px;margin:0 0 12px}#ekleKart .kd{width:100%}

@@ -37,7 +37,8 @@
     <label for="nick">Adın</label><input id="nick" maxlength="16" placeholder="Adını yaz" autocomplete="nickname" enterkeyhint="done">
     <button class="dug ara" id="btnCreate">Oda kur</button>
     <div class="sat ara"><input id="codeIn" maxlength="5" placeholder="Oda kodu" aria-label="Oda kodu" autocomplete="off" autocapitalize="characters" autocorrect="off" spellcheck="false" enterkeyhint="go" style="text-transform:uppercase"><button id="btnJoin" type="button">Katıl</button></div>
-    <p class="notk">Oda, kuran kişinin sayfası açık kaldıkça yaşar. Soruların bir kısmı <a href="https://www.wikidata.org" style="color:inherit">Wikidata</a> verisinden üretildi (CC0).</p></div>
+    <p class="notk">Oda, kuran kişinin sayfası açık kaldıkça yaşar. Soruların bir kısmı <a href="https://www.wikidata.org" style="color:inherit">Wikidata</a> verisinden üretildi (CC0).</p>
+    <div id="yapistir" class="hide"><button type="button" id="yapBtn" class="cizgi">Bağlantı yapıştır</button><form id="yapForm" class="hide" autocomplete="off"><input id="yapIn" placeholder="Mesajı buraya yapıştır" aria-label="Bağlantı"><button class="dug" type="submit">Aç</button></form></div></div>
 </section>
 
 <!-- LOBİ -->
@@ -77,7 +78,7 @@
 
 <!-- GÜNÜN MAÇI: SONUÇ -->
 <section class="ek krem" id="sB"><div class="ust"><span>Günün maçı bitti</span><button class="ses" type="button">Ses açık</button></div><div class="pu" style="align-items:flex-end"><b id="bPuan"></b><span id="bNot" style="max-width:none;padding-bottom:6px;font-size:18px"></span></div><p class="anb" id="bSeri"></p><div class="an" id="bGol"></div>
-  <div id="rEnd"></div><button class="dug" id="btnDailyShare" style="margin-top:16px">Sonucunu gönder</button><div class="iki"><button id="btnTekrar">Maçın golü</button><button class="eve" type="button">Ana ekran</button></div><ol class="lis" id="bLis"></ol><p class="notk" id="bYeni"></p></section>
+  <div id="rEnd"></div><button class="dug" id="btnDailyShare" style="margin-top:16px">Sonucunu gönder</button><div class="iki"><button id="btnTekrar">Maçın golü</button><button class="eve" type="button">Ana ekran</button></div><ol class="lis" id="bLis"></ol><p class="notk" id="bYeni"></p><details class="tumu hide" id="ekleKart"></details></section>
 
 <!-- GOL ALBÜMÜ -->
 <section class="ek krem al" id="sA"><div class="ust"><button class="ses sol eve" type="button">Geri</button><button class="ses" type="button">Ses açık</button></div><p class="bas2">Gol albümü</p><p class="kur" id="aNot"></p><div id="aGol"></div></section>
@@ -370,12 +371,28 @@ function dailySet(ds){
     for(const x of sec)x[1].g=g}
   return GUNLUK[ds]=sec.map(x=>x[1].id);
 }
+// Tek tek kapatılabilen özellikler: false olan, oyunu o özellik hiç eklenmemiş gibi bırakır.
+const OZELLIK={yedek:true,};
 function dailyRecs(){return LS.get('doksan-daily',{})}
-function streak(){const r=dailyRecs();let s=0;const d=new Date();if(!r[today()])d.setDate(d.getDate()-1);for(;;){const k=`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;if(r[k]){s++;d.setDate(d.getDate()-1)}else break}return s}
+// Seri: arka arkaya oynanan günler. Yedek oyuncu, 7 günde en çok bir kaçan günü kapatır; o gün sayıya eklenmez, seri bozulmaz.
+// Ayrı bir kayıt tutmaz, her seferinde oynanan günlerden hesaplanır.
+function seriBilgi(r=dailyRecs(),bugun=dayNo(today())){
+  const var_=g=>!!r[gunAdi(g)];let g=var_(bugun)?bugun:bugun-1,s=0;const yedek=[];
+  for(;;g--){if(var_(g))s++;else if(OZELLIK.yedek&&var_(g-1)&&(!yedek.length||yedek[yedek.length-1]-g>=7))yedek.push(g);else break}
+  return{s,yedek};
+}
+function streak(){return seriBilgi().s}
+const gunAy=g=>new Date(Date.UTC(2026,11,17+g)).toLocaleDateString('tr',{day:'numeric',month:'long',timeZone:'UTC'});
+const yedekGirdi=()=>seriBilgi().yedek[0]===dayNo(today())-1&&!dailyRecs()[today()]?'. Dün yoktun, yerine yedek oyuncu girdi.':'';
+function yedekYaz(){
+  if(!OZELLIK.yedek)return'';const y=seriBilgi().yedek[0],b=dayNo(today());
+  return y&&b-y<7?` ${gunAy(y)} günü yerine yedek oyuncu girdi. ${gunAy(y+7)} tarihinden sonra yine bir gün kaçırabilirsin.`:' Haftada bir gün kaçırırsan yedek oyuncu girer, serin bozulmaz.';
+}
+function yedekKutu(fark){const i=document.createElement('i');if(seriBilgi().yedek.includes(dayNo(today())+fark)){i.className='yed';i.textContent='Yedek'}return i}
 const gunYaz=()=>new Date().toLocaleDateString('tr',{day:'numeric',month:'long'});
 function shareText(kind,info){
   const grid=info.hist.map(h=>h&&h.ok?(TIERS.find(t=>t.k===h.k)?.e||'⬜')+(h.s?'⚡':''):'⬛').join(''),url=location.protocol.startsWith('http')?location.origin+location.pathname:'',s=streak();
-  return(kind==='daily'?`Röveşata, ${gunYaz()}: ${info.score} puan`:`Röveşata odasında ${info.rank}. oldum: ${info.score} puan`)+'\n'+grid+(info.g>=0?`\nMaçın golü: ${Sahne.YER[info.g].ad}`:'')+(kind==='daily'&&s>1?`\n${s} gündür aralıksız`:'')+(kind==='daily'?'\nGeçebilir misin?':'')+(url?'\n'+url:'');
+  return(kind==='daily'?`Röveşata, ${gunYaz()}: ${info.score} puan`:`Röveşata odasında ${info.rank}. oldum: ${info.score} puan`)+'\n'+grid+(info.g>=0?`\nMaçın golü: ${Sahne.YER[info.g].ad}`:'')+(kind==='daily'&&s>1?`\n${s} günlük seri`:'')+(kind==='daily'?'\nGeçebilir misin?':'')+(url?'\n'+url:'');
 }
 async function doShare(text){try{if(navigator.share){await navigator.share({text});return}}catch(e){if(e&&e.name==='AbortError')return}
   try{await navigator.clipboard.writeText(text);toast('Sonuç panoya kopyalandı')}catch(e){prompt0(text)}}
@@ -383,9 +400,9 @@ function prompt0(t){toast(t.split('\n')[0])}
 function renderEnter(){
   const y=yarimGun(),recs=dailyRecs(),r=recs[today()],s=streak(),var_=Object.keys(recs).length;
   $('tarih').textContent=gunYaz();$('btnDaily').innerHTML=r?`Bugünkü sonucun<small>${r.score} puan. Yeni maç gece yarısı.</small>`:y?`Maça devam et<small>Soru ${y.qi+1} / ${y.list.length}. Süre işliyor.</small>`:'Günün maçı<small>7 soru, herkese aynı</small>';$('dailyDoneRow').classList.toggle('hide',!r);
-  $('btnAlbum').textContent=`Gol albümü ${Sahne.albumSay()}/${Sahne.GN}`;$('streakLine').textContent=s?`Seri: ${s} gün`:var_?'Seri bitti, bugün yenisi başlasın':'';
+  $('btnAlbum').textContent=`Gol albümü ${Sahne.albumSay()}/${Sahne.GN}`;$('streakLine').textContent=s?`Seri: ${s} gün${yedekGirdi()}`:var_?'Seri bitti, bugün yenisi başlasın':'';
   $('haf').hidden=!var_;if(var_){const g0=(new Date().getDay()+6)%7,w=(Sahne.en()-50)/7;
-    $('haf').replaceChildren(...['Pt','Sa','Ça','Pe','Cu','Ct','Pz'].map((x,i)=>{const d=document.createElement('div'),t=new Date();t.setHours(12,0,0,0);t.setDate(t.getDate()+i-g0);const y=recs[`${t.getFullYear()}-${pad(t.getMonth()+1)}-${pad(t.getDate())}`];if(i===g0)d.className='bu';const e=y&&(enIyi({hist:y.hist||[]})||{ok:true});d.append(e?resim(e,w,innerHeight<=700?.8:1.12):document.createElement('i'),x);return d}))}
+    $('haf').replaceChildren(...['Pt','Sa','Ça','Pe','Cu','Ct','Pz'].map((x,i)=>{const d=document.createElement('div'),t=new Date();t.setHours(12,0,0,0);t.setDate(t.getDate()+i-g0);const y=recs[`${t.getFullYear()}-${pad(t.getMonth()+1)}-${pad(t.getDate())}`];if(i===g0)d.className='bu';const e=y&&(enIyi({hist:y.hist||[]})||{ok:true});d.append(e?resim(e,w,innerHeight<=700?.8:1.12):yedekKutu(i-g0),x);return d}))}
   const h=LS.get('doksan-host',null),ok=!!(h&&h.H&&Date.now()-h.saved<3*3600e3);
   $('btnResume').classList.toggle('hide',!ok);if(ok)$('btnResume').textContent=`${h.code} odana geri dön`;
 }
@@ -676,7 +693,7 @@ function resim(h,w,oran){const k=golNo(h);if(k>=0)return Sahne.kucuk(k,w,w*oran)
 function gunCiz(r){
   gunCiz.r=r;
   const s=streak(),w=(Sahne.en()-30)/7,e=enIyi(r);
-  $('bPuan').textContent=r.score;$('bNot').textContent=`puan, 7 soruda ${r.goals} gol`;$('bSeri').textContent=s===1?'Seri başladı. Yarın da gel.':`${s} gündür aralıksız oynuyorsun`;
+  $('bPuan').textContent=r.score;$('bNot').textContent=`puan, 7 soruda ${r.goals} gol`;$('bSeri').textContent=(s===1?'Seri başladı. Yarın da gel.':OZELLIK.yedek?`Serin ${s} gün oldu.`:`${s} gündür aralıksız oynuyorsun`)+yedekYaz();koruyucu();
   $('bGol').replaceChildren(...r.hist.map(h=>{const d=document.createElement('div'),p=document.createElement('span');p.textContent=h.ok?h.pts??'':'Yok';if(!h.ok)d.style.color='#6A5B49';d.append(resim(h,w,1.4),p);return d}));
   $('bLis').innerHTML=r.hist.map(h=>h.id&&BY[h.id]?`<li><b>${h.ok?esc(h.ad):'Geçtin'}</b><em>${h.pts||0}</em><small>${esc(BY[h.id].q)}${golNo(h)>=0?'. '+esc(Sahne.YER[h.g].ad):''}${h.s?', çift puan':''}</small></li>`:'').join('');
   $('btnTekrar').disabled=!e||golNo(e)<0;const x=new Date(),y=new Date(x);y.setHours(24,0,0,0);const d=Math.ceil((y-x)/6e4);$('bYeni').textContent=`Yeni maç ${d>=60?Math.floor(d/60)+' saat ':''}${d%60} dakika sonra.`;
@@ -698,7 +715,7 @@ function izle(k,sev,ad,pu,not,dug,f){albumNo++;geri=f;show('');Sahne.oyna(k,()=>
 let kartB=null,payYazi='';
 function paylas(o,yazi,don){const c=Sahne.kartYap(o);payYazi=yazi;kartB=null;$('kagit').src=c.toDataURL('image/jpeg',.9);$('kagit').alt='Paylaşım kartı: '+o.puan+' puan';c.toBlob(b=>kartB=b,'image/jpeg',.92);$('pGeri').onclick=don;show('sP')}
 function gunPaylas(){const r=gunCiz.r;const e=enIyi(r),s=streak();
-  paylas({puan:r.score,ust:gunYaz()+' maçı',alt:s>1?`${s} gündür aralıksız`:e?TIERS[sevNo(e.k)].name:'',g:e?Math.max(golNo(e),e.k==='d'&&golNo(e)<0?4:-1):-1,h:r.hist.map(h=>({t:h.ok?sevNo(h.k):-1}))},shareText('daily',{score:r.score,hist:r.hist,g:e?golNo(e):-1}),()=>gunCiz(r))}
+  paylas({puan:r.score,ust:gunYaz()+' maçı',alt:s>1?`${s} günlük seri`:e?TIERS[sevNo(e.k)].name:'',g:e?Math.max(golNo(e),e.k==='d'&&golNo(e)<0?4:-1):-1,h:r.hist.map(h=>({t:h.ok?sevNo(h.k):-1}))},shareText('daily',{score:r.score,hist:r.hist,g:e?golNo(e):-1}),()=>gunCiz(r))}
 function macPaylas(){const m=me(),n=sirali().findIndex(p=>p.id===PID)+1,h=Array.from(hist,x=>x||{ok:false}),e=enIyi({hist:h});
   paylas({puan:m.score,ust:'Arkadaş maçı',alt:`${V.players.length} kişi arasında ${n}. oldum`,g:e?golNo(e):-1,h:h.map(x=>({t:x.ok?sevNo(x.k):-1}))},shareText('room',{score:m.score,rank:n,hist:h,g:e?golNo(e):-1}),()=>{if(V)render();else resetToEnter()})}
 function shot(t,sure){
@@ -756,8 +773,44 @@ window.addEventListener('beforeunload',e=>{if(isHost&&H&&H.mode==='room'&&Object
 // davet linkiyle gelindiyse
 const urlCode=(new URLSearchParams(location.search).get('oda')||'').toUpperCase().replace(/[^A-Z0-9]/g,'').slice(0,5);
 if(urlCode){$('codeIn').value=urlCode;$('davetli').textContent=`${urlCode} odasına çağrıldın. Adını yaz, Katıl'a bas.`;$('davetli').classList.remove('hide');$('joinPanel').classList.add('cagri')}
+// ================= SERİYİ TAŞIMA =================
+// iPhone'da ana ekrandaki oyun Safari'nin kaydını görmez. Seri, bağlantı olarak kopyalanıp oraya yapıştırılır.
+const ANA_EKRAN=matchMedia('(display-mode: standalone)').matches||navigator.standalone===true,IOS=/iP(hone|ad|od)/.test(navigator.userAgent)||navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1;
+const b64=t=>btoa(String.fromCharCode(...new TextEncoder().encode(t))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
+const c64=t=>new TextDecoder().decode(Uint8Array.from(atob(t.replace(/-/g,'+').replace(/_/g,'/')),c=>c.charCodeAt(0)));
+const adres=()=>location.origin+location.pathname;
+function seriKodu(){
+  const r=dailyRecs(),b=today();
+  return b64(JSON.stringify([1,Object.keys(r).sort().slice(-400).map(k=>[dayNo(k),r[k].score,r[k].goals]),r[b]||0,LS.get('doksan-nick','')]));
+}
+function seriYukle(kod){
+  let v;try{v=JSON.parse(c64(kod))}catch(e){return-1}
+  if(!Array.isArray(v)||v[0]!==1||!Array.isArray(v[1]))return-1;
+  const r=dailyRecs(),b=dayNo(today()),tam=x=>Number.isInteger(x)&&x>=0;let n=0;
+  for(const x of v[1]){if(!Array.isArray(x)||!x.every(tam)||x[0]<1||x[0]>b||x[1]>9999||x[2]>7||r[gunAdi(x[0])])continue;
+    const h=x[0]===b&&v[2]&&Array.isArray(v[2].hist)?v[2].hist.slice(0,7).map(h=>({ok:!!h?.ok,k:TIERS.some(t=>t.k===h?.k)?h.k:'t',s:!!h?.s,pts:Math.min(200,+h?.pts||0),g:Number.isInteger(h?.g)?h.g:-1,ad:String(h?.ad||'').slice(0,60),id:String(h?.id||'')})):[];
+    r[gunAdi(x[0])]={score:x[1],goals:x[2],hist:h};n++}
+  LS.set('doksan-daily',r);if(!LS.get('doksan-nick','')&&typeof v[3]==='string'){LS.set('doksan-nick',v[3].slice(0,16));$('nick').value=v[3].slice(0,16)}
+  return n;
+}
+function koruyucu(){
+  const k=$('ekleKart'),goster=OZELLIK.yedek&&!ANA_EKRAN&&'ontouchstart' in window;k.classList.toggle('hide',!goster);
+  if(!goster||k.innerHTML)return;
+  k.innerHTML='<summary>Oyunu ana ekrana ekle, serin kaybolmasın</summary><div>'+(IOS
+    ?'<p>Safari, bir hafta girmediğin sitenin kayıtlarını silebilir. Ana ekrandaki oyunda serin kalır.</p><ol><li>“Serimi kopyala”ya bas.</li><li>Safari’de Paylaş’a, sonra “Ana Ekrana Ekle”ye bas.</li><li>Oyunu ana ekrandan aç. “Arkadaşlarla oyna”ya gir, en altta “Bağlantı yapıştır”a bas ve yapıştır.</li></ol><button type="button" class="kd" id="seriKopya">Serimi kopyala</button>'
+    :'<p>Tarayıcının menüsünden “Ana ekrana ekle”yi seç. Serin orada da devam eder.</p>')+'</div>';
+  const d=$('seriKopya');if(d)d.onclick=async()=>{try{await navigator.clipboard.writeText(adres()+'#s='+seriKodu());toast('Serin kopyalandı')}catch(e){toast('Kopyalanamadı, tekrar dene')}};
+}
+function seriAc(kod){const n=seriYukle(kod);toast(n<0?'Bu bağlantı okunamadı':n?`Serin geldi: ${streak()} gün`:'Bu günler zaten kayıtlı');anaCiz()}
+// Bağlantıyla açılış (#s= seri, #m= meydan okuma). Ana ekrandaki oyun bağlantıyla açılamaz, mesaj oraya yapıştırılır.
+function baglanti(t){const m=/#([ms])=([\w.-]+)/.exec(t);if(!m||m[1]==='m'&&!OZELLIK.meydan||m[1]==='s'&&!OZELLIK.yedek)return false;if(m[1]==='m')meydanAc(m[2]);else seriAc(m[2]);return true}
+function adresOku(){if(V||!baglanti(location.hash))return;if(location.hash.startsWith('#s='))history.replaceState(null,'',location.pathname+location.search)}
+addEventListener('hashchange',adresOku);
+$('yapistir').classList.toggle('hide',!ANA_EKRAN||!(OZELLIK.meydan||OZELLIK.yedek));
+$('yapBtn').onclick=()=>{$('yapForm').classList.toggle('hide');$('yapIn').focus()};
+$('yapForm').onsubmit=e=>{e.preventDefault();if(baglanti($('yapIn').value)){$('yapIn').value='';$('yapForm').classList.add('hide')}else toast('Burada oyunun bağlantısı yok')};
 Sahne.kur({BANK,normT,canon,ses:()=>!muted});Sahne.degisti=()=>{merdiven();if($('sEnter').classList.contains('ac'))renderEnter()};
-merdiven();urlCode?odaCiz():anaCiz();
+merdiven();urlCode?odaCiz():anaCiz();adresOku();
 }
 </script>
 <script>if('serviceWorker' in navigator&&(location.protocol==='https:'||location.hostname==='localhost'))navigator.serviceWorker.register('sw.js').catch(()=>{})</script>
