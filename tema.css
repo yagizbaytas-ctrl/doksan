@@ -30,8 +30,8 @@ form .dug{width:auto;padding:0 22px;min-height:58px}
 .mer canvas{width:100%;display:block;outline:2px solid var(--kag);outline-offset:-2px}
 .uc{display:flex;justify-content:space-between;font-weight:800;font-size:17px;margin-top:6px}.uc b{background:rgba(20,14,18,.62);color:#fff;padding:2px 8px;border-radius:3px}
 #son1{padding-left:0;padding-right:0;padding-bottom:0}#son1 .ust2{padding:0 20px}
-#sev{font-size:19px;font-weight:800}
-#ad{font:900 clamp(46px,14.5vw,64px)/.86 var(--B);margin-top:3px;text-wrap:balance}
+#sev,#gSev{font-size:19px;font-weight:800}
+#ad,#gAd{font:900 clamp(46px,14.5vw,64px)/.86 var(--B);margin-top:3px;text-wrap:balance}
 .pu{display:flex;align-items:center;gap:14px;margin-top:4px}.pu b{font:900 clamp(92px,30vw,128px)/.82 var(--B);font-variant-numeric:tabular-nums}
 .pu span{font-size:17px;line-height:1.22;font-weight:700;max-width:11.5em}
 .kart{background:var(--kag);color:#241708;padding:14px 20px calc(18px + env(safe-area-inset-bottom))}

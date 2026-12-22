@@ -374,7 +374,7 @@ function prompt0(t){toast(t.split('\n')[0])}
 function renderEnter(){
   const recs=dailyRecs(),r=recs[today()],s=streak(),var_=Object.keys(recs).length;
   $('tarih').textContent=gunYaz();$('btnDaily').innerHTML=r?`Bugünkü sonucun<small>${r.score} puan. Yeni maç gece yarısı.</small>`:'Günün maçı<small>7 soru, herkese aynı</small>';$('dailyDoneRow').classList.toggle('hide',!r);
-  $('btnAlbum').textContent=`Gol albümü ${Sahne.albumSay()}/${Sahne.GN}`;$('streakLine').textContent=s?`Serin: ${s} gün`:var_?'Seri bitti, bugün yenisi başlasın':'';
+  $('btnAlbum').textContent=`Gol albümü ${Sahne.albumSay()}/${Sahne.GN}`;$('streakLine').textContent=s?`Seri: ${s} gün`:var_?'Seri bitti, bugün yenisi başlasın':'';
   $('haf').hidden=!var_;if(var_){const g0=(new Date().getDay()+6)%7,w=(Sahne.en()-50)/7;
     $('haf').replaceChildren(...['Pt','Sa','Ça','Pe','Cu','Ct','Pz'].map((x,i)=>{const d=document.createElement('div'),t=new Date();t.setHours(12,0,0,0);t.setDate(t.getDate()+i-g0);const y=recs[`${t.getFullYear()}-${pad(t.getMonth()+1)}-${pad(t.getDate())}`];if(i===g0)d.className='bu';const e=y&&(enIyi({hist:y.hist||[]})||{ok:true});d.append(e?resim(e,w,innerHeight<=700?.8:1.12):document.createElement('i'),x);return d}))}
   const h=LS.get('doksan-host',null),ok=!!(h&&h.H&&Date.now()-h.saved<3*3600e3);
