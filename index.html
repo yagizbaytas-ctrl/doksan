@@ -116,6 +116,8 @@ td,th{border-bottom:2px dashed rgba(255,251,232,.15)}th{font-size:15px}
 tr.me td{color:var(--acc)}
 .ans{border-top:2px dashed rgba(255,251,232,.15)}
 details{font-size:17px;line-height:1.5}
+#rBtns{position:sticky;bottom:0;z-index:2;background:var(--card);padding:8px 0 calc(12px + env(safe-area-inset-bottom))}
+#rBtns:not(:has(button:not(.hide))){padding:0}
 </style>
 </head>
 <body>
@@ -191,7 +193,7 @@ details{font-size:17px;line-height:1.5}
   <div id="rRows"></div>
   <h3 style="margin:18px 0 6px;font-size:20px" id="boardTitle">Sıralama</h3>
   <table id="boardTbl"><thead><tr><th>#</th><th>Oyuncu</th><th class="n">Gol</th><th class="n">Puan</th></tr></thead><tbody id="board"></tbody></table>
-  <div class="row"><button id="btnNext" class="cta hide">SONRAKİ SORU</button><button id="btnAgain" class="cta hide">TEKRAR OYNA</button><button id="btnShare" class="ghost hide">Sonucu paylaş</button><button id="btnHome" class="ghost hide">Ana ekran</button></div>
+  <div class="row" id="rBtns"><button id="btnNext" class="cta hide">SONRAKİ SORU</button><button id="btnAgain" class="cta hide">TEKRAR OYNA</button><button id="btnShare" class="ghost hide">Sonucu paylaş</button><button id="btnHome" class="ghost hide">Ana ekran</button></div>
   <p class="muted" id="rHint"></p>
 </section>
 
@@ -471,7 +473,9 @@ function golAnim(k,ad,renk){
   golAnim.raf=requestAnimationFrame(ciz);
 }
 function toast(t){const e=$('toast');e.textContent=t;e.style.opacity=1;clearTimeout(toast.h);toast.h=setTimeout(()=>e.style.opacity=0,2600)}
-function show(id){for(const s of['sEnter','sLobby','sQ','sR'])$(s).classList.toggle('hide',s!==id);$('foot').classList.toggle('hide',id!=='sEnter');window.scrollTo(0,0)}
+let sonEkran='';
+function show(id){for(const s of['sEnter','sLobby','sQ','sR'])$(s).classList.toggle('hide',s!==id);$('foot').classList.toggle('hide',id!=='sEnter');
+  const k=[id,V?.phase,V?.qi].join();if(k!==sonEkran){sonEkran=k;window.scrollTo(0,0)}}
 
 // ================= KİMLİK / GÜNLÜK =================
 let PID=LS.get('doksan-pid',null);if(!PID){PID='p'+Math.random().toString(36).slice(2,10);LS.set('doksan-pid',PID)}
@@ -503,7 +507,7 @@ function renderEnter(){
 $('legend').innerHTML=TIERS.map((t,j)=>`<div><i style="background:${t.c}"></i><div style="margin-top:4px">${t.name.replace('!','')}</div><div class="muted" style="font-size:inherit">${t.min||1}${j<4?'–'+(TIERS[j+1].min-1):'–100'}</div></div>`).join('');
 
 // ================= OYUN DURUMU =================
-let peer=null,isHost=false,code='',V=null,localDeadline=0,tick=null,myLocal=null,pending=null,qShownAt=0,lastTickSec=-1,hist=[],hostConn=null,leaving=false;
+let cevapAcik=true,peer=null,isHost=false,code='',V=null,localDeadline=0,tick=null,myLocal=null,pending=null,qShownAt=0,lastTickSec=-1,hist=[],hostConn=null,leaving=false;
 let H=null,conns={},peerToPid={},revealTimer=null,qTimer=null,hb=null,lastSeen={};
 
 // ---------- HOST ----------
@@ -514,7 +518,15 @@ function addPlayer(pid,name){const p=H.players[pid];if(p){p.online=true;p.name=c
 function ranking(){return Object.entries(H.players).sort((a,b)=>b[1].score-a[1].score||b[1].goals-a[1].goals||a[1].ms-b[1].ms).map(([k])=>k)}
 function viewFor(){
   const players=Object.entries(H.players).map(([id,p])=>({id,name:p.name,score:p.score,goals:p.goals,ms:p.ms,online:p.online,answered:!!H.ans[id],delta:p.delta||0,su:p.superUsed}));
-  return{mode:H.mode,phase:H.phase,code,qi:H.qi,total:H.list.length,pid:H.list[H.qi]||null,remaining:Math.max(0,H.deadline-Date.now()),dur:H.set.dur*1000,set:H.set,players,rows:H.phase!=='q'?H.rows:null,host:H.hostPid};
+  return{mode:H.mode,phase:H.phase,code,qi:H.qi,total:H.list.length,pid:H.list[H.qi]||null,remaining:Math.max(0,H.deadline-Date.now()),dur:H.set.dur*1000,set:H.set,players,rows:H.phase!=='q'?H.rows:null,host:H.hostPid,
+    // sorunun kendisi: misafirin sayfası eski sürümse listesi farklıdır, cevap sıra numaraları ancak bu listeyle tutar
+    soru:H.mode==='room'&&H.list[H.qi]?BY[H.list[H.qi]]:undefined};
+}
+// Odadaki herkes kurucunun soru listesini kullanır (sürümler farklı olsa da aynı cevaplar görünür)
+function soruyuAl(q){
+  if(isHost||!q||typeof q.id!=='string'||typeof q.q!=='string'||!Array.isArray(q.a)||!q.a.every(a=>typeof a==='string'))return;
+  const b=BY[q.id];if(b&&b.q===q.q&&b.a.length===q.a.length&&b.a.every((a,i)=>a===q.a[i])&&String(b.r)===String(q.r))return;
+  BY[q.id]=q;delete KC[q.id];
 }
 let saveT=0;
 function persist(){if(H.mode!=='room'||H.phase==='end')return;const now=Date.now();if(now-saveT<400)return;saveT=now;LS.set('doksan-host',{code,saved:now,H})}
@@ -647,6 +659,8 @@ function lockEnter(b){$('btnCreate').disabled=$('btnJoin').disabled=$('btnResume
 
 // ================= ÇİZİM =================
 function onState(v){
+  soruyuAl(v.soru);
+  if(v.pid&&!BY[v.pid]){toast('Oda sahibinin oyunu eski sürüm. Sayfayı yenileyip odayı yeniden kursun.');return}
   const prev=V;V=v;
   if(v.phase==='q'&&(!prev||prev.phase!=='q'||prev.qi!==v.qi)){
     localDeadline=Date.now()+v.remaining;qShownAt=performance.now()-(v.dur-v.remaining);myLocal=null;pending=null;lastTickSec=-1;
@@ -706,8 +720,9 @@ function render(){
     $('rEndSub').textContent=solo?`${m?.goals||0} gol · Seri: ${streak()} gün`:`${rank}. sıradasın · ${m?.goals||0} gol`}
   $('rRows').innerHTML=end?'':(V.rows||[]).filter(r=>!solo||r.id===PID).map(r=>{
     const tag=r.ok?tagHTML(r.tier,`${r.tier.name} +${r.base*(r.s?2:1)}${r.s?' ×2':''}`)+(r.uniq?`<span class="bonus">TEK SEN +${UNIQ}</span>`:'')+` <span class="muted">${nadir(r.n)}</span>`:`<span class="tag x">PAS</span>`;
-    return`<div class="ans"><span><b>${esc(r.name)}</b>: ${esc(r.ok?canon(q.a[r.i]):'—')}</span><span>${tag}</span></div>`}).join('')
-    +(end?'':`<details><summary>Tüm geçerli cevaplar (az bilinene doğru)</summary>${q.a.map((x,i)=>`${esc(canon(x))} <span style="color:${scoreOf(q,i).tier.c}">●</span>`).join(' · ')}</details>`);
+    return`<div class="ans"><span><b>${esc(r.name)}</b>: ${esc(r.ok?canon(q.a[r.i]||'?'):'—')}</span><span>${tag}</span></div>`}).join('')
+    +(end?'':`<details${cevapAcik?' open':''}><summary>Tüm geçerli cevaplar (az bilinene doğru)</summary>${q.a.map((x,i)=>`${esc(canon(x))} <span style="color:${scoreOf(q,i).tier.c}">●</span>`).join(' · ')}</details>`);
+  const liste=$('rRows').querySelector('details');if(liste)liste.ontoggle=()=>{cevapAcik=liste.open};
   $('boardTitle').classList.toggle('hide',solo);$('boardTbl').classList.toggle('hide',solo);
   $('board').innerHTML=boardHTML();
   $('btnNext').classList.toggle('hide',!isHost||end);$('btnNext').textContent=V.qi>=V.total-1?'MAÇ SONUCU':'SONRAKİ SORU';
