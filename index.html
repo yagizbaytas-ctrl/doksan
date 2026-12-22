@@ -223,15 +223,125 @@ function osa(a,b){const n=a.length,m=b.length;if(!n)return m;if(!m)return n;cons
   for(let i=1;i<=n;i++)for(let j=1;j<=m;j++){const c=a[i-1]===b[j-1]?0:1;let v=Math.min(d[i-1][j]+1,d[i][j-1]+1,d[i-1][j-1]+c);if(i>1&&j>1&&a[i-1]===b[j-2]&&a[i-2]===b[j-1])v=Math.min(v,d[i-2][j-2]+1);d[i][j]=v}return d[n][m]}
 const tolOf=len=>len>=9?2:len>=5?1:0;
 const KC={};
+// Aynı kulüp/oyuncunun farklı yazılışları: cevabın asıl adı gruptaysa gruptakilerin hepsi her soruda geçerli
+const ESAD=`marsilya|marseille|olympique marseille|olympique de marseille|marsilia|om
+lyon|liyon|lion|olympique lyon|olympique lyonnais|ol
+nice|nis|ogc nice
+nantes|nant
+lille|lil|losc
+strasbourg|strazburg|rc strasbourg
+bordeaux|bordo|girondins bordeaux
+monaco|monako|as monaco
+saint etienne|st etienne|sent etyen
+psg|paris saint germain|paris sg|paris
+napoli|naples
+venezia|venedik|venice
+genoa|cenova|cenoa
+fiorentina|floransa|viola
+torino|turin
+milan|ac milan|a c milan
+inter|internazionale|inter milan|inter milano
+roma|as roma|rome
+juventus|juve|yuventus
+hellas verona|verona
+sevilla|sevilya|seville
+barcelona|barselona|barca|barsa|fc barcelona
+atletico madrid|atletico|atleti|atletiko madrid|atletiko
+athletic bilbao|bilbao|athletic|athletic club|atletik bilbao
+deportivo la coruna|deportivo|depor|la coruna|la koruna
+valencia|valensiya|valensia
+villarreal|villareal|viyareal
+bayern munih|bayern munchen|bayern munich|bayern|fc bayern
+1860 munih|1860 munchen|1860 munich|tsv 1860
+koln|1 fc koln|fc koln|cologne
+schalke 04|schalke|salke|salke 04
+borussia dortmund|dortmund|bvb
+borussia monchengladbach|monchengladbach|gladbach|bmg
+wolfsburg|volfsburg|vfl wolfsburg
+werder bremen|bremen|werder
+stuttgart|vfb stuttgart|stutgart
+leipzig|rb leipzig|layipzig
+bayer leverkusen|leverkusen
+eintracht frankfurt|frankfurt
+hamburg|hamburger|hamburger sv|hsv
+hertha berlin|hertha|hertha bsc
+chelsea|celsi
+tottenham|tottenham hotspur|spurs
+west ham|west ham united
+newcastle united|newcastle|nufc
+manchester united|man united|man utd|manchester utd|man u|manu|united
+manchester city|man city|manchester siti
+wolverhampton|wolves|wolverhampton wanderers
+brighton|brighton hove albion|brighton and hove albion
+nottingham forest|nottingham|forest
+queens park rangers|qpr
+sporting|sporting lizbon|sporting cp|sporting lisbon|sporting lisbona
+benfica|sl benfica
+porto|fc porto
+club brugge|brugge|bruges|bruj|club bruj
+anderlecht|anderleht
+psv|psv eindhoven|eindhoven
+az|az alkmaar|alkmaar
+kizilyildiz|crvena zvezda|red star|red star belgrad|red star belgrade
+dinamo kiev|dynamo kiev|dynamo kyiv
+sahtar donetsk|shakhtar donetsk|shakhtar|sahtar
+spartak moskova|spartak moscow|spartak
+steaua bukres|steaua|steaua bucuresti|steaua bucharest|fcsb
+olympiakos|olympiacos|olimpiyakos
+panathinaikos|panatinaikos|pao
+kopenhag|copenhagen|kobenhavn|fc kopenhag|fc copenhagen
+basel|fc basel|fc basel 1893|bazel
+red bull salzburg|salzburg|rb salzburg
+zenit|zenit st petersburg|zenit petersburg
+galatasaray|gs|cimbom|gala
+fenerbahce|fb|fener
+besiktas|bjk
+trabzonspor|ts|trabzon
+basaksehir|istanbul basaksehir|medipol basaksehir
+goztepe|goz goz
+la galaxy|los angeles galaxy|galaxy
+cristiano ronaldo|cr7
+zlatan ibrahimovic|ibra|zlatan
+kevin de bruyne|kdb
+trent alexander arnold|taa
+javier hernandez|chicharito
+vinicius junior|vinicius jr|vini jr|vini|vinicius
+neymar|neymar jr|neymar junior
+son heung min|heung min son|sonny
+pierre emerick aubameyang|auba
+n golo kante|ngolo kante|kante
+robert lewandowski|lewa
+bastian schweinsteiger|schweini|sivaynstayger
+andriy shevchenko|sevcenko|sheva
+david beckham|bekam
+thierry henry|titi`.split('\n').map(l=>l.split('|'));
+const EKSOZ=new Set('van von der den de di da do dos del della el al ter ten le la st mac mc the '.split(' '));
+// tek başına hangi kulüp olduğu belli olmayan sözcükler ("inter" → Inter Miami sayılmasın)
+const BELIRSIZ=new Set('inter real united city town county athletic atletico sporting racing club albion rovers wanderers red bull'.split(' '));
+let ESM=null;
+function esadlar(c){
+  if(!ESM){ESM=new Map();const koy=(k,x)=>{(ESM.get(k)||ESM.set(k,new Set()).get(k)).add(x)};
+    for(const p of BANK)for(const a of p.a){const v=a.split('|'),c=normT(v[0]);
+      // tek adlı cevapta soyadlı yazılışı başka soruya taşıma: "Alex" her soruda Alex de Souza değil
+      for(const x of v.slice(1)){const t=normT(x).split(' ');if(!(t.length>1&&t.includes(c)))koy(norm(c),x)}}
+    for(const g of ESAD)for(const k of g)for(const x of g)koy(norm(k),x)}
+  return ESM.get(norm(c))||[];
+}
 function keysOf(p){
   if(KC[p.id])return KC[p.id];
-  const cnt={};p.a.forEach((a,i)=>new Set(normT(canon(a)).split(' ')).forEach(t=>{if(t.length>=3)(cnt[t]=cnt[t]||new Set()).add(i)}));
-  const keys=[];
-  p.a.forEach((a,i)=>{
-    a.split('|').forEach(x=>{const n=norm(x);if(n)keys.push({k:n,i});const ts=normT(x).split(' ');if(ts.length>1)keys.push({k:[...ts].sort().join(''),i})});
-    normT(canon(a)).split(' ').forEach(t=>{if(t.length>=4&&cnt[t].size===1)keys.push({k:t,i})});
-  });
-  const amb=new Map();for(const[t,s]of Object.entries(cnt))if(s.size>1)amb.set(t,[...s]);
+  const keys=[],own=new Map(),parca=new Map();
+  const ekle=(k,i)=>{keys.push({k,i});if(!own.has(k))own.set(k,new Set());own.get(k).add(i)};
+  p.a.forEach((a,i)=>a.split('|').forEach(x=>{const n=norm(x);if(n)ekle(n,i);const ts=normT(x).split(' ');if(ts.length>1)ekle([...ts].sort().join(''),i)}));
+  // başka sorulardaki / ortak listedeki yazılışlar: bu sorudaki başka bir cevabın adıysa ekleme
+  p.a.forEach((a,i)=>{for(const x of esadlar(canon(a))){const n=norm(x);if(n&&!own.has(n))keys.push({k:n,i})}});
+  // adın parçaları: tek sözcük ("ake", "ba") ve ardışık sözcükler ("de jong", "van dijk")
+  p.a.forEach((a,i)=>{const ts=normT(canon(a)).split(' '),L=ts.length;
+    for(let x=0;x<L;x++)for(let y=x+1;y<=L;y++){
+      const w=ts.slice(x,y);if(w.every(t=>EKSOZ.has(t)))continue;
+      const k=w.join('');if(k.length<3&&!(k.length===2&&y===L&&!/\d/.test(k)))continue;
+      if(!parca.has(k))parca.set(k,{s:new Set(),tek:w.length===1});parca.get(k).s.add(i)}});
+  const amb=new Map();
+  for(const[k,{s,tek}]of parca){if(s.size>1)amb.set(k,[...s]);else if(!(tek&&BELIRSIZ.has(k)))keys.push({k,i:[...s][0]})}
   return KC[p.id]={keys,amb};
 }
 let GLOBAL=null;
@@ -240,7 +350,15 @@ function globalKeys(){if(GLOBAL)return GLOBAL;const m=new Map();for(const p of B
 let GTOK=null;
 function globalToks(){if(GTOK)return GTOK;const m=new Map();for(const p of BANK)for(const a of p.a)for(const t of normT(canon(a)).split(' '))if(t.length>=4&&!m.has(t))m.set(t,canon(a));return GTOK=m}
 // sonuç: {i} | {multi:[...]} | {i:-1, known:'İsim'}
+const FAZLA=new Set('fc cf sc sk fk afc ac as jk'.split(' '));
 function resolve(p,raw){
+  const r=resolve1(p,raw);if(r.multi||r.i>=0)return r;
+  // "N. Aké", "Fulham FC": baş harfi ve kulüp ekini atıp yeniden dene
+  const ts=normT(raw).split(' '),kisa=ts.filter(t=>t.length>1&&!FAZLA.has(t));
+  if(kisa.length&&kisa.length<ts.length){const r2=resolve1(p,kisa.join(' '));if(r2.multi||r2.i>=0)return r2}
+  return r;
+}
+function resolve1(p,raw){
   const s=norm(raw),st=normT(raw).split(' ').sort().join('');if(!s)return{i:-1};
   const{keys,amb}=keysOf(p);
   const exact=new Set(keys.filter(x=>x.k===s||x.k===st).map(x=>x.i));
