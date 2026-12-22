@@ -9,11 +9,11 @@ Futbol bilgi oyunu. Soruya bir isim yaz; ne kadar az kişinin aklına gelirse go
 
 Her doğru cevapta o seviyeye uyan bir efsane gol oynar (`sahne.js`, 54 gol). Goller rastgele çekilir, soru ya da cevap bir takımla ilgiliyse o takımın golü öne geçer. Görünüm `tema.css` içinde. Yeni gol eklerken `TKG` tablosuna takımını da yaz.
 
-Soru bankası (1000 soru) `index.html` içinde. Soru üretme araçları `tools/`, elle yazılmış ve üretilmiş sorular `sorular/` klasöründe.
+Soru bankası (1025 soru) `index.html` içinde. Soru üretme araçları `tools/`, elle yazılmış ve üretilmiş sorular `sorular/` klasöründe.
 
 İlk maçtan önceki deneme sorusu (`ilkDakika`), seriyi koruyan yedek oyuncu (`yedek`) ve meydan okuma (`meydan`) `index.html` içindeki `OZELLIK` satırında tek tek kapatılabilir.
 
-Bir şey değiştirdikten sonra: `node tools/bank/test/test.mjs` (araçlar), `node tools/bank/test/eslesme.mjs` (yazım toleransı), `node tools/bank/test/gunluk.mjs` (günlük sorular tekrarlanmasın) `node tools/bank/test/ozellik.mjs` (seri ve meydan okuma bağlantısı) ve `node tools/bank/test/puan.mjs` (her soruda en az 5 cevap, 5 kademenin hepsi ve 100 puanlık cevap var).
+Bir şey değiştirdikten sonra: `node tools/bank/test/test.mjs` (araçlar), `node tools/bank/test/eslesme.mjs` (yazım toleransı), `node tools/bank/test/gunluk.mjs` (günlük sorular tekrarlanmasın), `node tools/bank/test/ozellik.mjs` (seri ve meydan okuma bağlantısı) ve `node tools/bank/test/puan.mjs` (her soruda en az 5 cevap, 5 kademenin hepsi ve 100 puanlık cevap var).
 
 ## Turnuva sorularının kaynakları
 
