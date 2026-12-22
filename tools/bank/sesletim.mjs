@@ -13,6 +13,16 @@ const SES = {
   'Joachim Löw': 'löv', 'Michy Batshuayi': 'batşuayi|batsuayi', 'Mauro Icardi': 'ikardi', 'Victor Osimhen': 'osimen', 'Wesley Sneijder': 'snayder|şnayder',
   'Ricardo Quaresma': 'kuaresma', 'Milan Škriniar': 'şkriniar', 'Martin Škrtel': 'şkırtel|skirtel', 'Gheorghe Hagi': 'haci|haçi',
   'Zinedine Zidane': 'zidan', 'Thierry Henry': 'henri', 'Johan Cruyff': 'kruyf|cruyf', 'Mircea Lucescu': 'luçesku', 'Jupp Derwall': 'derval',
+  // Dünya Kupası / Euro yıldızları
+  'Antoine Griezmann': 'grizman|griezman', 'Olivier Giroud': 'jiru|jirud', 'Didier Deschamps': 'deşam|deşamp', 'Marcel Desailly': 'desayi', 'David Trezeguet': 'trezege',
+  'Patrick Vieira': 'viera', 'Lilian Thuram': 'turam', 'Fabien Barthez': 'bartez', 'Youri Djorkaeff': 'corkaef|jorkaef', 'Robert Pirès': 'pires', 'Aurélien Tchouaméni': 'çuameni', 'Kylian Mbappé': 'embape|mbape',
+  'Iker Casillas': 'kasiyas|kasiyyas', 'Gerard Piqué': 'pike', 'Sergio Busquets': 'buskets', 'Xavi': 'çavi|şavi', 'Dani Carvajal': 'karvahal|karvayal', 'Marc Cucurella': 'kukureya|kukurella', 'Mikel Oyarzabal': 'oyarsabal',
+  'Giorgio Chiellini': 'kiellini|kiyellini', 'Federico Chiesa': 'kieza|kiyeza', 'Gianluigi Donnarumma': 'donaruma', 'Roberto Baggio': 'bacio|bacco',
+  'Oliver Kahn': 'kan', 'Jürgen Klinsmann': 'klinsman', 'Michael Ballack': 'balak', 'Lothar Matthäus': 'mateus|matheus', 'Franz Beckenbauer': 'bekenbauer', 'Bastian Schweinsteiger': 'şvaynştayger|şvaynstayger', 'Peter Schmeichel': 'şmaykel|şmeykel',
+  'Alan Shearer': 'şirer|şiirer', 'Wayne Rooney': 'runi|ruuni', 'Paul Scholes': 'skols', 'Steven Gerrard': 'cerrard|cerard', 'David Beckham': 'bekam|bekham', 'Jude Bellingham': 'belingam|belingham',
+  'Patrik Schick': 'şik|şikk', 'Xherdan Shaqiri': 'şakiri', 'Hristo Stoichkov': 'stoyçkov|stoiçkov', 'Wojciech Szczęsny': 'şezni|şçesni|çezni|sezni', 'Georginio Wijnaldum': 'vaynaldum|vijnaldum', 'Andriy Shevchenko': 'şevçenko',
+  'Gonzalo Higuaín': 'iguain|igvain|higuayin', 'Garrincha': 'garinça', 'Cafu': 'kafu', 'Thibaut Courtois': 'kurtua|kortua', 'Kevin De Bruyne': 'de bruyn|de brüyne', 'Thiago Silva': 'tiyago silva|tiago silva', 'Denis Cheryshev': 'çerişev',
+  'Yassine Bounou': 'bono|bunu', 'Carlos Queiroz': 'keyroz|kueyroz', 'Phillip Cocu': 'koku', 'Erling Haaland': 'haland|halant', 'Michael Owen': 'ovın|oven', 'Raheem Sterling': 'störling', 'Sérgio Conceição': 'konseysao|konseisao',
 };
 const file = path.resolve(import.meta.dirname, '../../index.html');
 const src = fs.readFileSync(file, 'utf8'), bank = bankaOku(src);

@@ -1,0 +1,246 @@
+# Dünya Kupası + Euro: ülke, şehir ve teknik direktör soruları. Listeler açık maç sonuçları veri setinden doğrulandı.
+
+## eu-ev | Avrupa Şampiyonası maçlarına ev sahipliği yapmış bir ülke | 1960–2024 · Euro 2020'nin 11 ülkesi dahil
+Almanya|germany|bati almanya = 10
+Fransa|france = 14
+İngiltere|england = 20
+İtalya|italy = 24
+Portekiz|portugal = 26
+Hollanda|netherlands|holland = 32
+Belçika|belgium = 36
+Avusturya|austria = 40
+İsviçre|switzerland = 42
+Polonya|poland = 44
+Ukrayna|ukraine = 44
+Azerbaycan|azerbaijan = 46
+İspanya|spain = 48
+İsveç|sweden = 56
+Rusya|russia = 62
+Macaristan|hungary = 64
+Danimarka|denmark = 66
+İskoçya|scotland = 70
+Romanya|romania = 72
+Yugoslavya|yugoslavia = 78
+
+## eu-sehir | Avrupa Şampiyonası finali oynanmış bir şehir | 1960–2024
+Berlin = 12
+Londra|london = 14
+Paris|saint denis|st denis = 18
+Lizbon|lisbon|lisboa = 30
+Viyana|vienna|wien = 34
+Kiev|kyiv = 38
+Roma|rome = 44
+Münih|munich|munchen = 54
+Rotterdam = 56
+Madrid = 60
+Brüksel|brussels|bruksel = 74
+Göteborg|gothenburg|goteborg = 76
+Belgrad|belgrade = 82
+
+## eu-ilk4 | Avrupa Şampiyonası'nda ilk dörde girmiş bir ülke | 1960–2024
+İspanya|spain = 10
+Almanya|germany|bati almanya = 12
+Türkiye|turkey = 14
+İtalya|italy = 16
+Fransa|france = 18
+Portekiz|portugal = 20
+İngiltere|england = 24
+Hollanda|netherlands|holland = 28
+Yunanistan|greece = 34
+Danimarka|denmark = 40
+Galler|wales = 52
+Çekya|cek cumhuriyeti|czechia|czech republic|cek = 56
+Rusya|russia = 58
+Belçika|belgium = 62
+İsveç|sweden = 64
+Çekoslovakya|czechoslovakia = 70
+Yugoslavya|yugoslavia = 76
+Sovyetler Birliği|sscb|sovyetler|ussr|soviet union = 76
+Macaristan|hungary = 80
+
+## eu-tek | Avrupa Şampiyonası'na yalnızca bir kez katılmış bir ülke | 2024 dahil · Sırbistan'a Yugoslavya dönemi de sayılır, listede yok
+Gürcistan|georgia = 16
+İzlanda|iceland = 18
+Kuzey Makedonya|makedonya|north macedonia|macedonia = 34
+Finlandiya|finland = 38
+Kuzey İrlanda|northern ireland = 48
+Norveç|norway = 52
+Letonya|latvia = 78
+
+## eu-hic | Avrupa Şampiyonası'na hiç katılamamış bir UEFA ülkesi | 2024 dahil
+Azerbaycan|azerbaijan = 22
+Bosna-Hersek|bosna|bosnia = 26
+Lüksemburg|luxembourg = 30
+İsrail|israel = 32
+Karadağ|montenegro = 36
+San Marino = 38
+Ermenistan|armenia = 40
+Kosova|kosovo = 42
+Kıbrıs|cyprus|guney kibris = 44
+Malta = 46
+Kazakistan|kazakhstan = 48
+Estonya|estonia = 50
+Litvanya|lithuania = 54
+Andorra = 56
+Moldova = 60
+Belarus|beyaz rusya = 60
+Faroe Adaları|faroe = 64
+Lihtenştayn|liechtenstein = 66
+Cebelitarık|gibraltar = 70
+
+## eu-rakip | Türkiye'nin Avrupa Şampiyonası'nda karşılaştığı bir ülke | 1996–2024 · elemeler hariç
+Portekiz|portugal = 10
+Hırvatistan|croatia = 18
+Çekya|cek cumhuriyeti|czechia|czech republic|cek = 18
+Almanya|germany = 20
+Hollanda|netherlands|holland = 26
+İsviçre|switzerland = 26
+Avusturya|austria = 28
+İtalya|italy = 28
+Gürcistan|georgia = 30
+İspanya|spain = 40
+Galler|wales = 50
+Belçika|belgium = 56
+İsveç|sweden = 64
+Danimarka|denmark = 72
+
+## dk-rakip | Türkiye'nin Dünya Kupası'nda karşılaştığı bir ülke | 1954, 2002 ve 2026 · elemeler hariç
+Brezilya|brazil = 10
+Güney Kore|south korea|kore = 14
+ABD|amerika|usa|amerika birlesik devletleri = 20
+Japonya|japan = 26
+Senegal = 28
+Avustralya|australia = 32
+Paraguay = 32
+Kosta Rika|costa rica = 44
+Çin|china = 46
+Almanya|germany|bati almanya = 64
+
+## dk-ilk4 | Dünya Kupası'nda ilk dörde girmiş bir ülke | 1930–2026
+Brezilya|brazil = 10
+Arjantin|argentina = 10
+Almanya|germany|bati almanya = 12
+Fransa|france = 14
+Türkiye|turkey = 16
+İtalya|italy = 18
+İspanya|spain = 18
+Hırvatistan|croatia = 24
+İngiltere|england = 26
+Hollanda|netherlands|holland = 28
+Fas|morocco = 28
+Portekiz|portugal = 34
+Uruguay = 36
+Belçika|belgium = 36
+Güney Kore|south korea|kore = 40
+Polonya|poland = 62
+İsveç|sweden = 64
+Macaristan|hungary = 68
+Bulgaristan|bulgaria = 70
+Yugoslavya|yugoslavia = 78
+Çekoslovakya|czechoslovakia = 78
+Sovyetler Birliği|sscb|sovyetler|ussr|soviet union|rusya = 78
+Avusturya|austria = 80
+Şili|chile = 84
+ABD|amerika|usa|amerika birlesik devletleri = 90
+
+## dk-3luk | Dünya Kupası'nda üçüncü olmuş bir ülke | 1930–2026
+Türkiye|turkey = 10
+Hırvatistan|croatia = 20
+Almanya|germany|bati almanya = 26
+Belçika|belgium = 34
+İngiltere|england = 36
+Hollanda|netherlands|holland = 40
+İtalya|italy = 52
+Portekiz|portugal = 56
+Brezilya|brazil = 58
+İsveç|sweden = 60
+Fransa|france = 62
+Polonya|poland = 62
+Avusturya|austria = 82
+Şili|chile = 84
+ABD|amerika|usa|amerika birlesik devletleri = 92
+
+## dk26ceyrek | 2026 Dünya Kupası'nda çeyrek final oynamış bir ülke |
+İspanya|spain = 10
+Arjantin|argentina = 14
+Fransa|france = 18
+İngiltere|england = 24
+Fas|morocco = 36
+Norveç|norway = 40
+Belçika|belgium = 48
+İsviçre|switzerland = 62
+
+## dk-seripen | Dünya Kupası'nda seri penaltılarla maç kazanmış bir ülke | 1982–2026
+Arjantin|argentina = 10
+Hırvatistan|croatia = 20
+Almanya|germany|bati almanya = 20
+Brezilya|brazil = 26
+Fransa|france = 30
+İtalya|italy = 32
+Fas|morocco = 34
+Portekiz|portugal = 42
+Hollanda|netherlands|holland = 44
+İngiltere|england = 48
+İspanya|spain = 50
+Rusya|russia = 54
+Uruguay = 56
+Güney Kore|south korea|kore = 58
+Belçika|belgium = 66
+Paraguay = 68
+İsviçre|switzerland = 70
+Kosta Rika|costa rica = 72
+Ukrayna|ukraine = 74
+İsveç|sweden = 76
+Mısır|egypt = 78
+İrlanda|irlanda cumhuriyeti|ireland = 82
+Bulgaristan|bulgaria = 84
+
+## dk-afrceyrek | Dünya Kupası'nda çeyrek final oynamış bir Afrika ülkesi | 2026'ya kadar
+Fas|morocco = 10
+Senegal = 28
+Gana|ghana = 32
+Kamerun|cameroon = 36
+
+## dk2030 | 2030 Dünya Kupası'nda maç oynanacak bir ülke | Kupanın 100. yılı · 3 kıta
+İspanya|spain = 14
+Portekiz|portugal = 20
+Fas|morocco = 22
+Uruguay = 40
+Arjantin|argentina = 44
+Paraguay = 62
+
+## dk-ballon | Ballon d'Or kazanmış ama Dünya Kupası'nda hiç oynamamış bir futbolcu | 2026'ya kadar
+George Weah|weah|vea = 24
+George Best|best = 36
+Alfredo Di Stéfano|di stefano|distefano = 52
+
+## dk-hoca2 | Dünya Kupası'nda en az 2 farklı ülkeyi çalıştırmış bir teknik direktör | 1930–2022
+Guus Hiddink|hiddink = 12
+Fabio Capello|capello|kapello = 26
+Luiz Felipe Scolari|scolari|felipao = 28
+Jürgen Klinsmann|klinsmann = 32
+Dick Advocaat|advocaat|advokat = 34
+Fernando Santos = 36
+Sven-Göran Eriksson|eriksson = 42
+Marcelo Bielsa|bielsa = 44
+Carlos Queiroz|queiroz = 46
+Roy Hodgson|hodgson = 48
+Hervé Renard|renard = 50
+Jorge Sampaoli|sampaoli = 52
+Bert van Marwijk|van marwijk = 52
+Carlos Alberto Parreira|parreira = 54
+Bora Milutinović|milutinovic = 56
+Leo Beenhakker|beenhakker = 58
+Paulo Bento|bento = 62
+Gerardo Martino|martino|tata martino = 62
+José Pékerman|pekerman = 64
+Cesare Maldini = 66
+Roger Lemerre|lemerre = 68
+Lars Lagerbäck|lagerback = 72
+Philippe Troussier|troussier = 78
+Henri Michel = 78
+Hernán Darío Gómez|bolillo gomez = 82
+Reinaldo Rueda|rueda = 86
+Luis Fernando Suárez = 88
+Blagoje Vidinić|vidinic = 94
+Rudolf Vytlačil|vytlacil = 95
