@@ -1,10 +1,12 @@
-# Doksan
+# Röveşata
 
-Futbol bilgi yarışması. Soruya en az bilinen doğru cevabı ver: Burun Dibi'nden Doksan'a.
+Futbol bilgi oyunu. Soruya bir isim yaz; ne kadar az kişinin aklına gelirse gol o kadar güzel olur: Boş kale, Plase, Kafa, Vole, Röveşata. (Eski adı Doksan; kayıtlı seriler silinmesin diye tarayıcıdaki `doksan-` kayıt adları değişmedi.)
 
 - **Oyna:** GitHub Pages adresini telefonda aç, "Ana Ekrana Ekle" de; uygulama gibi açılır.
 - **Günlük mod:** her gün herkese aynı 7 soru. Sorulan soru yaklaşık 4 ay geri gelmez.
 - **Arkadaşlarla canlı:** oda kur, kodu paylaş. Bağlantı oyuncular arasında doğrudan (PeerJS); oda sahibinin ekranı açık kalmalı.
+
+Her doğru cevapta o seviyeye uyan bir efsane gol oynar (`sahne.js`, 54 gol). Goller rastgele çekilir, soru ya da cevap bir takımla ilgiliyse o takımın golü öne geçer. Görünüm `tema.css` içinde. Yeni gol eklerken `TKG` tablosuna takımını da yaz.
 
 Soru bankası (1000 soru) `index.html` içinde. Soru üretme araçları `tools/`, elle yazılmış ve üretilmiş sorular `sorular/` klasöründe.
 

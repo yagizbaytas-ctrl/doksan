@@ -74,7 +74,7 @@ form .dug{width:auto;padding:0 22px;min-height:58px}
 .ek>*{flex-shrink:0}.bos{flex:1 0 8px}
 .ses{min-width:80px}.sol{text-align:left}
 #net{position:fixed;z-index:6;left:50%;top:calc(10px + env(safe-area-inset-top));transform:translateX(-50%);background:#241708;color:#fff;padding:6px 14px;border-radius:4px;font-weight:700;font-size:16px;max-width:88vw;text-align:center}
-#toast{position:fixed;z-index:9;left:50%;bottom:calc(20px + env(safe-area-inset-bottom));transform:translateX(-50%);background:#241708;color:#fff;padding:11px 16px;border-radius:5px;font-weight:700;opacity:0;transition:opacity .25s;pointer-events:none;max-width:90vw;width:max-content}
+#toast{position:fixed;z-index:9;left:50%;bottom:calc(88px + env(safe-area-inset-bottom));transform:translateX(-50%);background:#241708;color:#fff;padding:11px 16px;border-radius:5px;font-weight:700;opacity:0;transition:opacity .25s;pointer-events:none;max-width:90vw;width:max-content}
 #overlay{position:fixed;inset:0;z-index:8;background:rgba(20,14,18,.72);display:flex;align-items:center;justify-content:center;padding:24px}
 #overlay>div{background:var(--kag);color:#241708;border-radius:6px;padding:20px;width:100%;max-width:360px}#overlay p{margin:8px 0 16px}
 .not{font-size:16px;font-weight:700;margin-top:6px}
