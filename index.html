@@ -503,7 +503,20 @@ const pad=n=>String(n).padStart(2,'0');
 const today=()=>{const d=new Date();return`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`};
 const dayNo=ds=>{const[y,m,d]=ds.split('-').map(Number);return Math.round((Date.UTC(y,m-1,d)-Date.UTC(2026,11,18))/864e5)+1};
 function hash(s){let h=2166136261;for(const c of s){h^=c.charCodeAt(0);h=Math.imul(h,16777619)}return h>>>0}
-function dailySet(ds){return BANK.filter(p=>!isNiche(p.id)&&!(p.t>ds)).map(p=>[hash(ds+'#'+p.id),p.id]).sort((a,b)=>a[0]-b[0]).slice(0,7).map(x=>x[1])}
+// Günlük 7 soru herkeste aynı. 23 Aralık 2026'dan (6. gün) beri sorulan soru havuz neredeyse bitmeden (~4 ay) geri gelmez:
+// geçmiş günler her telefonda baştan hesaplanır, bir yere kaydedilmez. İlk 5 gün eski kuralla.
+const gunAdi=g=>new Date(Date.UTC(2026,11,17+g)).toISOString().slice(0,10),GUNLUK={};
+const karma=(h,g)=>{let x=h^Math.imul(g,0x9E3779B1);x=Math.imul(x^x>>>16,0x85EBCA6B);x=Math.imul(x^x>>>13,0xC2B2AE35);return(x^x>>>16)>>>0};
+const eskiSet=ds=>BANK.filter(p=>!isNiche(p.id)&&!(p.t>ds)).map(p=>[hash(ds+'#'+p.id),p.id]).sort((a,b)=>a[0]-b[0]).slice(0,7).map(x=>x[1]);
+function dailySet(ds){
+  if(GUNLUK[ds])return GUNLUK[ds];const son=dayNo(ds);if(son<6)return GUNLUK[ds]=eskiSet(ds);
+  const havuz=BANK.filter(p=>!isNiche(p.id)).map(p=>({id:p.id,h:hash(p.id),t:p.t?dayNo(p.t):0,g:-9999})),ID=new Map(havuz.map(q=>[q.id,q]));let sec=[];
+  for(let g=1;g<6;g++)for(const id of eskiSet(gunAdi(g)))ID.get(id).g=g;
+  for(let g=6;g<=son;g++){let n=0;for(const q of havuz)if(q.t<=g)n++;const bekle=Math.floor(n/7)-10;sec=[];
+    for(const q of havuz){if(q.t>g||g-q.g<=bekle)continue;const x=karma(q.h,g);if(sec.length<7||x<sec[6][0]){sec.push([x,q]);sec.sort((a,b)=>a[0]-b[0]);if(sec.length>7)sec.pop()}}
+    for(const x of sec)x[1].g=g}
+  return GUNLUK[ds]=sec.map(x=>x[1].id);
+}
 function dailyRecs(){return LS.get('doksan-daily',{})}
 function streak(){const r=dailyRecs();let s=0;const d=new Date();if(!r[today()])d.setDate(d.getDate()-1);for(;;){const k=`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;if(r[k]){s++;d.setDate(d.getDate()-1)}else break}return s}
 function shareText(kind,info){

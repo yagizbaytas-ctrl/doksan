@@ -3,12 +3,12 @@
 Futbol bilgi yarışması. Soruya en az bilinen doğru cevabı ver: Burun Dibi'nden Doksan'a.
 
 - **Oyna:** GitHub Pages adresini telefonda aç, "Ana Ekrana Ekle" de; uygulama gibi açılır.
-- **Günlük mod:** her gün herkese aynı 7 soru.
+- **Günlük mod:** her gün herkese aynı 7 soru. Sorulan soru yaklaşık 4 ay geri gelmez.
 - **Arkadaşlarla canlı:** oda kur, kodu paylaş. Bağlantı oyuncular arasında doğrudan (PeerJS); oda sahibinin ekranı açık kalmalı.
 
 Soru bankası (1000 soru) `index.html` içinde. Soru üretme araçları `tools/`, elle yazılmış ve üretilmiş sorular `sorular/` klasöründe.
 
-Bir şey değiştirdikten sonra: `node tools/bank/test/test.mjs` (araçlar) ve `node tools/bank/test/eslesme.mjs` (yazım toleransı).
+Bir şey değiştirdikten sonra: `node tools/bank/test/test.mjs` (araçlar) , `node tools/bank/test/eslesme.mjs` (yazım toleransı) ve `node tools/bank/test/gunluk.mjs` (günlük sorular tekrarlanmasın).
 
 ## Turnuva sorularının kaynakları
 

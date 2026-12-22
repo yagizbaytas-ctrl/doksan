@@ -73,4 +73,4 @@ En hızlı yol: cevapları en bilinenden en az bilinene doğru yaz, puanı araç
 - Başlık: `id | soru | not | ilk cevabın puanı`. Satırlar virgülle ayrılır; `|` takma ad, `=80` elle puan.
 - Takma adlar bankadaki aynı addan tamamlanır. Aynı adlı başka biriyse başına `!` koy: `!Viola|La Viola`.
 - `node sirali.mjs ../../sorular/sirali-1.txt --baslangic=YYYY-AA-GG` → `node birlestir.mjs out/elle-sirali-1.json` → `node sesletim.mjs`
-- `--baslangic` yayın gününün ertesi olmalı; yoksa o günkü günlük soruları oyuncuya göre değişir.
+- `--baslangic` yayın gününün ertesi olmalı; yoksa o günkü günlük soruları oyuncuya göre değişir. Günlük sorular geçmiş günlerden hesaplandığı için bankadan soru silmek sonraki günlerin sorularını da biraz değiştirir.
