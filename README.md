@@ -4,13 +4,16 @@ Futbol bilgi oyunu. Soruya bir isim yaz; ne kadar az kişinin aklına gelirse go
 
 - **Oyna:** GitHub Pages adresini telefonda aç, "Ana Ekrana Ekle" de; uygulama gibi açılır.
 - **Günlük mod:** her gün herkese aynı 7 soru. Sorulan soru yaklaşık 4 ay geri gelmez.
+- **Meydan okuma:** maç bitince arkadaşına bağlantı gönder; aynı 7 soruyu oynar, her sorudan sonra senin cevabını görür. Sonuç bağlantının içinde taşınır, sunucu yoktur.
 - **Arkadaşlarla canlı:** oda kur, kodu paylaş. Bağlantı oyuncular arasında doğrudan (PeerJS); oda sahibinin ekranı açık kalmalı.
 
 Her doğru cevapta o seviyeye uyan bir efsane gol oynar (`sahne.js`, 54 gol). Goller rastgele çekilir, soru ya da cevap bir takımla ilgiliyse o takımın golü öne geçer. Görünüm `tema.css` içinde. Yeni gol eklerken `TKG` tablosuna takımını da yaz.
 
 Soru bankası (1000 soru) `index.html` içinde. Soru üretme araçları `tools/`, elle yazılmış ve üretilmiş sorular `sorular/` klasöründe.
 
-Bir şey değiştirdikten sonra: `node tools/bank/test/test.mjs` (araçlar), `node tools/bank/test/eslesme.mjs` (yazım toleransı), `node tools/bank/test/gunluk.mjs` (günlük sorular tekrarlanmasın) ve `node tools/bank/test/puan.mjs` (her soruda en az 5 cevap, 5 kademenin hepsi ve 100 puanlık cevap var).
+İlk maçtan önceki deneme sorusu (`ilkDakika`), seriyi koruyan yedek oyuncu (`yedek`) ve meydan okuma (`meydan`) `index.html` içindeki `OZELLIK` satırında tek tek kapatılabilir.
+
+Bir şey değiştirdikten sonra: `node tools/bank/test/test.mjs` (araçlar), `node tools/bank/test/eslesme.mjs` (yazım toleransı), `node tools/bank/test/gunluk.mjs` (günlük sorular tekrarlanmasın) `node tools/bank/test/ozellik.mjs` (seri ve meydan okuma bağlantısı) ve `node tools/bank/test/puan.mjs` (her soruda en az 5 cevap, 5 kademenin hepsi ve 100 puanlık cevap var).
 
 ## Turnuva sorularının kaynakları
 
