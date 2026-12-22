@@ -48,6 +48,12 @@ listenin uzunluğundan bağımsız. Oyun bunu gösterirken soru içinde açar: e
 verir, en bilinenin puanı aynı kalır. Boş kalan kademeye en yakın cevap çekilir, sıra bozulmaz; o yüzden her sorunun
 en az 5 cevabı olmalı (`index.html` → `puanlar`).
 
+**Bankadaki 1000 sorunun puanı artık elle gözden geçirilmiş tablodan gelir** (Aralık 2026): `tools/bakim/puan-tablo.txt`
+her cevabın o soru bağlamında Türkiye'deki bilinirliğini, `tools/bakim/puan-bilinirlik.txt` futbolcuların genel bilinirliğini
+tutar. Bankaya cevap ekleyen ya da silen her işten sonra `node tools/bakim/puanlar.mjs` çalıştırılır; tabloda olmayan cevabı
+bilinirlikten puanlar, tabloda olmayan soruya dokunmaz. Bir puanı değiştirmek için tablodaki sayı düzeltilip betik yeniden
+çalıştırılır. Yukarıdaki formül yalnızca yeni üretilen soruların ilk puanıdır.
+
 Normal soru: en az 15 cevap ve puanı 50'nin altında en az 5 cevap. Gerisi Niş.
 
 ## Bilinen sınırlar (insan kontrolü gerekir)
