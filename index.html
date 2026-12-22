@@ -30,6 +30,14 @@
   <div class="alt2"><button class="kd" id="btnOda">Arkadaşlarla oyna</button><button class="kd" id="btnAlbum"></button></div>
 </section>
 
+<!-- DENEME SORUSU: ilk maçtan önce, puansız -->
+<section class="ek" id="sD"><div class="ust"><span>Deneme sorusu, puan sayılmaz</span></div><h2 id="dSoru"></h2>
+  <form id="dForm" autocomplete="off"><input id="dAns" placeholder="Bir isim yaz" aria-labelledby="dSoru" spellcheck="false" autocorrect="off" autocapitalize="words" enterkeyhint="go"><button class="dug" type="submit">Vur</button></form>
+  <p class="uy" id="dUy" role="status"></p><div class="bos"></div>
+  <button class="pas" id="dGec" type="button">Denemeyi geç</button>
+  <div class="pan hide" id="dSon"><ol class="lis" id="dLis"></ol><p id="dYazi"></p><p class="notk" style="margin:8px 0 14px">Maçta 7 soru var, her birine 25 saniye. Yanlış yazarsan süre bitene kadar yeniden dene.</p><button class="dug" id="dBasla" type="button">Maça çık</button></div>
+</section>
+
 <!-- ARKADAŞLARLA: ODA KUR / KATIL -->
 <section class="ek" id="sOda"><div class="ust"><button class="ses sol eve" type="button">Geri</button><button class="ses" type="button">Ses açık</button></div>
   <p class="bas2">Arkadaşlarla oyna</p><p class="kur">Herkes aynı soruya aynı anda cevap verir. Bir ismi tek sen yazarsan 10 puan fazladan alırsın.</p><div class="bos"></div>
@@ -372,7 +380,7 @@ function dailySet(ds){
   return GUNLUK[ds]=sec.map(x=>x[1].id);
 }
 // Tek tek kapatılabilen özellikler: false olan, oyunu o özellik hiç eklenmemiş gibi bırakır.
-const OZELLIK={yedek:true,};
+const OZELLIK={ilkDakika:true,yedek:true,};
 function dailyRecs(){return LS.get('doksan-daily',{})}
 // Seri: arka arkaya oynanan günler. Yedek oyuncu, 7 günde en çok bir kaçan günü kapatır; o gün sayıya eklenmez, seri bozulmaz.
 // Ayrı bir kayıt tutmaz, her seferinde oynanan günlerden hesaplanır.
@@ -736,7 +744,7 @@ function commit(i,s){if(myLocal)return;pending=null;$('choices').classList.add('
 function kick(pid){if(!isHost||!H.players[pid])return;H.banned.push(pid);const c=conns[pid];if(c){try{c.send({type:'kicked'})}catch(e){}setTimeout(()=>{try{c.close()}catch(e){}},300)}delete conns[pid];delete H.players[pid];broadcast()}
 
 // ================= OLAYLAR =================
-$('btnDaily').onclick=()=>{const r=dailyRecs()[today()];r?gunCiz(r):startDaily()};
+$('btnDaily').onclick=()=>{const r=dailyRecs()[today()];r?gunCiz(r):denemeden(startDaily)};
 $('btnOda').onclick=odaCiz;$('btnAlbum').onclick=albumCiz;
 for(const b of document.querySelectorAll('.eve'))b.onclick=resetToEnter;
 // maçın ortasında çıkış: yanlışlıkla olmasın diye ikinci dokunuş ister
@@ -809,6 +817,25 @@ addEventListener('hashchange',adresOku);
 $('yapistir').classList.toggle('hide',!ANA_EKRAN||!(OZELLIK.meydan||OZELLIK.yedek));
 $('yapBtn').onclick=()=>{$('yapForm').classList.toggle('hide');$('yapIn').focus()};
 $('yapForm').onsubmit=e=>{e.preventDefault();if(baglanti($('yapIn').value)){$('yapIn').value='';$('yapForm').classList.add('hide')}else toast('Burada oyunun bağlantısı yok')};
+// ================= İLK DAKİKA =================
+// Hiç maç oynamamış kişi önce puansız bir soru dener; kural, kendi cevabının puanıyla anlatılır. Günün hakkı harcanmaz.
+let denemeSonra=null;
+const denemeSorusu=()=>['wc','uefa'].filter(id=>BY[id]&&!dailySet(today()).includes(id)).map(id=>BY[id])[0];
+function denemeden(sonra){
+  const q=denemeSorusu();if(!OZELLIK.ilkDakika||!q||LS.get('doksan-deneme',0)||Object.keys(dailyRecs()).length)return sonra();
+  denemeSonra=sonra;$('dSoru').textContent=q.q;$('dAns').value='';$('dUy').textContent='';$('dForm').classList.remove('hide');$('dGec').classList.remove('hide');$('dSon').classList.add('hide');
+  Sahne.soru(0);show('sD');$('dAns').focus({preventScroll:true});
+}
+$('dBasla').onclick=$('dGec').onclick=()=>{LS.set('doksan-deneme',1);const f=denemeSonra;denemeSonra=null;if(f)f()};
+$('dForm').onsubmit=e=>{e.preventDefault();const q=denemeSorusu(),t=$('dAns').value.trim();if(!t||!q)return;
+  const r=resolve(q,t);if(!(r.i>=0)){$('dUy').textContent=r.multi?'Birden çok cevaba uyuyor, tam adını yaz':`${r.known||t} bu soruya uymuyor`;SFX.wrong();$('dAns').select();return}
+  const x=scoreOf(q,r.i),P=q.a.map((a,i)=>({a:canon(a),...scoreOf(q,i)})).sort((a,b)=>b.pts-a.pts),en=P[0],az=P[P.length-1],ad=canon(q.a[r.i]),nadirdi=x.pts===en.pts,o=nadirdi?az:en;
+  const sat=(a,y,kim)=>`<li><b>${esc(a)}</b><em>${y.pts}</em><small>${kim}. ${y.tier.name}</small></li>`;
+  $('dAns').blur();$('dUy').textContent='';show('');
+  Sahne.oyna(Sahne.sec(sevNo(x.tier.k),q,r.i).k,()=>{
+    $('dLis').innerHTML=sat(ad,x,'Senin cevabın')+sat(o.a,o,nadirdi?'En bilinen cevap':'En nadir cevap');
+    $('dYazi').innerHTML=nadirdi?`<b>En nadir cevabı buldun.</b> Çoğu kişi ${esc(az.a)} yazardı.`:`İkisi de doğru. ${esc(en.a)} daha az kişinin aklına gelir, o yüzden daha çok puan verir.`;
+    $('dForm').classList.add('hide');$('dGec').classList.add('hide');$('dSon').classList.remove('hide');show('sD');$('dBasla').focus({preventScroll:true})})};
 Sahne.kur({BANK,normT,canon,ses:()=>!muted});Sahne.degisti=()=>{merdiven();if($('sEnter').classList.contains('ac'))renderEnter()};
 merdiven();urlCode?odaCiz():anaCiz();adresOku();
 }
