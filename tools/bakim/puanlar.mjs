@@ -1,4 +1,4 @@
-// Puan düzeltmesi (Aralık 2026): 1000 sorunun bütün cevaplarının puanını Türkiye'deki futbolseverin bilinirliğine göre yazar.
+// Puan düzeltmesi (Aralık 2026): bütün soruların cevap puanlarını Türkiye'deki futbolseverin bilinirliğine göre yazar.
 //   node tools/bakim/puanlar.mjs [--yaz]      (iki kez çalıştırmak zararsız)
 // Banka başka bir dalda değişince (cevap eklenince, silinince) yeniden çalıştırılır; en son çalışan betik bu olmalı.
 //   puan-tablo.txt       soru kimliği → cevap=puan (soru bağlamında gözden geçirilmiş değerler)
