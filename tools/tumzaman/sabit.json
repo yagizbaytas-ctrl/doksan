@@ -1,0 +1,368 @@
+{
+"kisi": {
+"Fritz Walter": "Q62162",
+"Juanito": "Q464652",
+"Tommy Smith": "Q1179411",
+"Rogério": "Q322694",
+"Francesco Totti": "5958",
+"Lionel Messi": "28003",
+"Sergio Agüero": "26399",
+"Carlos Ruiz": "",
+"Donato": "",
+"Felo": "",
+"Manolo Sánchez": ""
+},
+"cik": {
+"*": [
+"Efraín Juárez",
+"Guido Moda"
+],
+"ta-28003-131": [
+"Dani Olmo",
+"Oriol Romeu",
+"Alejandro Balde",
+"Rodri",
+"Fernando Navarro",
+"Renato Ibarra",
+"Javier Balboa",
+"Jesús Olmo",
+"Júnior Izaguirre",
+"Patricio Toranzo"
+],
+"ta-8198-418": [
+"Ruud van Nistelrooy",
+"Joselu",
+"Antonio Adán",
+"Christoph Metzelder",
+"César Sánchez",
+"Gonzalo Bergessio",
+"Ilombe Mboyo",
+"Carlos Orejuela"
+],
+"ta-5023-506": [
+"Iago Falque"
+],
+"ta-5958-12": [
+"Cote",
+"Daniel Unal"
+],
+"ta-25557-418": [
+"Joselu",
+"Antonio Adán",
+"César Sánchez",
+"Javier Portillo",
+"Gonzalo Bergessio",
+"Borja Fernández",
+"Christian Giménez",
+"Ilombe Mboyo",
+"Carlos Orejuela"
+],
+"ta-58358-27": [
+"Michael Rensing",
+"Breno",
+"Christian Lell",
+"Soroush Rafiei"
+],
+"ta-26399-281": [
+"Emmanuel Adebayor",
+"Wayne Bridge",
+"Roque Santa Cruz",
+"Nedum Onuoha",
+"Michael Johnson"
+],
+"ta-58088-141": [
+"Arda Turan"
+],
+"ta-4188-114": [
+"Yusuf Şimşek",
+"Pascal Nouma"
+],
+"tm-hoca-36": [
+"Ayhan Tumani"
+],
+"tm-hoca-114": [
+"Edin Terzić"
+],
+"dg-paris": [
+"Philippe Troussier"
+],
+"dg-madrid": [
+"Rafael Benítez"
+],
+"dg-izmir": [
+"Ersun Yanal"
+],
+"dg-istanbul": [
+"Hasan Salihamidžić"
+],
+"lu-GB1-nor": [
+"Marianne Pettersen"
+],
+"lu-ES1-mar": [
+"Moha El Yaagoubi"
+],
+"dm-bra": [
+"João Pedro",
+"Robson Ponte"
+],
+"tm-ku-114-ger": [
+"Jermaine Jones"
+],
+"tm-ku-36-ger": [
+"Roman Neustädter"
+],
+"eu-ku-368-fra": [
+"Geoffrey Kondogbia"
+],
+"lu-TR1-arg": [
+"Rogelio Funes Mori"
+],
+"dm-bel": [
+"Steed Malbranque"
+],
+"dg-rosario": [
+"Diego Godín"
+]
+},
+"ad": {
+"Q6051398": "Şeref Bey"
+},
+"puan": {
+"tm-hoca-36": {
+"Zico": 26,
+"Christoph Daum": 28,
+"Mustafa Denizli": 34,
+"Luis Aragonés": 36,
+"Joachim Löw": 37,
+"Carlos Alberto Parreira": 41,
+"Guus Hiddink": 43,
+"Oğuz Çetin": 60,
+"Rıdvan Dilmen": 56,
+"Zdeněk Zeman": 62,
+"Werner Lorant": 58,
+"Didi": 63,
+"Holger Osieck": 66,
+"Otto Barić": 70,
+"Jozef Vengloš": 73,
+"Sebastião Lazaroni": 75,
+"Todor Veselinović": 74,
+"Tomislav Ivić": 80,
+"Branko Stanković": 80,
+"Friedel Rausch": 82,
+"Kálmán Mészöly": 85
+},
+"tm-hoca-114": {
+"Mircea Lucescu": 18,
+"Christoph Daum": 27,
+"Vicente Del Bosque": 31,
+"Mustafa Denizli": 30,
+"Gordon Milne": 35,
+"Bernd Schuster": 37,
+"Jean Tigana": 37,
+"Ertuğrul Sağlam": 41,
+"John Toshack": 43,
+"Tayfur Havutçu": 46,
+"Carlos Carvalhal": 49,
+"Nevio Scala": 54,
+"Hans-Peter Briegel": 60,
+"Karl-Heinz Feldkamp": 63,
+"Rasim Kara": 62,
+"Branko Stanković": 76,
+"Miloš Milutinović": 80,
+"Giuseppe Meazza": 88,
+"Ljubiša Spajić": 88,
+"Đorđe Milić": 84,
+"Vincenzo Italiano": 24
+},
+"tm-hoca-449": {
+"Samet Aybaba": 49,
+"Özkan Sümer": 50,
+"Ahmet Suat Özyazıcı": 52,
+"Yılmaz Vural": 56,
+"Ziya Doğan": 58,
+"Giray Bulak": 66,
+"Hugo Broos": 67,
+"Sebastião Lazaroni": 72,
+"Georges Leekens": 75,
+"Jürgen Sundermann": 78,
+"Urbain Braems": 80
+},
+"dm-eng": {
+"Vinnie Jones": 35,
+"Kevin Kilbane": 60,
+"Mick McCarthy": 55,
+"Tony Cascarino": 62,
+"John Aldridge": 55,
+"Andy Townsend": 61,
+"Jason McAteer": 62,
+"Clinton Morrison": 73,
+"Nigel Quashie": 82,
+"Stuart McCall": 71,
+"Robbie Earle": 79,
+"Deon Burton": 81,
+"Chris Hughton": 67
+},
+"dm-ger": {
+"İlhan Mansız": 38
+},
+"dm-fra": {
+"Nadir Belhadj": 60
+},
+"dm-bra": {
+"Donato": 76
+},
+"eu-kral-ES1": {
+"Manolo Sánchez": 84,
+"Ronaldo Nazário": 24,
+"Samuel Eto'o": 28,
+"Alfredo Di Stéfano": 42,
+"Ferenc Puskás": 46,
+"Hugo Sánchez": 50
+},
+"dg-istanbul": {
+"Lefter Küçükandonyadis": 34,
+"Can Bartu": 42
+},
+"dg-izmir": {
+"Metin Oktay": 25
+},
+"tm-hoca-141": {
+"Gheorghe Hagi": 20,
+"Mircea Lucescu": 22,
+"Frank Rijkaard": 28,
+"Eric Gerets": 30,
+"Jupp Derwall": 31,
+"Mustafa Denizli": 34,
+"Karl-Heinz Feldkamp": 40,
+"Graeme Souness": 40,
+"Bülent Korkmaz": 44,
+"Michael Skibbe": 48,
+"Gündüz Kılıç": 62,
+"Reiner Hollmann": 64,
+"Sigfried Held": 66,
+"Cevat Güler": 66,
+"Coşkun Özarı": 70,
+"Turgay Şeren": 72,
+"Reinhard Saftig": 74,
+"Özkan Sümer": 74,
+"Tomislav Ivić": 76,
+"Müfit Erkasap": 78,
+"Bülent Ünder": 78,
+"Ali Sami Yen": 80,
+"Brian Birch": 80,
+"Tomislav Kaloperović": 82,
+"Malcolm Allison": 84,
+"Don Howe": 86,
+"Nihat Bekdik": 88,
+"Orhan Atik": 88,
+"Syd Puddefoot": 90,
+"László Székely": 90,
+"Billy Hunter": 92,
+"Jack Mansell": 92,
+"Leandro Remondini": 95,
+"Péter Szabó": 95,
+"Horace Armitage": 96
+},
+"eu-kral-GB1": {
+"Alan Shearer": 24,
+"Thierry Henry": 22,
+"Ruud van Nistelrooy": 37,
+"Michael Owen": 38,
+"Andy Cole": 48,
+"Nicolas Anelka": 38,
+"Didier Drogba": 25,
+"Cristiano Ronaldo": 13,
+"Robin van Persie": 28,
+"Carlos Tévez": 36,
+"Dwight Yorke": 56,
+"Teddy Sheringham": 62,
+"Dimitar Berbatov": 42,
+"Jimmy Floyd Hasselbaink": 62,
+"Kevin Phillips": 72,
+"Chris Sutton": 84,
+"Dion Dublin": 90
+},
+"eu-20-GB1": {
+"Alan Shearer": 24,
+"Thierry Henry": 22,
+"Ruud van Nistelrooy": 37,
+"Andy Cole": 48,
+"Didier Drogba": 25,
+"Cristiano Ronaldo": 13,
+"Robin van Persie": 28,
+"Carlos Tévez": 36,
+"Dwight Yorke": 56,
+"Teddy Sheringham": 62,
+"Dimitar Berbatov": 42,
+"Jimmy Floyd Hasselbaink": 62,
+"Kevin Phillips": 72,
+"Chris Sutton": 84,
+"Wayne Rooney": 24,
+"Fernando Torres": 32,
+"Frank Lampard": 36,
+"Emmanuel Adebayor": 46,
+"Robbie Fowler": 58,
+"Les Ferdinand": 70,
+"Ian Wright": 60
+},
+"tr-rma": {
+"Cristiano Ronaldo": 12,
+"Zinédine Zidane": 18,
+"Kaká": 24,
+"Ronaldo Nazário": 26,
+"David Beckham": 26,
+"Luís Figo": 28,
+"Karim Benzema": 30,
+"Arjen Robben": 44,
+"Nicolas Anelka": 58
+},
+"tr-bar": {
+"Zlatan İbrahimović": 26,
+"David Villa": 36,
+"Dani Alves": 38,
+"Javier Saviola": 54
+},
+"tr-che": {
+"Fernando Torres": 26
+},
+"tr-liv": {
+"Andy Carroll": 48
+},
+"tr-juv": {
+"Gianluigi Buffon": 24,
+"Pavel Nedvěd": 44,
+"Lilian Thuram": 46
+},
+"tr-bay": {
+"Manuel Neuer": 26,
+"Franck Ribéry": 36,
+"Mario Gómez": 38
+},
+"tr-atm": {
+"Radamel Falcao": 24
+},
+"tr-kaleci": {
+"Gianluigi Buffon": 18,
+"Manuel Neuer": 22,
+"David de Gea": 26,
+"Francesco Toldo": 72
+},
+"fbd-satis": {
+"Nicolas Anelka": 34,
+"Emmanuel Emenike": 42,
+"Jay-Jay Okocha": 48,
+"Mamadou Niang": 56,
+"André Santos": 62,
+"Viorel Moldovan": 84
+}
+},
+"isim": {
+"Agustín Sauto Arana": "Bata|Agustín Sauto Arana",
+"Edmundo Suárez": "Mundo|Edmundo Suárez",
+"Fetı Okuroğlu": "Feti Okuroğlu",
+"Murat Yildirim": "Murat Yıldırım",
+"Anthar Yahia": "Antar Yahia|Anthar Yahia",
+"Moha": "Moha El Yaagoubi|Moha",
+"Gökçek Vederson": "Wederson|Gökçek Vederson|Vederson"
+}
+}
