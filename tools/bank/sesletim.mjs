@@ -8,6 +8,8 @@ import { bankaOku, bankaYaz } from './lib/banka.mjs';
 import { norm } from './lib/tr.mjs';
 
 const SES = {
+  '4-1-2-1-2': '4-4-2 baklava|4-4-2 elmas|elmas', 'Kick Off': 'Kick Off 3', 'Mikel John Obi': 'obi mikel|john obi mikel', 'Fredrik Ljungberg': 'yungberg|lyungberg|lyunberg',
+  '5 Ocak': 'Adana 5 Ocak', 'Bundesliga': '1. Bundesliga', 'FIFA': 'FC 24|FC 25|FC 26|FC 27|EA FC 24|EA FC 25|EA FC 26|EA FC 27',
   'Edin Džeko': 'çeko', 'Zico': 'ziko', 'Harald Schumacher': 'şumaher', 'José Mourinho': 'murinyo|morinyo', 'Pierre van Hooijdonk': 'hoydonk|van hoydonk',
   'Sebastian Szymański': 'şimanski|simanski', 'Mattéo Guendouzi': 'genduzi|guenduzi', 'Elvir Baljić': 'baliç|baliş', 'Mateja Kežman': 'kejman', 'Dirk Kuyt': 'kayt|köyt',
   'Joachim Löw': 'löv', 'Michy Batshuayi': 'batşuayi|batsuayi', 'Mauro Icardi': 'ikardi', 'Victor Osimhen': 'osimen', 'Wesley Sneijder': 'snayder|şnayder',

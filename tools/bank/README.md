@@ -58,3 +58,19 @@ Normal soru: en az 15 cevap ve puanı 50'nin altında en az 5 cevap. Gerisi Niş
 ## Sesletim takma adları
 
 Yeni soru ekledikten sonra `node sesletim.mjs` çalıştırın: "çeko", "ziko", "şumaher" gibi okunduğu gibi yazılan adları bankadaki bütün sorulara takma ad olarak ekler (tekrar çalıştırmak zararsızdır).
+
+Oyundaki eşleştirme kodunu değiştirdiysen `node test/eslesme.mjs` ile dene: "4-4-2", "the gunners", "anfield stadı", "serie b" gibi örnekler gerçek bankayla kontrol edilir.
+
+## Elle yazılan sıralı sorular
+
+En hızlı yol: cevapları en bilinenden en az bilinene doğru yaz, puanı araç versin.
+
+```
+## dizilis | Bir saha dizilişi | 4-4-2 gibi, rakamla yaz | 10
+4-4-2, 4-3-3, 4-2-3-1, 4-3-2-1|Yılbaşı ağacı, 4-6-0=80
+```
+
+- Başlık: `id | soru | not | ilk cevabın puanı`. Satırlar virgülle ayrılır; `|` takma ad, `=80` elle puan.
+- Takma adlar bankadaki aynı addan tamamlanır. Aynı adlı başka biriyse başına `!` koy: `!Viola|La Viola`.
+- `node sirali.mjs ../../sorular/sirali-1.txt --baslangic=YYYY-AA-GG` → `node birlestir.mjs out/elle-sirali-1.json` → `node sesletim.mjs`
+- `--baslangic` yayın gününün ertesi olmalı; yoksa o günkü günlük soruları oyuncuya göre değişir.

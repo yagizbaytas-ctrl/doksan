@@ -25,6 +25,13 @@ for f in glob.glob(D+'wd/k*.csv'):
         f_=lambda s:int(float(s)) if re.match(r'-?[\d.]+$',s or '') else None
         WK[c][q]=(f_(x['mac']),f_(x['bas']),f_(x['son']))
 TMQ={v['tm']:q for q,v in WD.items() if v['tm']}
+# Wikidata'daki hatalı kulüp kayıtları (kulüp -> kişi): altyapı, hocalık, savaş yılı konukluğu, aynı adlı kulüp ya da uydurma
+GELMEDI={5:{'Q1152083','Q945330','Q3763494','Q3874477'},11:{'Q259719','Q6208755','Q6256071','Q4491989'},12:{'Q4358530','Q1540229','Q218915'},15:{'Q432154','Q579539','Q871056','Q5389647'},
+16:{'Q290870','Q297271','Q2259413'},27:{'Q290870','Q2259413','Q2228613','Q10490646'},29:{'Q6116644','Q963888','Q1773447','Q4285113','Q8215072','Q780475','Q16008222'},31:{'Q531550','Q1173381'},36:{'Q556161'},
+46:{'Q2015814','Q67981','Q1386002','Q2719879'},131:{'Q290870','Q2311356','Q7457907','Q3811816','Q76866','Q654903','Q5478192','Q887406','Q4456420','Q2001939','Q16235674','Q315702','Q346708'},
+148:{'Q10379931'},281:{'Q4798830','Q2899668','Q2834732','Q10490646'},398:{'Q1112761'},418:{'Q744110','Q10490646','Q315702','Q27833','Q216557','Q1079859','Q581738','Q969146','Q5042453','Q2617208','Q2454125','Q3180453','Q5041702'},
+430:{'Q2537282'},506:{'Q520026','Q3956226','Q734414','Q10361143'},583:{'Q579539','Q685385'},762:{'Q1173381'},985:{'Q3179894','Q583712','Q16008222'},6195:{'Q3874477'}}
+GELEN={141:[720286,711999],36:[1113451],114:[718303]}   # Wikidata'da olmayan 2026 yazı transferleri (Batrakov, Ugochukwu, Oppong, Poku)
 def anahtar(q):return WD[q]['tm'] or q
 def kadro(c,es=5):
     """kulüpte resmi maça çıkmış oyuncular: anahtar -> maç"""
@@ -37,7 +44,9 @@ def kadro(c,es=5):
     for q,(m,b,s) in WK[c].items():
         if c in(985,281,31,631,11,148) and b and 1939<=b<=1945 and (s or b)<=1946:continue   # savaş yıllarının konuk oyuncuları: resmi maç değil
         k=anahtar(q)
-        if m is not None and m>0:r[k]=max(r[k],m,15 if (b or 0)>=2026 else 0)   # bu sezonun transferleri
+        if q in GELMEDI.get(c,()):continue
+        if (b or 0)>=2026 and WD[q]['sl']>=15:r[k]=max(r[k],m or 0,15)   # 2026 transferleri: veri imza günündeki '0 maç'ta kalmış olabilir
+        elif m is not None and m>0:r[k]=max(r[k],m)
         elif m is None and k not in r and WD[q]['sl']>=es and WD[q]['d']:
             y=int(WD[q]['d'][:4])
             if (b is None and y>=1965) or (b or 0)>=2012:continue
@@ -46,6 +55,7 @@ def kadro(c,es=5):
             if b and s and b==s and y>1975 and b-y<=19:continue
             if y and b and b-y<=16 and (not s or s-y<=19):continue   # altyapı
             r[k]=1
+    for k in GELEN.get(c,()):r[k]=max(r[k],15)
     return r
 def ad0(k):
     if isinstance(k,int):

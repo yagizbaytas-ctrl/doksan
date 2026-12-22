@@ -1,0 +1,152 @@
+# Elle yazılan sorular, 2. dosya: rekorlar, ödüller, kupalar, teknik direktörler, kariyerler. Adlar çok bilinenden az bilinene sıralı (bkz. tools/bank/sirali.mjs).
+
+# ---------- rekorlar ve ödüller
+## rk-pl100 | Premier Lig'de en az 100 gol atmış bir futbolcu | 1992'den 2026 yazına kadar
+Mohamed Salah, Harry Kane, Wayne Rooney, Cristiano Ronaldo, Thierry Henry, Alan Shearer, Sergio Agüero, Erling Haaland, Didier Drogba, Frank Lampard, Steven Gerrard, Robin van Persie, Son Heung-min, Jamie Vardy, Michael Owen, Romelu Lukaku, Sadio Mané, Raheem Sterling, Ryan Giggs, Paul Scholes, Robbie Fowler, Andy Cole, Nicolas Anelka, Jermain Defoe, Peter Crouch, Dwight Yorke, Jimmy Floyd Hasselbaink, Robbie Keane, Teddy Sheringham, Ian Wright, Les Ferdinand, Matt Le Tissier, Emile Heskey, Darren Bent, Dion Dublin
+
+## rk-pl400 | Premier Lig'de en az 400 maça çıkmış bir futbolcu | 1992'den 2026 yazına kadar
+Steven Gerrard, Frank Lampard, Wayne Rooney, Ryan Giggs, John Terry, Paul Scholes, Petr Čech, James Milner, Rio Ferdinand, Alan Shearer, David de Gea, Jamie Carragher, Michael Carrick, Kyle Walker, Jordan Henderson, Gary Neville, Peter Crouch, Ashley Young, Jermain Defoe, Danny Welbeck, John O'Shea, Sol Campbell, Emile Heskey, David James, Phil Neville, Gareth Barry, Andy Cole, Nicky Butt, Teddy Sheringham, Shay Given, Leighton Baines, Brad Friedel, Mark Schwarzer, James Ward-Prowse, Gareth Southgate, Gary Speed, Mark Noble, Aaron Lennon, Stewart Downing, Kevin Nolan, Jussi Jääskeläinen, Sylvain Distin, Richard Dunne, Danny Murphy, Aaron Hughes
+
+## rk-cl100 | Şampiyonlar Ligi'nde en az 100 maça çıkmış bir futbolcu | 1992'den 2026'ya kadar
+Cristiano Ronaldo, Lionel Messi, Karim Benzema, Iker Casillas, Luka Modrić, Toni Kroos, Thomas Müller, Manuel Neuer, Xavi, Andrés Iniesta, Robert Lewandowski, Sergio Ramos, Zlatan İbrahimović, Gianluigi Buffon, Raúl, Ryan Giggs, Kylian Mbappé, Antoine Griezmann, Sergio Busquets, Gerard Piqué, Thierry Henry, Paolo Maldini, David Beckham, Ángel Di María, Roberto Carlos, Paul Scholes, Clarence Seedorf, Pepe, Carles Puyol, Dani Alves, Marcelo, Arjen Robben, Petr Čech, John Terry, Frank Lampard, Andrea Pirlo, Xabi Alonso, Philipp Lahm, Thibaut Courtois, Joshua Kimmich, David Alaba, Marquinhos, Cesc Fàbregas, Thiago Silva, İlkay Gündoğan, Ashley Cole, Patrice Evra, Luís Figo, Andriy Shevchenko, Oliver Kahn, Jan Oblak, Koke, Bernardo Silva, Gary Neville, Víctor Valdés, Fernandinho, Nicolás Otamendi
+
+## rk-cl4 | Şampiyonlar Ligi'nde en az 4 farklı kulüple gol atmış bir futbolcu | 1992'den 2026'ya kadar | 14
+Zlatan İbrahimović, Álvaro Morata, Hernán Crespo, Edin Džeko, Arjen Robben, Nicolas Anelka, Alexis Sánchez, Mario Balotelli, Ivan Perišić, Dani Alves, Fernando Morientes, Javier Saviola, Henrikh Mkhitaryan, Fernando Llorente, Mateo Kovačić, André Schürrle, Breel Embolo
+
+## rk-cs100 | Premier Lig'de en az 100 maçta gol yememiş bir kaleci | 1992'den 2026'ya kadar
+Petr Čech, Edwin van der Sar, David de Gea, Alisson, Ederson, Peter Schmeichel, Joe Hart, Hugo Lloris, Pepe Reina, Jordan Pickford, David Seaman, David James, Tim Howard, Shay Given, Brad Friedel, Mark Schwarzer, Thomas Sørensen, Jussi Jääskeläinen, Nigel Martyn
+
+## rk-caps100 | İngiltere, Almanya, İtalya, Fransa, İspanya, Brezilya, Arjantin ya da Hollanda milli takımında 100 maça ulaşmış bir futbolcu | tüm zamanlar · 2026'ya kadar
+Lionel Messi, Neymar, Harry Kane, Sergio Ramos, Iker Casillas, Gianluigi Buffon, Andrés Iniesta, Xavi, Zinédine Zidane, Toni Kroos, Manuel Neuer, Thomas Müller, Wayne Rooney, David Beckham, Kylian Mbappé, Thierry Henry, Olivier Giroud, Antoine Griezmann, Steven Gerrard, Frank Lampard, Paolo Maldini, Andrea Pirlo, Miroslav Klose, Wesley Sneijder, Robin van Persie, Lukas Podolski, Bastian Schweinsteiger, Philipp Lahm, Ángel Di María, Roberto Carlos, Cafu, Dani Alves, Fernando Torres, Raúl, Gerard Piqué, Carles Puyol, Sergio Busquets, Fabio Cannavaro, Sergio Agüero, Memphis Depay, Edwin van der Sar, Hugo Lloris, Joshua Kimmich, Xabi Alonso, David Silva, Cesc Fàbregas, Giorgio Chiellini, Leonardo Bonucci, Daniele De Rossi, Lothar Matthäus, Franz Beckenbauer, Patrick Vieira, Thiago Silva, Marquinhos, Javier Mascherano, Javier Zanetti, Nicolás Otamendi, Robinho, Ashley Cole, Lilian Thuram, Didier Deschamps, Marcel Desailly, Jürgen Klinsmann, Per Mertesacker, Dino Zoff, Dirk Kuyt, Rafael van der Vaart, Phillip Cocu, Frank de Boer, Giovanni van Bronckhorst, Daley Blind, Virgil van Dijk, Diego Simeone, Lúcio, Peter Shilton, Bobby Moore, Bobby Charlton, Roberto Ayala, Cláudio Taffarel, Andoni Zubizarreta, Thomas Häßler, Jürgen Kohler, Billy Wright
+
+## rk-milligol | Ülkesinin milli takımının en golcü futbolcusu olan ya da bir dönem olmuş biri | tüm zamanlar · 2026'ya kadar
+Cristiano Ronaldo, Lionel Messi, Neymar, Kylian Mbappé, Harry Kane, Hakan Şükür, Robert Lewandowski, Pelé, Diego Maradona, Zlatan İbrahimović, Romelu Lukaku, Edin Džeko, !Luis Suárez|El Pistolero, Erling Haaland, Mohamed Salah, Didier Drogba, Thierry Henry, Olivier Giroud, Wayne Rooney, Samuel Eto'o, Robin van Persie, Son Heung-min, Sadio Mané, Miroslav Klose, David Villa, Raúl, Gareth Bale, Ferenc Puskás, Gabriel Batistuta, Eusébio, Michel Platini, Radamel Falcao, Alexis Sánchez, Memphis Depay, Andriy Shevchenko, Patrick Kluivert, Dennis Bergkamp, Diego Forlán, Davor Šuker, Gheorghe Hagi, Javier Hernández, Robbie Keane, Pauleta, Gerd Müller, Bobby Charlton, Alfredo Di Stéfano, Aleksandar Mitrović, Pierre-Emerick Aubameyang, Emmanuel Adebayor, George Weah, Roger Milla, Adrian Mutu, Gigi Riva, Vedat Muriqi, Marek Hamšík, Lefter Küçükandonyadis, Zeki Rıza Sporel, Henrikh Mkhitaryan, Asamoah Gyan, Paolo Guerrero, Eiður Guðjohnsen, Gylfi Sigurðsson, Jan Koller, Dimitar Berbatov, Ian Rush, Ali Daei, Enner Valencia, Stevan Jovetić, Mirko Vučinić, Marko Arnautović, Jonathan David, Jari Litmanen, Teemu Pukki, Goran Pandev, Kenny Dalglish, Denis Law, Jimmy Greaves, Just Fontaine, Fernando Hierro, Emilio Butragueño, Giuseppe Meazza, Uwe Seeler, Fritz Walter, Oleg Blokhin, Landon Donovan, Clint Dempsey, Tim Cahill, Marcelo Salas, Iván Zamorano, Sunil Chhetri, Cyle Larin, Chris Wood, Roque Santa Cruz, Marcelo Martins Moreno, Teófilo Cubillas, Rashidi Yekini, Abedi Pele, Patrick Mboma, Benni McCarthy, Henri Camara, Islam Slimani, Eran Zahavi, Salomón Rondón, Juan Arango, Almoez Ali, Hossam Hassan, Cha Bum-kun, Kunishige Kamamoto, Jon Dahl Tomasson, Toni Polster, Alexander Frei, Kubilay Türkyılmaz, Zlatko Zahovič, Artem Dzyuba, Aleksandr Kerzhakov, Eldor Shomurodov, Maksim Shatskikh, Jared Borgetti, Eric Wynalda, Dwayne De Rosario, Agustín Delgado, Róbert Vittek, Włodzimierz Lubański, Shota Arveladze, Niall Quinn, Hristo Bonev, Erjon Bogdani, Kolbeinn Sigþórsson, Dieumerci Mbokani, Paul Van Himst, Bernard Voorhoof, Faas Wilkes, Sven Rydell, Joachim Streich, Telmo Zarra, Tom Finney, Nat Lofthouse, Steve Bloomer, Nikos Anastopoulos, Michalis Konstantinou, Michael Mifsud, Andy Selva, Mario Frick, David Healy, Peter Ndlovu, Stern John, Carlos Ruiz, Duckens Nazon, Ali Mabkhout, Emilio Nsue, Ryan Mendes, Māris Verpakovskis, Andres Oper, Majed Abdullah, Hao Haidong, Poul Nielsen, Lê Công Vinh, Kiatisuk Senamuang, Mokhtar Dahari, Arnoldo Iguarán, José Cardozo, Stjepan Bobek, Imre Schlosser, Jørgen Juve, Akwá, Mordechai Spiegler
+
+## rk-bdo3 | Ballon d'Or'da ilk üçe girmiş ama ödülü hiç kazanamamış bir futbolcu | 1956'dan 2026'ya kadar
+Neymar, Kylian Mbappé, Robert Lewandowski, Xavi, Andrés Iniesta, Lamine Yamal, Erling Haaland, Vinícius Júnior, Jude Bellingham, Thierry Henry, Gianluigi Buffon, Steven Gerrard, Frank Lampard, David Beckham, Kevin De Bruyne, Paolo Maldini, Franck Ribéry, Manuel Neuer, Antoine Griezmann, Virgil van Dijk, Sadio Mané, Raúl, Fernando Torres, Roberto Carlos, Oliver Kahn, Deco, Alan Shearer, Eric Cantona, Dennis Bergkamp, !Jorginho|Jorginho Frello, Vitinha, Jürgen Klinsmann, Ferenc Puskás, Franco Baresi, Frank Rijkaard, Gary Lineker, Davor Šuker, Jari Litmanen, Dino Zoff, Bobby Moore, Predrag Mijatović, Dejan Savićević, Emilio Butragueño, Andreas Brehme, Salvatore Schillaci, Bernd Schuster, Paul Breitner, Kenny Dalglish, Just Fontaine, Günter Netzer, Zbigniew Boniek, Paulo Futre, Darko Pančev, Preben Elkjær, Jean Tigana, Alain Giresse, Uwe Seeler, Jimmy Greaves, Duncan Edwards, Gigi Riva, Giacinto Facchetti, Sandro Mazzola, Rob Rensenbrink, Ruud Krol, Hans Krankl, Dragan Džajić, John Charles, Helmut Rahn, Amancio Amaro|Amancio, Billy Wright, Kazimierz Deyna, Karl-Heinz Schnellinger, Jimmy Johnstone, Johnny Haynes, Ivo Viktor
+
+## rk-pfa | İngiltere'de futbolcuların oyuyla yılın futbolcusu (PFA) seçilmiş bir futbolcu | 1974'ten 2026'ya kadar
+Cristiano Ronaldo, Mohamed Salah, Erling Haaland, Kevin De Bruyne, Thierry Henry, Virgil van Dijk, Wayne Rooney, Gareth Bale, !Luis Suárez|El Pistolero, Eden Hazard, N'Golo Kanté, Steven Gerrard, Robin van Persie, Bruno Fernandes, Phil Foden, Riyad Mahrez, John Terry, Ryan Giggs, Alan Shearer, Eric Cantona, Dennis Bergkamp, Ruud van Nistelrooy, Roy Keane, Gary Lineker, Kenny Dalglish, Ian Rush, Kevin Keegan, Teddy Sheringham, David Ginola, John Barnes, Mark Hughes, Peter Shilton, Les Ferdinand, David Platt, Paul McGrath, Gary Pallister, Liam Brady, Pat Jennings, Andy Gray, Clive Allen, Peter Reid, Terry McDermott, John Wark, Norman Hunter, Colin Todd
+
+## rk-glove | Premier Lig'de Altın Eldiven kazanmış bir kaleci | sezonu en çok maçta gol yemeden bitiren kaleci · 2005–2026
+Petr Čech, Alisson, Ederson, David de Gea, Thibaut Courtois, Edwin van der Sar, David Raya, Joe Hart, Pepe Reina, Wojciech Szczęsny, Matz Sels
+
+## rk-fifa | FIFA'nın yılın futbolcusu ödülünü (“The Best” dahil) kazanmış bir futbolcu | 1991–2025 · Ballon d'Or değil
+Lionel Messi, Cristiano Ronaldo, Zinédine Zidane, Ronaldinho, Ronaldo Nazário, Kaká, Luka Modrić, Robert Lewandowski, Vinícius Júnior, Ousmane Dembélé, Luís Figo, Fabio Cannavaro, Rivaldo, Romário, Roberto Baggio, Marco van Basten, George Weah, Lothar Matthäus
+
+## rk-rekor | Bir dönem dünyanın en pahalı futbolcusu olmuş biri | transfer bedeli rekorunu kırdığı günkü haliyle · tüm zamanlar
+Neymar, Cristiano Ronaldo, Paul Pogba, Zinédine Zidane, Gareth Bale, Luís Figo, Kaká, Diego Maradona, Ronaldo Nazário, Alan Shearer, Johan Cruyff, Hernán Crespo, Christian Vieri, Roberto Baggio, Ruud Gullit, !Denílson|Denílson de Oliveira, Gianluca Vialli, Jean-Pierre Papin, Paolo Rossi, Luis Suárez Miramontes, Omar Sívori, Gianluigi Lentini, Juan Alberto Schiaffino, Pietro Anastasi, Giuseppe Savoldi, Harald Nielsen, Hans Jeppson, Angelo Sormani, Bernabé Ferreyra, David Jack, Alf Common, Trevor Ford, Jackie Sewell
+
+## rk-dkgenc | Dünya Kupası'nda turnuvanın en iyi genç oyuncusu seçilmiş bir futbolcu | 1958–2026 · FIFA'nın eski kupalar için sonradan seçtikleri dahil
+Kylian Mbappé, Pelé, Paul Pogba, Enzo Fernández, Thomas Müller, Pau Cubarsí, Lukas Podolski, Michael Owen, Franz Beckenbauer, Marc Overmars, Landon Donovan, Robert Prosinečki, Enzo Scifo, Antonio Cabrini, Teófilo Cubillas, Manuel Amoros, Flórián Albert, Władysław Żmuda
+
+## rk-uclu | Hem Dünya Kupası'nı hem Şampiyonlar Ligi'ni hem Ballon d'Or'u kazanmış bir futbolcu | üçü birden · tüm zamanlar · 2026'ya kadar
+Lionel Messi, Zinédine Zidane, Ronaldinho, Kaká, Ousmane Dembélé, !Rodri|Rodri Hernández|Rodrigo Hernández, Rivaldo, Franz Beckenbauer, Gerd Müller, Bobby Charlton, Paolo Rossi
+
+# ---------- kupalar
+## kp-fa | FA Cup kazanmış bir kulüp | 1872'den 2026'ya kadar
+Arsenal, Manchester United, Chelsea, Liverpool, Manchester City, Tottenham, Leicester City, Everton, Aston Villa, Newcastle United, West Ham United, Nottingham Forest, Wigan Athletic, Crystal Palace, Portsmouth, Leeds United, Blackburn Rovers, Southampton, Sunderland, Wolverhampton, Sheffield Wednesday, Sheffield United, Bolton Wanderers, West Bromwich Albion, Derby County, Ipswich Town, Coventry City, Wimbledon, Blackpool, Burnley, Cardiff City, Charlton Athletic, Huddersfield Town, Preston North End, Barnsley, Bradford City, Notts County, Bury, Wanderers, Old Etonians, Royal Engineers, Oxford University, Clapham Rovers, Old Carthusians, Blackburn Olympic
+
+## kp-dfb | Almanya Kupası (DFB-Pokal) kazanmış bir kulüp | 1935'ten 2026'ya kadar
+Bayern Münih, Borussia Dortmund, Bayer Leverkusen, RB Leipzig, Schalke 04, Werder Bremen, Eintracht Frankfurt, Stuttgart, Borussia Mönchengladbach, Hamburg, Köln, Wolfsburg, Kaiserslautern, Nürnberg, Hannover 96, Karlsruher SC, Fortuna Düsseldorf, 1860 Münih, KFC Uerdingen, Kickers Offenbach, Rot-Weiss Essen, Dresdner SC, Lokomotive Leipzig|VfB Leipzig, Rapid Wien, First Vienna, Schwarz-Weiß Essen
+
+## kp-coppa | İtalya Kupası (Coppa Italia) kazanmış bir kulüp | 1922'den 2026'ya kadar
+Juventus, Inter, Milan, Roma, Napoli, Lazio, Fiorentina, Atalanta, Bologna, Parma, Sampdoria, Torino, Genoa, Venezia, Vicenza, Vado
+
+## kp-rey | İspanya Kral Kupası (Copa del Rey) kazanmış bir kulüp | 1903'ten 2026'ya kadar
+Barcelona, Real Madrid, Athletic Bilbao, Atlético Madrid, Valencia, Sevilla, Real Betis, Real Sociedad, Real Zaragoza, Espanyol, Deportivo La Coruña, Mallorca, Real Unión, Arenas, Racing de Irún
+
+## kp-dunya | Kıtalararası Kupa ya da Kulüpler Dünya Kupası kazanmış bir kulüp | 1960'tan 2026'ya kadar
+Real Madrid, Barcelona, Bayern Münih, Chelsea, PSG, Manchester City, Liverpool, Manchester United, Milan, Inter, Juventus, Boca Juniors, Porto, Corinthians, Ajax, São Paulo, Santos, Borussia Dortmund, Atlético Madrid, River Plate, Flamengo, Internacional, Kızılyıldız, Feyenoord, Peñarol, Nacional, Independiente, Estudiantes, Racing Club, Grêmio, Vélez Sarsfield, Olimpia
+
+## kp-super | UEFA Süper Kupa kazanmış bir kulüp | 1972'den 2026'ya kadar
+Real Madrid, Barcelona, Galatasaray, Milan, Liverpool, Bayern Münih, Chelsea, Atlético Madrid, PSG, Manchester City, Manchester United, Juventus, Porto, Ajax, Sevilla, Valencia, Zenit, Lazio, Parma, Aston Villa, Nottingham Forest, Steaua Bükreş, Dinamo Kiev, Anderlecht, Aberdeen, Mechelen
+
+# ---------- teknik direktörler
+## hc-real | Real Madrid'i çalıştırmış bir teknik direktör | tüm zamanlar · 2026'ya kadar
+Zinédine Zidane, Carlo Ancelotti, José Mourinho, Xabi Alonso, Fabio Capello, Vicente del Bosque, Rafael Benítez, Álvaro Arbeloa, Santiago Solari, Julen Lopetegui, Bernd Schuster, Manuel Pellegrini, Guus Hiddink, Juande Ramos, Carlos Queiroz, Alfredo Di Stéfano, Vanderlei Luxemburgo, Jupp Heynckes, John Toshack, José Antonio Camacho, Jorge Valdano, Miguel Muñoz, Juan Ramón López Caro, Mariano García Remón, Leo Beenhakker, Radomir Antić, Vujadin Boškov, Benito Floro, Luis Molowny, Miljan Miljanić, Arsenio Iglesias, Amancio Amaro|Amancio, Luis Carniglia, José Villalonga
+
+## hc-barca | Barcelona'yı çalıştırmış bir teknik direktör | tüm zamanlar · 2026'ya kadar
+Pep Guardiola, Hansi Flick, Luis Enrique, Xavi, Johan Cruyff, Ronald Koeman, Frank Rijkaard, Louis van Gaal, Ernesto Valverde, Tito Vilanova, Gerardo Martino, Quique Setién, Bobby Robson, César Luis Menotti, Rinus Michels, Helenio Herrera, Radomir Antić, Luis Aragonés, László Kubala, Terry Venables, Udo Lattek, Carles Rexach, Sergi Barjuán, Lorenzo Serra Ferrer, Hennes Weisweiler, Ferdinand Daučík, Jack Greenwell, Vic Buckingham, Jordi Roura
+
+## hc-mu | Manchester United'ı çalıştırmış bir teknik direktör | tüm zamanlar · geçici olanlar dahil · 2026'ya kadar
+Alex Ferguson, José Mourinho, Ole Gunnar Solskjær, Erik ten Hag, Louis van Gaal, Rúben Amorim, David Moyes, Mauricio Pochettino, Michael Carrick, Ryan Giggs, Ralf Rangnick, Ruud van Nistelrooy, Darren Fletcher, Matt Busby, Ron Atkinson, Tommy Docherty, Dave Sexton, Wilf McGuinness, Frank O'Farrell, Ernest Mangnall
+
+## hc-che | Chelsea'yi çalıştırmış bir teknik direktör | tüm zamanlar · geçici olanlar dahil · 2026'ya kadar
+José Mourinho, Frank Lampard, Carlo Ancelotti, Thomas Tuchel, Antonio Conte, Xabi Alonso, Roberto Di Matteo, Guus Hiddink, Enzo Maresca, Mauricio Pochettino, Rafael Benítez, Maurizio Sarri, Claudio Ranieri, André Villas-Boas, Graham Potter, Avram Grant, Luiz Felipe Scolari, Ruud Gullit, Gianluca Vialli, Liam Rosenior, Glenn Hoddle, Bruno Saltor, Calum McFarlane, David Webb, Tommy Docherty, Ian Porterfield, Dave Sexton, John Hollins, Bobby Campbell, Danny Blanchflower, Geoff Hurst, Ted Drake, John Neal
+
+## hc-liv | Liverpool'u çalıştırmış bir teknik direktör | tüm zamanlar · geçici olanlar dahil · 2026'ya kadar
+Jürgen Klopp, Arne Slot, Rafael Benítez, Kenny Dalglish, Brendan Rodgers, Andoni Iraola, Roy Hodgson, Gérard Houllier, Bill Shankly, Bob Paisley, Graeme Souness, Roy Evans, Joe Fagan, Phil Thompson, Ronnie Moran, George Kay, Phil Taylor, Don Welsh, Tom Watson
+
+## hc-tot | Tottenham'ı çalıştırmış bir teknik direktör | tüm zamanlar · geçici olanlar dahil · 2026'ya kadar
+José Mourinho, Mauricio Pochettino, Antonio Conte, Ange Postecoglou, Roberto De Zerbi, Igor Tudor, Harry Redknapp, André Villas-Boas, Thomas Frank, Nuno Espírito Santo, Tim Sherwood, Juande Ramos, Martin Jol, Ryan Mason, Glenn Hoddle, Terry Venables, Osvaldo Ardiles, Jacques Santini, George Graham, Cristian Stellini, Bill Nicholson, Christian Gross, Gerry Francis, David Pleat, Keith Burkinshaw, Terry Neill, Peter Shreeves, Arthur Rowe
+
+## hc-milan | Milan'ı çalıştırmış bir teknik direktör | tüm zamanlar · 2026'ya kadar
+Carlo Ancelotti, Fatih Terim, Massimiliano Allegri, Stefano Pioli, Gennaro Gattuso, Filippo Inzaghi, Clarence Seedorf, Arrigo Sacchi, Fabio Capello, Leonardo, Rúben Amorim, Siniša Mihajlović, Vincenzo Montella, Sérgio Conceição, Paulo Fonseca, Alberto Zaccheroni, Marco Giampaolo, Cesare Maldini, Giovanni Trapattoni, Óscar Tabárez, Nils Liedholm, Mauro Tassotti, Nereo Rocco, Cristian Brocchi, Béla Guttmann, Luigi Radice, Gunnar Gren, Ilario Castagner
+
+## hc-inter | Inter'i çalıştırmış bir teknik direktör | tüm zamanlar · 2026'ya kadar
+José Mourinho, Antonio Conte, Simone Inzaghi, Roberto Mancini, Cristian Chivu, Luciano Spalletti, Mircea Lucescu, Rafael Benítez, Marcello Lippi, Claudio Ranieri, Stefano Pioli, Giovanni Trapattoni, Leonardo, Frank de Boer, Walter Mazzarri, Héctor Cúper, Roy Hodgson, Gian Piero Gasperini, Andrea Stramaccioni, Alberto Zaccheroni, Helenio Herrera, Marco Tardelli, Stefano Vecchi, Luigi Simoni, Giuseppe Meazza, Luis Suárez Miramontes, Osvaldo Bagnoli, Eugenio Bersellini, Corrado Orrico, Giovanni Invernizzi, Ottavio Bianchi, Ilario Castagner, Luciano Castellini, Gianpiero Marini
+
+## hc-juve | Juventus'u çalıştırmış bir teknik direktör | tüm zamanlar · 2026'ya kadar
+Massimiliano Allegri, Antonio Conte, Andrea Pirlo, Carlo Ancelotti, Marcello Lippi, Maurizio Sarri, Luciano Spalletti, Fabio Capello, Didier Deschamps, Igor Tudor, Thiago Motta, Claudio Ranieri, Giovanni Trapattoni, Dino Zoff, Ciro Ferrara, Alberto Zaccheroni, Luigi Delneri, Paolo Montero, Massimo Brambilla, Gigi Maifredi, Heriberto Herrera, Čestmír Vycpálek, Carlo Parola, Giancarlo Corradini, Luis Carniglia
+
+## hc-bayern | Bayern Münih'i çalıştırmış bir teknik direktör | tüm zamanlar · geçici olanlar dahil · 2026'ya kadar
+Pep Guardiola, Vincent Kompany, Carlo Ancelotti, Thomas Tuchel, Hansi Flick, Julian Nagelsmann, Jupp Heynckes, Niko Kovač, Louis van Gaal, Jürgen Klinsmann, Ottmar Hitzfeld, Franz Beckenbauer, Giovanni Trapattoni, Felix Magath, Otto Rehhagel, Udo Lattek, Willy Sagnol, Erich Ribbeck, Andries Jonker, Søren Lerby, Pál Csernai, Branko Zebec, Zlatko Čajkovski, Dettmar Cramer, Gyula Lóránt
+
+## hc-psg | PSG'yi çalıştırmış bir teknik direktör | tüm zamanlar · 2026'ya kadar
+Luis Enrique, Thomas Tuchel, Carlo Ancelotti, Mauricio Pochettino, Unai Emery, Laurent Blanc, Christophe Galtier, Antoine Kombouaré, Vahid Halilhodžić, Luis Fernandez, Paul Le Guen, Gérard Houllier, Guy Lacombe, Artur Jorge, Ricardo Gomes, Laurent Fournier, Alain Giresse, Tomislav Ivić, Just Fontaine, Henri Michel, Philippe Bergeroo, Joël Bats, Erick Mombaerts, Jean-Michel Larqué, Velibor Vasović, Georges Peyroche
+
+## hc-ing | İngiltere Milli Takımı'nı çalıştırmış bir teknik direktör | tüm zamanlar · geçici olanlar dahil · 2026'ya kadar
+Gareth Southgate, Thomas Tuchel, Fabio Capello, Sven-Göran Eriksson, Roy Hodgson, Sam Allardyce, Steve McClaren, Kevin Keegan, Bobby Robson, Terry Venables, Glenn Hoddle, Lee Carsley, Alf Ramsey, Graham Taylor, Stuart Pearce, Ron Greenwood, Don Revie, Walter Winterbottom, Howard Wilkinson, Peter Taylor, Joe Mercer
+
+## hc-plsamp | Premier Lig'i kazanmış bir teknik direktör | 1992'den 2026'ya kadar
+Pep Guardiola, Alex Ferguson, José Mourinho, Jürgen Klopp, Arsène Wenger, Mikel Arteta, Antonio Conte, Carlo Ancelotti, Claudio Ranieri, Arne Slot, Roberto Mancini, Manuel Pellegrini, Kenny Dalglish
+
+# ---------- kariyerler
+## kr-rivaldo | Rivaldo'nun forma giydiği bir kulüp | altyapı hariç
+Barcelona, Milan, Deportivo La Coruña, Olympiakos, Palmeiras, Corinthians, AEK, São Paulo, Cruzeiro, Bunyodkor, Mogi Mirim, Santa Cruz, São Caetano, Kabuscorp
+
+## kr-rbaggio | Roberto Baggio'nun forma giydiği bir kulüp | altyapı hariç
+Juventus, Milan, Inter, Fiorentina, Brescia, Bologna, Vicenza
+
+## kr-crespo | Hernán Crespo'nun forma giydiği bir kulüp | altyapı hariç
+Chelsea, Inter, Milan, Parma, Lazio, River Plate, Genoa
+
+## kr-adebayor | Emmanuel Adebayor'un forma giydiği bir kulüp | altyapı hariç
+Arsenal, Manchester City, Real Madrid, Başakşehir, Tottenham, Monaco, Kayserispor, Crystal Palace, Metz, Olimpia, Semassi
+
+## kr-rkeane | Robbie Keane'in forma giydiği bir kulüp | altyapı hariç
+Tottenham, Liverpool, Inter, LA Galaxy, Leeds United, Celtic, West Ham United, Coventry City, Aston Villa, Wolverhampton, ATK
+
+## kr-tevez | Carlos Tevez'in forma giydiği bir kulüp | altyapı hariç
+Manchester United, Manchester City, Juventus, Boca Juniors, West Ham United, Corinthians, Shanghai Shenhua
+
+## kr-james | James Rodríguez'in forma giydiği bir kulüp | altyapı hariç · 2026'ya kadar
+Real Madrid, Bayern Münih, Porto, Monaco, Everton, Olympiakos, São Paulo, Al-Rayyan, Rayo Vallecano, León, Banfield, Minnesota United, Envigado
+
+## kr-coutinho | Philippe Coutinho'nun forma giydiği bir kulüp | altyapı hariç · 2026'ya kadar
+Liverpool, Barcelona, Bayern Münih, Inter, Aston Villa, Vasco da Gama, Al-Duhail, Espanyol
+
+## kr-boateng | Kevin-Prince Boateng'in forma giydiği bir kulüp | altyapı hariç
+Milan, Beşiktaş, Barcelona, Schalke 04, Borussia Dortmund, Tottenham, Eintracht Frankfurt, Fiorentina, Hertha Berlin, Sassuolo, Portsmouth, Las Palmas, Monza
+
+## kr-forlan | Diego Forlán'ın forma giydiği bir kulüp | altyapı hariç
+Atlético Madrid, Manchester United, Villarreal, Inter, Independiente, Peñarol, Internacional, Cerezo Osaka, Mumbai City, Kitchee
+
+## kr-batshuayi | Michy Batshuayi'nin forma giydiği bir kulüp | altyapı hariç · 2026'ya kadar
+Fenerbahçe, Galatasaray, Beşiktaş, Chelsea, Borussia Dortmund, Marsilya, Eintracht Frankfurt, Crystal Palace, Valencia, Standard Liège
+
+## kr-sergen | Sergen Yalçın'ın forma giydiği bir kulüp | altyapı hariç
+Beşiktaş, Galatasaray, Fenerbahçe, Trabzonspor, İstanbulspor, Eskişehirspor, Siirtspor|Siirt Jet-Pa|Siirt Jetpaspor|Siirt, Etimesgut Şekerspor|Şekerspor
+
+## kr-nani | Nani'nin forma giydiği bir kulüp | altyapı hariç
+Manchester United, Fenerbahçe, Sporting, Valencia, Lazio, Orlando City, Adana Demirspor, Venezia, Melbourne Victory, Estrela da Amadora
+
+## kr-morata | Álvaro Morata'nın forma giydiği bir kulüp | altyapı hariç · 2026'ya kadar
+Real Madrid, Juventus, Chelsea, Atlético Madrid, Galatasaray, Milan, Como
+
+## kr-aubameyang | Pierre-Emerick Aubameyang'ın forma giydiği bir kulüp | altyapı hariç · 2026'ya kadar
+Arsenal, Borussia Dortmund, Barcelona, Chelsea, Marsilya, Saint-Étienne, Monaco, Lille, Al-Qadsiah, Dijon
+
+## kr-davids | Edgar Davids'in forma giydiği bir kulüp | altyapı hariç
+Juventus, Ajax, Barcelona, Inter, Milan, Tottenham, Crystal Palace, Barnet

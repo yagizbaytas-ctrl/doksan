@@ -1,0 +1,148 @@
+# Elle yazılan sorular, 1. dosya: kadrolar, unutulmaz maçlar, forma numaraları. Adlar çok bilinenden az bilinene sıralı (bkz. tools/bank/sirali.mjs).
+
+# ---------- kadrolar
+## kd-real-02 | Zidane'ın volesiyle 2002 Şampiyonlar Ligi'ni kazanan Real Madrid'den bir futbolcu | 2001–02 kadrosu
+Zinédine Zidane, Raúl, Roberto Carlos, Iker Casillas, Luís Figo, Fernando Hierro, Fernando Morientes, Guti, Claude Makélélé, Míchel Salgado, Steve McManaman, Santiago Solari, Iván Helguera, Geremi, Iván Campo, Sávio, Francisco Pavón, Aitor Karanka, Flávio Conceição, Pedro Munitis, César Sánchez, Albert Celades, Raúl Bravo, Rubén González
+
+## kd-milan-03 | 2003 Şampiyonlar Ligi'ni kazanan Milan kadrosundan bir futbolcu | 2002–03 kadrosu
+Paolo Maldini, Andriy Shevchenko, Andrea Pirlo, Filippo Inzaghi, Alessandro Nesta, Gennaro Gattuso, Clarence Seedorf, Rui Costa, Rivaldo, Dida, Alessandro Costacurta, Massimo Ambrosini, Kakha Kaladze, Serginho, Jon Dahl Tomasson, Fernando Redondo, Christian Abbiati, Roque Júnior, Martin Laursen, Dario Šimić, Cristian Brocchi, Thomas Helveg, Samuele Dalla Bona
+
+## kd-lev-02 | 2002'de ligi, kupayı ve Şampiyonlar Ligi'ni ikinci bitiren Leverkusen'den (“Neverkusen”) bir futbolcu | 2001–02 kadrosu
+Michael Ballack, Dimitar Berbatov, Lúcio, Zé Roberto, Yıldıray Baştürk, Bernd Schneider, Oliver Neuville, Ulf Kirsten, Jens Nowotny, Hans-Jörg Butt, Carsten Ramelow, Diego Placente, Thomas Brdarić, Boris Živković, Jurica Vranješ, Marko Babić, Zoltán Sebescen, Frank Juric, Pascal Ojigwe
+
+## kd-barca-11 | 2011 Şampiyonlar Ligi'ni kazanan Barcelona kadrosundan bir futbolcu | 2010–11 kadrosu
+Lionel Messi, Xavi, Andrés Iniesta, Gerard Piqué, Carles Puyol, David Villa, Dani Alves, Sergio Busquets, Pedro, Víctor Valdés, Javier Mascherano, Éric Abidal, Bojan Krkić, Seydou Keita, Thiago Alcântara, Maxwell, Adriano Correia, Ibrahim Afellay, Gabriel Milito, Sergi Roberto, José Manuel Pinto, Jeffrén, Jonathan dos Santos, Andreu Fontàs, Víctor Vázquez
+
+## kd-bvb-13 | 2013'te Wembley'de Şampiyonlar Ligi finalini kaybeden Dortmund'un kadrosundan bir futbolcu | 2012–13 · Jürgen Klopp'un takımı
+Robert Lewandowski, Marco Reus, Mats Hummels, Mario Götze, İlkay Gündoğan, Nuri Şahin, Jakub Błaszczykowski, Roman Weidenfeller, Łukasz Piszczek, Neven Subotić, Marcel Schmelzer, Ivan Perišić, Kevin Großkreutz, Sebastian Kehl, Sven Bender, Felipe Santana, Moritz Leitner, Patrick Owomoyela, Julian Schieber, Mitchell Langerak, Jonas Hofmann, Oliver Kirch
+
+## kd-tot-19 | 2019'da Şampiyonlar Ligi finali oynayan Tottenham'ın kadrosundan bir futbolcu | 2018–19 kadrosu
+Harry Kane, Son Heung-min, Hugo Lloris, Christian Eriksen, Dele Alli, Jan Vertonghen, Toby Alderweireld, Kieran Trippier, Lucas Moura, Fernando Llorente, Eric Dier, Erik Lamela, Moussa Sissoko, Mousa Dembélé, Davinson Sánchez, Danny Rose, Serge Aurier, Harry Winks, Ben Davies, Victor Wanyama, Juan Foyth, Paulo Gazzaniga, Michel Vorm, Kyle Walker-Peters, Vincent Janssen, Oliver Skipp, Georges-Kévin Nkoudou
+
+## kd-ajax-19 | 2019'da finali son saniyede kaçıran Ajax'ın kadrosundan bir futbolcu | 2018–19 · Şampiyonlar Ligi yarı finalisti
+Matthijs de Ligt, Frenkie de Jong, Hakim Ziyech, Dušan Tadić, Donny van de Beek, André Onana, Klaas-Jan Huntelaar, Daley Blind, David Neres, Nicolás Tagliafico, Noussair Mazraoui, Lasse Schöne, Kasper Dolberg, Ryan Gravenberch, Joël Veltman, Rasmus Kristensen, Zakaria Labyad, Daley Sinkgraven, Maximilian Wöber, Lisandro Magallán, Jurgen Ekkelenkamp, Carel Eiting, Kostas Lamprou
+
+## kd-roma-01 | 2000–01 Serie A şampiyonu Roma'nın kadrosundan bir futbolcu | Fabio Capello'nun takımı
+Francesco Totti, Gabriel Batistuta, Cafu, Vincenzo Montella, Walter Samuel, Hidetoshi Nakata, Aldair, !Emerson|Emerson Ferreira da Rosa, Vincent Candela, Marco Delvecchio, Damiano Tommasi, Antônio Carlos Zago, Eusebio Di Francesco, Cristiano Zanetti, Jonathan Zebina, Abel Balbo, Marcos Assunção, Francesco Antonioli, Amedeo Mangone, Cristiano Lupatelli, Gianni Guigou, Alessandro Rinaldi, Sergei Gurenko, Gaetano D'Agostino
+
+## kd-dep-00 | 1999–2000 La Liga şampiyonu Deportivo La Coruña'nın kadrosundan bir futbolcu | “Süper Depor”
+Roy Makaay, Djalminha, Mauro Silva, Pauleta, Lionel Scaloni, Fran González|Fran, Noureddine Naybet, !Víctor Sánchez|Víctor Sánchez del Amo|Víctor, Flávio Conceição, Manuel Pablo, Donato, Jacques Songo'o, Slaviša Jokanović, José Oscar Flores|Turu Flores|El Turu Flores, Enrique Romero, César Martín, Gabriel Schürrer, Hélder Cristóvão|Helder, Petr Kouba, Luis Miguel Ramis, Salaheddine Bassir, Jaime Sánchez|Jaime, Fernando Sánchez|Fernando, Manel Menéndez|Manel
+
+## kd-bla-95 | 1994–95 Premier Lig şampiyonu Blackburn Rovers'ın kadrosundan bir futbolcu | Kenny Dalglish'in takımı
+Alan Shearer, Chris Sutton, Tim Flowers, Graeme Le Saux, Colin Hendry, Henning Berg, David Batty, Tim Sherwood, Stuart Ripley, Jason Wilcox, Jeff Kenna, Kevin Gallacher, Ian Pearce, Mike Newell, Paul Warhurst, Mark Atkins, Robbie Slater, Bobby Mimms, Alan Wright, Richard Witschge, Tony Gale
+
+## kd-bursa-10 | 2009–10 Süper Lig şampiyonu Bursaspor'un kadrosundan bir futbolcu | Ertuğrul Sağlam'ın takımı
+Pablo Batalla, Volkan Şen, Sercan Yıldırım, Ozan İpek, Ivan Ergić, Dimitar Ivankov, Ömer Erdoğan, Serdar Aziz, Ali Tandoğan, Turgay Bahadır, Hüseyin Çimşir, Mustafa Keçeli, İbrahim Öztürk, Tomáš Zápotočný, Bekir Ozan Has, Veli Acar, Giani Kiriță, Yenal Tuncer, Tadeu, Yavuz Özkan
+
+## kd-bjk-03 | 100. yılında şampiyon olan Beşiktaş'ın (2002–03) kadrosundan bir futbolcu | Mircea Lucescu'nun takımı
+İlhan Mansız, Sergen Yalçın, Pascal Nouma, Tümer Metin, Óscar Córdoba, Antônio Carlos Zago, İbrahim Üzülmez, Ahmet Dursun, Ronaldo Guiaro|Ronaldo, Tayfur Havutçu, Daniel Pancu, Federico Giunti, Ahmet Yıldırım, Yasin Sülün, Kaan Dobra, Tamer Tuna, Ali Eren Beşerler, Tolga Doğantez, Amaral, Bayram Bektaş, Niyazi Güney
+
+## kd-liv-14 | Gerrard'ın ayağının kaydığı 2013–14 sezonunda Liverpool forması giymiş bir futbolcu | ligi ikinci bitirdiler
+!Luis Suárez|El Pistolero, Steven Gerrard, Daniel Sturridge, Raheem Sterling, Philippe Coutinho, Jordan Henderson, Martin Škrtel, Daniel Agger, Simon Mignolet, Kolo Touré, Mamadou Sakho, Glen Johnson, Lucas Leiva, Victor Moses, Joe Allen, Iago Aspas, Luis Alberto, Jon Flanagan, José Enrique, Aly Cissokho, Martin Kelly, Brad Jones
+
+## kd-wob-09 | 2008–09 Bundesliga şampiyonu Wolfsburg'un kadrosundan bir futbolcu | Felix Magath'ın takımı
+Edin Džeko, Grafite, Zvjezdan Misimović, Makoto Hasebe, Diego Benaglio, Andrea Barzagli, Josué, Christian Gentner, Ashkan Dejagah, Marcel Schäfer, Sascha Riether, Cristian Zaccardo, Alexander Madlung, Ricardo Costa, Peter Pekarík, Jan Šimůnek, Mahir Sağlık, Caiuby, Yoshito Okubo, Jacek Krzynówek, Jonathan Santana, André Lenz
+
+## kd-gs-26 | 2025–26 Süper Lig şampiyonu Galatasaray'ın kadrosundan bir futbolcu | Okan Buruk'un takımı
+Victor Osimhen, Mauro Icardi, Leroy Sané, İlkay Gündoğan, Uğurcan Çakır, Barış Alper Yılmaz, Lucas Torreira, Yunus Akgün, Abdülkerim Bardakcı, Davinson Sánchez, Gabriel Sara, Mario Lemina, Roland Sallai, Ismail Jakobs, Eren Elmalı, Wilfried Singo, Kaan Ayhan, Noa Lang, Sacha Boey, Günay Güvenç, Ahmed Kutucu, Berkan Kutlu, Kazımcan Karataş, Yáser Asprilla, Arda Ünyay
+
+## kd-barca-26 | 2025–26 La Liga şampiyonu Barcelona'nın kadrosundan bir futbolcu | Hansi Flick'in takımı
+Lamine Yamal, Raphinha, Robert Lewandowski, Pedri, Frenkie de Jong, Gavi, Marcus Rashford, Ferran Torres, Pau Cubarsí, Jules Koundé, Ronald Araújo, Dani Olmo, Fermín López, João Cancelo, Alejandro Balde, Wojciech Szczęsny, Joan García, Marc-André ter Stegen, Andreas Christensen, Eric García, Marc Casadó, Marc Bernal, Roony Bardghji, Gerard Martín
+
+## kd-inter-26 | 2025–26 Serie A şampiyonu Inter'in kadrosundan bir futbolcu | Cristian Chivu'nun takımı
+Hakan Çalhanoğlu, Lautaro Martínez, Marcus Thuram, Nicolò Barella, Alessandro Bastoni, Federico Dimarco, Denzel Dumfries, Henrikh Mkhitaryan, Yann Sommer, Manuel Akanji, Francesco Acerbi, Stefan de Vrij, Piotr Zieliński, Francesco Pio Esposito, Davide Frattesi, Carlos Augusto, Matteo Darmian, Ange-Yoan Bonny, Yann Bisseck, Petar Sučić, Luis Henrique, Andy Diouf, Josep Martínez
+
+## kd-psg-26 | 2026 Şampiyonlar Ligi'ni kazanan PSG'nin kadrosundan bir futbolcu | 2025–26 kadrosu
+Ousmane Dembélé, Achraf Hakimi, Khvicha Kvaratskhelia, Vitinha, Marquinhos, Désiré Doué, Nuno Mendes, Bradley Barcola, João Neves, Willian Pacho, Fabián Ruiz, Warren Zaïre-Emery, Gonçalo Ramos, Lucas Hernández, Kang-in Lee, Lucas Chevalier, Matvey Safonov, Senny Mayulu, Ilya Zabarnyi, Lucas Beraldo, Ibrahim Mbaye, Quentin Ndjantou
+
+# ---------- unutulmaz maçlar (ilk 11 + oyuna girenler)
+## mc-bra7 | Almanya'nın Brezilya'yı 7–1 yendiği maçta (2014) sahaya çıkmış bir futbolcu | iki takımdan da olur · oyuna sonradan girenler dahil
+Thomas Müller, Mesut Özil, Toni Kroos, Manuel Neuer, Miroslav Klose, Marcelo, David Luiz, Bastian Schweinsteiger, Philipp Lahm, Hulk, Oscar, Sami Khedira, Mats Hummels, Jérôme Boateng, Júlio César, Fred, André Schürrle, Willian, Maicon, Dante, Fernandinho, Luiz Gustavo, Bernard, !Paulinho|José Paulo Bezerra Maciel, Per Mertesacker, Julian Draxler, Benedikt Höwedes, Ramires
+
+## mc-barcapsg | Barcelona'nın PSG'yi 6–1 yenip turladığı maçta (2017) sahaya çıkmış bir futbolcu | iki takımdan da olur · oyuna sonradan girenler dahil
+Lionel Messi, Neymar, !Luis Suárez|El Pistolero, Andrés Iniesta, Edinson Cavani, Sergi Roberto, Arda Turan, Gerard Piqué, Ángel Di María, Marc-André ter Stegen, Sergio Busquets, Marquinhos, Ivan Rakitić, Marco Verratti, Thiago Silva, Javier Mascherano, Samuel Umtiti, Julian Draxler, Adrien Rabiot, Blaise Matuidi, Kevin Trapp, Lucas Moura, Rafinha Alcântara|Rafinha, Layvin Kurzawa, Thomas Meunier, André Gomes, Serge Aurier, Grzegorz Krychowiak
+
+## mc-anfield | Liverpool'un Barcelona'yı 4–0 yenip turladığı maçta (2019) sahaya çıkmış bir futbolcu | iki takımdan da olur · oyuna sonradan girenler dahil
+Lionel Messi, !Luis Suárez|El Pistolero, Virgil van Dijk, Divock Origi, Sadio Mané, Trent Alexander-Arnold, Alisson, Georginio Wijnaldum, Gerard Piqué, Philippe Coutinho, Andrew Robertson, Marc-André ter Stegen, Sergio Busquets, Jordi Alba, Jordan Henderson, Fabinho, Xherdan Shaqiri, James Milner, Ivan Rakitić, Arturo Vidal, Joël Matip, Joe Gomez, Daniel Sturridge, Clément Lenglet, Sergi Roberto, Arthur Melo|Arthur, Nélson Semedo, Malcom
+
+## mc-82 | Bayern'in Barcelona'yı 8–2 yendiği maçta (2020) sahaya çıkmış bir futbolcu | iki takımdan da olur · oyuna sonradan girenler dahil
+Lionel Messi, Robert Lewandowski, !Luis Suárez|El Pistolero, Thomas Müller, Manuel Neuer, Philippe Coutinho, Alphonso Davies, Joshua Kimmich, Gerard Piqué, Marc-André ter Stegen, Thiago Alcântara, Serge Gnabry, Antoine Griezmann, Frenkie de Jong, Kingsley Coman, David Alaba, Jérôme Boateng, Ivan Perišić, Leon Goretzka, Sergio Busquets, Jordi Alba, Arturo Vidal, Ansu Fati, Lucas Hernández, Niklas Süle, Nélson Semedo, Clément Lenglet, Sergi Roberto, Corentin Tolisso
+
+## mc-dkf06 | 2006 Dünya Kupası finalinde sahaya çıkmış bir futbolcu | İtalya–Fransa · oyuna sonradan girenler dahil
+Zinédine Zidane, Marco Materazzi, Gianluigi Buffon, Fabio Cannavaro, Andrea Pirlo, Thierry Henry, Francesco Totti, Franck Ribéry, David Trezeguet, Fabio Grosso, Gennaro Gattuso, Alessandro Del Piero, Fabien Barthez, Lilian Thuram, Patrick Vieira, Luca Toni, Claude Makélélé, Daniele De Rossi, Gianluca Zambrotta, William Gallas, Éric Abidal, Willy Sagnol, Florent Malouda, Mauro Camoranesi, Simone Perrotta, Vincenzo Iaquinta, Sylvain Wiltord, Alou Diarra
+
+## mc-dkf22 | 2022 Dünya Kupası finalinde sahaya çıkmış bir futbolcu | Arjantin–Fransa · oyuna sonradan girenler dahil
+Lionel Messi, Kylian Mbappé, Emiliano Martínez, Ángel Di María, Olivier Giroud, Hugo Lloris, Antoine Griezmann, Randal Kolo Muani, Enzo Fernández, Julián Álvarez, Alexis Mac Allister, Ousmane Dembélé, Gonzalo Montiel, Rodrigo De Paul, Nicolás Otamendi, Cristian Romero, Paulo Dybala, Raphaël Varane, Lautaro Martínez, Aurélien Tchouaméni, Marcus Thuram, Kingsley Coman, Théo Hernández, Jules Koundé, Dayot Upamecano, Adrien Rabiot, Eduardo Camavinga, Nahuel Molina, Nicolás Tagliafico, Leandro Paredes, Marcos Acuña, Ibrahima Konaté, Youssouf Fofana, Germán Pezzella, Axel Disasi
+
+## mc-moskova | 2008 Şampiyonlar Ligi finalinde sahaya çıkmış bir futbolcu | Moskova: Manchester United–Chelsea · oyuna sonradan girenler dahil
+Cristiano Ronaldo, John Terry, Frank Lampard, Didier Drogba, Wayne Rooney, Edwin van der Sar, Petr Čech, Paul Scholes, Ryan Giggs, Carlos Tevez, Rio Ferdinand, Nemanja Vidić, Patrice Evra, Nicolas Anelka, Michael Ballack, Ashley Cole, Michael Essien, Nani, Claude Makélélé, Ricardo Carvalho, Michael Carrick, Joe Cole, Florent Malouda, Owen Hargreaves, Anderson, Wes Brown, Salomon Kalou, Juliano Belletti
+
+## mc-manita | Barcelona'nın Real Madrid'i 5–0 yendiği El Clásico'da (Kasım 2010) sahaya çıkmış bir futbolcu | iki takımdan da olur · oyuna sonradan girenler dahil
+Lionel Messi, Cristiano Ronaldo, Xavi, Andrés Iniesta, Sergio Ramos, Iker Casillas, David Villa, Gerard Piqué, Mesut Özil, Carles Puyol, Karim Benzema, Pepe, Dani Alves, Sergio Busquets, Pedro, Xabi Alonso, Marcelo, Ángel Di María, Víctor Valdés, Éric Abidal, Ricardo Carvalho, Sami Khedira, Álvaro Arbeloa, Seydou Keita, Bojan Krkić, Lassana Diarra, Jeffrén
+
+## mc-agueroo | Manchester City'nin Agüero'nun golüyle son saniyede şampiyon olduğu QPR maçında (2012) sahaya çıkmış bir futbolcu | iki takımdan da olur · oyuna sonradan girenler dahil
+Sergio Agüero, Mario Balotelli, Edin Džeko, Vincent Kompany, Yaya Touré, David Silva, Carlos Tevez, Joe Hart, Joey Barton, Samir Nasri, Pablo Zabaleta, Gaël Clichy, Djibril Cissé, Nigel de Jong, Gareth Barry, Joleon Lescott, Bobby Zamora, Shaun Wright-Phillips, Paddy Kenny, Anton Ferdinand, Clint Hill, Nedum Onuoha, Jamie Mackie, Taye Taiwo, Shaun Derry, Jay Bothroyd, Armand Traoré
+
+## mc-cek08 | Türkiye'nin Çekya'yı 3–2 yendiği Euro 2008 maçında sahaya çıkmış bir futbolcu | iki takımdan da olur · oyuna sonradan girenler dahil
+Nihat Kahveci, Arda Turan, Volkan Demirel, Petr Čech, Hamit Altıntop, Jan Koller, Tuncay Şanlı, Semih Şentürk, Servet Çetin, Mehmet Topal, Sabri Sarıoğlu, Emre Aşık, Hakan Balta, Mehmet Aurélio, Colin Kazım-Richards, Emre Güngör, Marek Jankulovski, Tomáš Ujfaluši, Jaroslav Plašil, Tomáš Galásek, Zdeněk Grygera, David Rozehnal, Libor Sionko, Jan Polák, Marek Matějovský, David Jarolím, Stanislav Vlček, Michal Kadlec
+
+## mc-gsreal | Galatasaray'ın Real Madrid'i 3–2 yendiği maçta (Nisan 2013) sahaya çıkmış bir futbolcu | iki takımdan da olur · oyuna sonradan girenler dahil
+Cristiano Ronaldo, Didier Drogba, Wesley Sneijder, Mesut Özil, Fernando Muslera, Selçuk İnan, Karim Benzema, Luka Modrić, Felipe Melo, Ángel Di María, Emmanuel Eboué, Umut Bulut, Pepe, Gonzalo Higuaín, Sabri Sarıoğlu, Semih Kaya, Raphaël Varane, Hamit Altıntop, Sami Khedira, Johan Elmander, Nordin Amrabat, Albert Riera, Fábio Coentrão, Gökhan Zan, Álvaro Arbeloa, Michael Essien, Diego López, Raúl Albiol
+
+# ---------- forma numaraları (1990'lardan önce numara maça göre verilirdi: o dönemden numarayla özdeşleşenler yazıldı)
+## no-mu7 | Manchester United'da 7 numarayı giymiş bir futbolcu | tüm zamanlar · 2026'ya kadar
+Cristiano Ronaldo, David Beckham, Eric Cantona, George Best, Ángel Di María, Alexis Sánchez, Edinson Cavani, Memphis Depay, Michael Owen, Mason Mount, Antonio Valencia, Bryan Robson, Steve Coppell, Willie Morgan, Johnny Berry
+
+## no-real7 | Real Madrid'de 7 numarayı giymiş bir futbolcu | tüm zamanlar · 2026'ya kadar
+Cristiano Ronaldo, Raúl, Vinícius Júnior, Eden Hazard, Emilio Butragueño, Mariano Díaz, !Juanito|Juan Gómez, Raymond Kopa, Amancio Amaro|Amancio
+
+## no-real9 | Real Madrid'de 9 numarayı giymiş bir futbolcu | tüm zamanlar · 2026'ya kadar
+Karim Benzema, Ronaldo Nazário, Cristiano Ronaldo, Kylian Mbappé, Alfredo Di Stéfano, Endrick, Hugo Sánchez, Fernando Morientes, Davor Šuker, Iván Zamorano, Roberto Soldado, Santillana|Carlos Santillana
+
+## no-real10 | Real Madrid'de 10 numarayı giymiş bir futbolcu | tüm zamanlar · 2026'ya kadar
+Luka Modrić, Kylian Mbappé, Luís Figo, Mesut Özil, James Rodríguez, Wesley Sneijder, Robinho, Ferenc Puskás, Clarence Seedorf, Michael Laudrup, Gheorghe Hagi, Lassana Diarra, Manuel Velázquez
+
+## no-barca10 | Barcelona'da 10 numarayı giymiş bir futbolcu | tüm zamanlar · 2026'ya kadar
+Lionel Messi, Ronaldinho, Lamine Yamal, Diego Maradona, Ansu Fati, Rivaldo, Romário, Juan Román Riquelme, László Kubala, Luis Suárez Miramontes, Giovanni Silva|Giovanni, Ángel Cuéllar
+
+## no-barca9 | Barcelona'da 9 numarayı giymiş bir futbolcu | tüm zamanlar · 2026'ya kadar
+!Luis Suárez|El Pistolero, Robert Lewandowski, Samuel Eto'o, Zlatan İbrahimović, Ronaldo Nazário, Johan Cruyff, Patrick Kluivert, Memphis Depay, Alexis Sánchez, Martin Braithwaite, Sonny Anderson, Quini, Hans Krankl, Julio Salinas
+
+## no-milan9 | Milan'da 9 numarayı giymiş bir futbolcu | tüm zamanlar · 2026'ya kadar
+Filippo Inzaghi, Marco van Basten, Olivier Giroud, Fernando Torres, Gonzalo Higuaín, George Weah, Alexandre Pato, Mario Mandžukić, Krzysztof Piątek, Luka Jović, Niclas Füllkrug, André Silva, Alessandro Matri, Mattia Destro, Luiz Adriano, Gianluca Lapadula, José Altafini, Gunnar Nordahl
+
+## no-milan10 | Milan'da 10 numarayı giymiş bir futbolcu | tüm zamanlar · 2026'ya kadar
+Rafael Leão, Hakan Çalhanoğlu, Clarence Seedorf, Ruud Gullit, Rui Costa, Brahim Díaz, Keisuke Honda, Kevin-Prince Boateng, Zvonimir Boban, Dejan Savićević, Gianni Rivera, Juan Alberto Schiaffino
+
+## no-juve10 | Juventus'ta 10 numarayı giymiş bir futbolcu | tüm zamanlar · 2026'ya kadar
+Alessandro Del Piero, Kenan Yıldız, Paul Pogba, Paulo Dybala, Carlos Tevez, Michel Platini, Roberto Baggio, Omar Sívori, Liam Brady
+
+## no-inter10 | Inter'de 10 numarayı giymiş bir futbolcu | tüm zamanlar · 2026'ya kadar
+Lautaro Martínez, Wesley Sneijder, Ronaldo Nazário, !Adriano|Adriano Leite Ribeiro, Roberto Baggio, Lothar Matthäus, Dennis Bergkamp, Mateo Kovačić, Stevan Jovetić, João Mário, Luis Suárez Miramontes, Evaristo Beccalossi, Domenico Morfeo
+
+## no-che9 | Chelsea'nin “lanetli” 9 numarasını giymiş bir futbolcu | tüm zamanlar · 2026'ya kadar
+Fernando Torres, Romelu Lukaku, Álvaro Morata, Radamel Falcao, Gonzalo Higuaín, Pierre-Emerick Aubameyang, Tammy Abraham, Hernán Crespo, Jimmy Floyd Hasselbaink, Mateja Kežman, Liam Delap, Gianluca Vialli, Khalid Boulahrouz, Steve Sidwell, Franco Di Santo, Chris Sutton, Peter Osgood, Kerry Dixon, Tony Cascarino, Roy Bentley
+
+## no-liv9 | Liverpool'da 9 numarayı giymiş bir futbolcu | tüm zamanlar · 2026'ya kadar
+Fernando Torres, Roberto Firmino, Darwin Núñez, Alexander Isak, Andy Carroll, Robbie Fowler, Ian Rush, Christian Benteke, Nicolas Anelka, Djibril Cissé, Rickie Lambert, Iago Aspas, El-Hadji Diouf, Dean Saunders, Ian St John, Steve Heighway
+
+## no-liv7 | Liverpool'da 7 numarayı giymiş bir futbolcu | tüm zamanlar · 2026'ya kadar
+!Luis Suárez|El Pistolero, James Milner, Luis Díaz, Florian Wirtz, Kenny Dalglish, Kevin Keegan, Harry Kewell, Robbie Keane, Steve McManaman, Vladimír Šmicer, Peter Beardsley, Nigel Clough, Ian Callaghan
+
+## no-ars10 | Arsenal'de 10 numarayı giymiş bir futbolcu | tüm zamanlar · 2026'ya kadar
+Dennis Bergkamp, Robin van Persie, Mesut Özil, Jack Wilshere, Eberechi Eze, Emile Smith Rowe, William Gallas, Paul Merson
+
+## no-psg10 | PSG'de 10 numarayı giymiş bir futbolcu | tüm zamanlar · 2026'ya kadar
+Neymar, Zlatan İbrahimović, Ronaldinho, Ousmane Dembélé, Jay-Jay Okocha, Javier Pastore, !Nenê|Anderson Luiz de Carvalho, Raí, Leonardo, Marcelo Gallardo, Safet Sušić
+
+## no-gs10 | Galatasaray'da 10 numarayı giymiş bir futbolcu | tüm zamanlar · 2026'ya kadar
+Gheorghe Hagi, Wesley Sneijder, Arda Turan, Leroy Sané, Dries Mertens, Metin Oktay, Felipe Melo, Younès Belhanda, Lincoln
+
+## no-fb10 | Fenerbahçe'de 10 numarayı giymiş bir futbolcu | tüm zamanlar · 2026'ya kadar
+Alex de Souza, Arda Güler, Mesut Özil, Robin van Persie, Dušan Tadić, Lefter Küçükandonyadis, Diego Ribas, Ariel Ortega, Marco Asensio, Jhon Durán, Giuliano, Max Kruse, Mbwana Samatta, Oğuz Çetin
+
+## no-bjk10 | Beşiktaş'ta 10 numarayı giymiş bir futbolcu | tüm zamanlar · 2026'ya kadar
+Oğuzhan Özyakup, Orkun Kökçü, Vincent Aboubakar, Wout Weghorst, Olcay Şahan, Sergen Yalçın, Matías Delgado, Keny Arroyo, Daniel Pancu
+
+## no-bvb9 | Borussia Dortmund'da 9 numarayı giymiş bir futbolcu | tüm zamanlar · 2026'ya kadar
+Robert Lewandowski, Erling Haaland, Serhou Guirassy, Emre Mor, Sébastien Haller, Ciro Immobile, Jan Koller, Paco Alcácer, Andriy Yarmolenko, Adnan Januzaj, Nelson Valdez, Stéphane Chapuisat

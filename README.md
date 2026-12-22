@@ -6,7 +6,9 @@ Futbol bilgi yarışması. Soruya en az bilinen doğru cevabı ver: Burun Dibi'n
 - **Günlük mod:** her gün herkese aynı 7 soru.
 - **Arkadaşlarla canlı:** oda kur, kodu paylaş. Bağlantı oyuncular arasında doğrudan (PeerJS); oda sahibinin ekranı açık kalmalı.
 
-Soru bankası `index.html` içinde. Soru üretme araçları `tools/`, elle yazılmış ve üretilmiş sorular `sorular/` klasöründe.
+Soru bankası (1000 soru) `index.html` içinde. Soru üretme araçları `tools/`, elle yazılmış ve üretilmiş sorular `sorular/` klasöründe.
+
+Bir şey değiştirdikten sonra: `node tools/bank/test/test.mjs` (araçlar) ve `node tools/bank/test/eslesme.mjs` (yazım toleransı).
 
 ## Turnuva sorularının kaynakları
 
@@ -25,3 +27,13 @@ Dünya Kupası ve Avrupa Şampiyonası soruları (`sorular/turnuva.txt`, `sorula
 - `liste.json` ve `sabit.json`: elle eklenen, çıkarılan ve puanı elle verilen isimler
 
 Hat-trick, derbi golü, ilk 11 gibi maç maç kayıt isteyen sorular 2012 ve sonrasıyla sınırlı; daha eskisi için açık ve eksiksiz veri yok.
+
+## 1000 soruya çıkarken
+
+- `sorular/sirali-1..3.txt`: elle yazılan 142 soru, "çok bilinenden az bilinene" sıralı. `tools/bank/sirali.mjs` ile çevrilir.
+- `sorular/binlik.txt`: `tools/binlik/` ile Wikidata ve Transfermarkt kaynaklı verilerden üretilen 35 soru (kaynaklar yukarıdaki bölümle aynı).
+- `tools/bakim/tekille.mjs`: aynı şeyi soran 44 soruyu birleştirdi.
+- `tools/bakim/tamir2.mjs`, `tamir3.mjs`: eski listelere eksik efsaneleri ve 2026 transferlerini ekledi, yanlış kulüp kayıtlarını sildi.
+- `tools/tumzaman/temel.py` içindeki `GELMEDI` (Wikidata'daki yanlış kulüp kayıtları) ve `GELEN` (elle doğrulanan 2026 transferleri) yeni üretimlerde de geçerli.
+
+Elle yazılan listelerin bir kısmı hafızadan derlendi; yanlış ya da eksik cevap görürsen düzeltilmesi gereken yer orası.

@@ -1,0 +1,38 @@
+#!/usr/bin/env node
+// Oyundaki cevap eşleştirmesini (index.html → resolve) gerçek bankayla dener.
+//   node tools/bank/test/eslesme.mjs
+// Beklenen: cevabın asıl adı · null = kabul edilmemeli · '?' = "Hangisini kastettin?" listesi açılmalı
+import fs from 'node:fs';
+import { bankaOku } from '../lib/banka.mjs';
+
+const html = fs.readFileSync(new URL('../../../index.html', import.meta.url), 'utf8');
+const BANK = bankaOku(html);
+const kod = html.slice(html.indexOf('const XMAP='), html.indexOf('// ================= PUANLAMA'));
+const { resolve, canon } = new Function('BANK', kod + ';return{resolve,canon}')(BANK);
+
+const DENEME = {
+  // sayılar ve sıra
+  dizilis: { '4-4-2': '4-4-2', '442': '4-4-2', '4 2 4': '4-2-4', '4-2-3-1': '4-2-3-1', '4-3-2': null, '2-4-4': null },
+  ligad: { 'serie a': 'Serie A', 'serie b': null, 'ligue 1': 'Ligue 1', 'ligue 2': null, 'bundesliga': 'Bundesliga', 'bundesliga 2': null, 'premier league': 'Premier Lig' },
+  futboloyunu: { 'fifa 23': 'FIFA', 'pes 6': 'PES', 'fm 2012': 'Football Manager', 'cm 4': 'Championship Manager' },
+  // ekler ve kısaltmalar
+  stadpl: { 'anfield stadı': 'Anfield', 'old trafford stadyumu': 'Old Trafford' },
+  pllakap: { 'the gunners': 'Gunners', 'red devils': 'Red Devils' },
+  atletikad: { 'athletic bilbao': 'Athletic Bilbao', 'bilbao athletic': 'Bilbao Athletic' },
+  // aynı kişinin farklı adları, parçalar, sesletim
+  'ct-che': { 'obi mikel': 'Mikel John Obi', 'drogba': 'Didier Drogba', 'ake': 'Nathan Aké' },
+  'eu-kk-610-131': { 'de boer': '?', 'frenkie de jong': 'Frenkie de Jong', 'kruyf': 'Johan Cruyff' },
+  'eu-kk-506-46': { 'baggio': 'Roberto Baggio', 'kapello': null },
+};
+let n = 0; const hata = [];
+for (const [id, l] of Object.entries(DENEME)) {
+  const q = BANK.find(x => x.id === id);
+  if (!q) { hata.push(`${id}: soru bankada yok`); continue; }
+  for (const [yazi, bek] of Object.entries(l)) {
+    const r = resolve(q, yazi), son = r.multi ? '?' : r.i >= 0 ? canon(q.a[r.i]) : null; n++;
+    if (son !== bek) hata.push(`${id} "${yazi}" → ${son ?? 'kabul edilmedi'} (beklenen: ${bek ?? 'kabul edilmemeli'})`);
+  }
+}
+for (const h of hata) console.log('✗', h);
+console.log(hata.length ? `${hata.length} hata` : `${n} yazılış doğru eşleşti`);
+process.exit(hata.length ? 1 : 0);
