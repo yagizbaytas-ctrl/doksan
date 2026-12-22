@@ -372,10 +372,11 @@ function dailySet(ds){
 }
 function dailyRecs(){return LS.get('doksan-daily',{})}
 function streak(){const r=dailyRecs();let s=0;const d=new Date();if(!r[today()])d.setDate(d.getDate()-1);for(;;){const k=`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;if(r[k]){s++;d.setDate(d.getDate()-1)}else break}return s}
-const gunYaz=()=>new Date().toLocaleDateString('tr',{day:'numeric',month:'long'});
+// maç gece yarısını geçerse oynandığı günün tarihi yazılır
+const gunYaz=ds=>(ds?new Date(ds+'T12:00:00'):new Date()).toLocaleDateString('tr',{day:'numeric',month:'long'});
 function shareText(kind,info){
   const grid=info.hist.map(h=>h&&h.ok?(TIERS.find(t=>t.k===h.k)?.e||'⬜')+(h.s?'⚡':''):'⬛').join(''),url=location.protocol.startsWith('http')?location.origin+location.pathname:'',s=streak();
-  return(kind==='daily'?`Röveşata, ${gunYaz()}: ${info.score} puan`:`Röveşata odasında ${info.rank}. oldum: ${info.score} puan`)+'\n'+grid+(info.g>=0?`\nMaçın golü: ${Sahne.YER[info.g].ad}`:'')+(kind==='daily'&&s>1?`\n${s} gündür aralıksız`:'')+(kind==='daily'?'\nGeçebilir misin?':'')+(url?'\n'+url:'');
+  return(kind==='daily'?`Röveşata, ${gunYaz(info.ds)}: ${info.score} puan`:`Röveşata odasında ${info.rank}. oldum: ${info.score} puan`)+'\n'+grid+(info.g>=0?`\nMaçın golü: ${Sahne.YER[info.g].ad}`:'')+(kind==='daily'&&s>1?`\n${s} gündür aralıksız`:'')+(kind==='daily'?'\nGeçebilir misin?':'')+(url?'\n'+url:'');
 }
 async function doShare(text){try{if(navigator.share){await navigator.share({text});return}}catch(e){if(e&&e.name==='AbortError')return}
   try{await navigator.clipboard.writeText(text);toast('Sonuç panoya kopyalandı')}catch(e){prompt0(text)}}
@@ -674,7 +675,7 @@ function tabloCiz(end){
 const golNo=h=>h&&h.ok&&h.g>=0&&Sahne.YER[h.g]?h.g:-1,enIyi=r=>r.hist.reduce((a,h)=>h&&h.ok&&(!a||h.pts>a.pts)?h:a,null);
 function resim(h,w,oran){const k=golNo(h);if(k>=0)return Sahne.kucuk(k,w,w*oran);const i=document.createElement('i');if(h&&h.ok)i.className='oyn';return i}
 function gunCiz(r){
-  gunCiz.r=r;
+  gunCiz.r=r;gunCiz.ds=V?.mode==='daily'?V.ds:today();
   const s=streak(),w=(Sahne.en()-30)/7,e=enIyi(r);
   $('bPuan').textContent=r.score;$('bNot').textContent=`puan, 7 soruda ${r.goals} gol`;$('bSeri').textContent=s===1?'Seri başladı. Yarın da gel.':`${s} gündür aralıksız oynuyorsun`;
   $('bGol').replaceChildren(...r.hist.map(h=>{const d=document.createElement('div'),p=document.createElement('span');p.textContent=h.ok?h.pts??'':'Yok';if(!h.ok)d.style.color='#6A5B49';d.append(resim(h,w,1.4),p);return d}));
@@ -698,7 +699,7 @@ function izle(k,sev,ad,pu,not,dug,f){albumNo++;geri=f;show('');Sahne.oyna(k,()=>
 let kartB=null,payYazi='';
 function paylas(o,yazi,don){const c=Sahne.kartYap(o);payYazi=yazi;kartB=null;$('kagit').src=c.toDataURL('image/jpeg',.9);$('kagit').alt='Paylaşım kartı: '+o.puan+' puan';c.toBlob(b=>kartB=b,'image/jpeg',.92);$('pGeri').onclick=don;show('sP')}
 function gunPaylas(){const r=gunCiz.r;const e=enIyi(r),s=streak();
-  paylas({puan:r.score,ust:gunYaz()+' maçı',alt:s>1?`${s} gündür aralıksız`:e?TIERS[sevNo(e.k)].name:'',g:e?Math.max(golNo(e),e.k==='d'&&golNo(e)<0?4:-1):-1,h:r.hist.map(h=>({t:h.ok?sevNo(h.k):-1}))},shareText('daily',{score:r.score,hist:r.hist,g:e?golNo(e):-1}),()=>gunCiz(r))}
+  paylas({puan:r.score,ust:gunYaz(gunCiz.ds)+' maçı',alt:s>1?`${s} gündür aralıksız`:e?TIERS[sevNo(e.k)].name:'',g:e?Math.max(golNo(e),e.k==='d'&&golNo(e)<0?4:-1):-1,h:r.hist.map(h=>({t:h.ok?sevNo(h.k):-1}))},shareText('daily',{ds:gunCiz.ds,score:r.score,hist:r.hist,g:e?golNo(e):-1}),()=>gunCiz(r))}
 function macPaylas(){const m=me(),n=sirali().findIndex(p=>p.id===PID)+1,h=Array.from(hist,x=>x||{ok:false}),e=enIyi({hist:h});
   paylas({puan:m.score,ust:'Arkadaş maçı',alt:`${V.players.length} kişi arasında ${n}. oldum`,g:e?golNo(e):-1,h:h.map(x=>({t:x.ok?sevNo(x.k):-1}))},shareText('room',{score:m.score,rank:n,hist:h,g:e?golNo(e):-1}),()=>{if(V)render();else resetToEnter()})}
 function shot(t,sure){
