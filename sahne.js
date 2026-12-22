@@ -337,7 +337,7 @@ const kartYap=o=>{const k=o.g<0?4:o.g,Y=YER[k],c=yeniK(1080,1350),x=c.getContext
  baska(c,560,1080/560,q=>1080-q*(rv(k)?.665:Y.vur==='kafa'?.66:Y.vur==='vole'?.8:.86),()=>vurus(k,an0(k)));x.setTransform(1,0,0,1,0,0);
  const ak=parseInt(Y.koyu.slice(1,3),16)>150,gr=x.createLinearGradient(0,0,0,330),zr=ak?Y.gol:Y.isik;gr.addColorStop(0,zr+'F0');gr.addColorStop(.6,zr+'B8');gr.addColorStop(1,zr+'00');if(!rv(k)&&Y.vur!=='kafa'){x.fillStyle=gr;x.fillRect(0,0,1080,330)}
  x.fillStyle=Y.koyu;x.textBaseline='alphabetic';x.font=`900 118px ${F}`;x.fillText('Röveşata',58,140);x.font=`700 38px ${F2}`;x.fillText(o.ust,62,196);x.textAlign='right';x.font=`900 190px ${F}`;x.fillText(o.puan,1024,172);x.font=`700 38px ${F2}`;x.fillText('puan',1022,222);x.textAlign='left';
- x.fillStyle='#FFF7E6';x.fillRect(0,1070,1080,280);x.fillStyle=R1;x.font=`700 36px ${F2}`;x.fillText(o.g<0?'Bugün gol yok':'Maçın golü',60,1138);x.font=`900 92px ${F}`;x.fillText(o.g<0?'Yarın yeniden':Y.ad,58,1224);x.font=`700 36px ${F2}`;x.fillText(o.alt,60,1292);
+ x.fillStyle='#FFF7E6';x.fillRect(0,1070,1080,280);x.fillStyle=R1;x.font=`700 36px ${F2}`;const at=o.h.filter(h=>h.t>=0).length;x.fillText(o.g>=0?'Maçın golü':at?'Bu maçta attığım':'Bugün gol yok',60,1138);x.font=`900 92px ${F}`;x.fillText(o.g>=0?Y.ad:at?at+' gol':'Yarın yeniden',58,1224);x.font=`700 36px ${F2}`;x.fillText(o.alt,60,1292);
  const n=o.h.length,b=Math.min(44,(420-(n-1)*8)/n);o.h.forEach((h,i)=>{const X=1024-(n-i)*(b+8)+8,yk=h.t<0?10:30+h.t*34;x.fillStyle=h.t<0?'rgba(36,23,8,.3)':h.t===4?'#E0A100':R1;x.fillRect(X,1292-yk,b,yk)});return c};
 let ornek=null;
 addEventListener('resize',()=>{const w=W;boy();if(W!==w&&dis.degisti)dis.degisti()});
