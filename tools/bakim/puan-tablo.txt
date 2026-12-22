@@ -27,7 +27,7 @@ tr2008opp: Hırvatistan=8|Çekya=12|Almanya=14|İsviçre=24|Portekiz=36
 plnever: Manchester United=8|Arsenal=10|Liverpool=10|Chelsea=14|Tottenham=22|Everton=34
 wcfinalcity: Lusail=14|Moskova=18|Berlin=18|Rio de Janeiro=22|New York=24|Johannesburg=26|Paris=28|Yokohama=44|Los Angeles=50|Roma=50|Londra=52|Madrid=54|Mexico City=56|Münih=60|Buenos Aires=60|Montevideo=66|Stockholm=90|Santiago=92|Bern=100
 mancini: Manchester City=8|Galatasaray=10|Inter=14|İtalya=16|Suudi Arabistan=44|Lazio=58|Zenit=62|Fiorentina=82|Al-Sadd=90
-bjkpt: Ricardo Quaresma=8|Pepe=14|Rafa Silva=18|Manuel Fernandes=24|Gedson Fernandes=26|Hugo Almeida=30|Simão Sabrosa=100|João Mário=52|Tiago Djaló=62|Jota Silva=66|Pedro Rebocho=78
+bjkpt: Ricardo Quaresma=8|Pepe=14|Rafa Silva=18|Manuel Fernandes=24|Gedson Fernandes=26|Hugo Almeida=30|Simão Sabrosa=100|João Mário=52|Tiago Djaló=62|Jota Silva=66|Pedro Rebocho=78|Bebé=58|Júlio Alves=88
 kane: Tottenham=6|Bayern Münih=7|Leicester City=64|Norwich City=78|Millwall=84|Leyton Orient=100
 mertens: Galatasaray=6|Napoli=7|PSV=36|Utrecht=68|AGOVV=95|Eendracht Aalst=100
 podolski: Galatasaray=7|Köln=14|Arsenal=14|Bayern Münih=20|Antalyaspor=26|Inter=44|Vissel Kobe=56|Górnik Zabrze=70

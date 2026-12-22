@@ -24,6 +24,8 @@ const T={
 'hc-real':{'Paco Bru':'Francisco Bru'}};
 // Eklenenler: ad|takma ad = bilinirlik puanı. Aynı adlı futbolcularla karışmasın diye takma adlar yalnızca burada yazanlar.
 const E={
+// Beşiktaş formasıyla maça çıkanlar: dördü Transfermarkt maç kayıtlarından (ilk maçları 2019–2025), Bebé ve Júlio Alves Wikipedia'dan (2011–12)
+"bjkpt":"João Mário=52;Tiago Djaló=62;Jota Silva=66;Pedro Rebocho=78;Bebé|Tiago Manuel Dias Correia=58;Júlio Alves|Júlio Regufe Alves=88",
 "fbcoach":"József Schweng|Schweng=97;James Donnelly|Donnelly=97;Sándor Nemes|Nemes=97;Mitsos Dimitropoulos|Dimitropoulos=97;Peter Molloy|Molloy=96;Jimmy McCormick|McCormick=97;Žarko Mihajlović=96;Abdulah Gegić|Abdullah Gegiç|Gegić=94;Constantin Teașcă|Teașcă=95;Kálmán Mészöly|Mészöly=95;Pál Csernai|Csernai=92",
 "alman3b":"Horst Buhtz|Buhtz=94",
 "trcoach":"Ünal Karaman=90;Oğuz Çetin=84",
