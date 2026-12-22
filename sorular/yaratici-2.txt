@@ -781,6 +781,7 @@ Billy McNeill|mcneill = 95
 Jimmy Armfield|armfield = 97
 
 ## slcl | Süper Lig'de forma giymiş ve kariyerinde Şampiyonlar Ligi kazanmış bir futbolcu | 2026'ya kadar
+Arda Güler|arda = 12
 Mohamed Salah|salah = 18
 Nathan Aké|ake = 56
 Didier Drogba|drogba = 14

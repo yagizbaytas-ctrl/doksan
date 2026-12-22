@@ -54,3 +54,7 @@ Normal soru: en az 15 cevap ve puanı 50'nin altında en az 5 cevap. Gerisi Niş
   cevapları silmez, 50 puanla korur.
 - Oyuncu/hoca adına otomatik eklenen Türkçe ek yazıma göre tahmin edilir (Zidane'ın / Zidane'nin);
   raporda ⚠️ ile işaretlidir.
+
+## Sesletim takma adları
+
+Yeni soru ekledikten sonra `node sesletim.mjs` çalıştırın: "çeko", "ziko", "şumaher" gibi okunduğu gibi yazılan adları bankadaki bütün sorulara takma ad olarak ekler (tekrar çalıştırmak zararsızdır).
