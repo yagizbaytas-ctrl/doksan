@@ -409,8 +409,10 @@ function resolve1(p,raw){
 // Her cevabın sabit bir puanı var (1–100): listede ne kadar geride (az bilinen) ise o kadar yüksek.
 const TIERS=[{k:'t',name:'BURUN DİBİ',min:0,c:'#4fc3f7',e:'⚽'},{k:'o',name:'DİREKTEN',min:25,c:'#7be07b',e:'🥅'},{k:'s',name:'FÜZE',min:50,c:'#ffd54a',e:'🚀'},{k:'p',name:'PANENKA',min:70,c:'#b39dff',e:'🎩'},{k:'d',name:'DOKSAN!',min:85,c:'#ff5fa2',e:'🎯'}];
 // Bankada r (cevap başına sabit bilinirlik puanı, Wikidata/Wikipedia'dan) varsa o kullanılır; yoksa liste içi sıradan yedek formül.
+// Kısa listelerde r 30-40'ta kalabiliyor: puanlar, en az bilinen cevap her soruda 100 olacak şekilde yukarı doğru açılır (sıra ve en düşük puan değişmez).
+// "N kişide 1" tahmini açılmamış r'den hesaplanır.
 function scoreOf(p,i){
-  if(Array.isArray(p.r)&&p.r[i]>0){const pts=Math.max(1,Math.min(100,Math.round(p.r[i])));return{pts,tier:[...TIERS].reverse().find(t=>pts>=t.min),n:Math.max(2,Math.round(Math.pow(10,pts/33.3)))}}
+  if(Array.isArray(p.r)&&p.r[i]>0){const az=Math.min(...p.r),cok=Math.max(...p.r),h=Math.min(100,p.r[i]),pts=cok>az?Math.max(1,Math.round(az+(p.r[i]-az)*(100-az)/(cok-az))):Math.round(h);return{pts,tier:[...TIERS].reverse().find(t=>pts>=t.min),n:Math.max(2,Math.round(Math.pow(10,h/33.3)))}}
   const L=p.a.length,q=L>1?i/(L-1):1;const pts=Math.max(5,Math.min(100,Math.round(5+95*Math.pow(q,1.2))));const tier=[...TIERS].reverse().find(t=>pts>=t.min);return{pts,tier,n:Math.max(2,Math.round(1.5*Math.pow(10,pts/38)))}}
 const UNIQ=10;
 const tagHTML=(tier,txt)=>`<span class="tag" style="background:${tier.c};color:#141414">${txt}</span>`;

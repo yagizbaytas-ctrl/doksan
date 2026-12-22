@@ -8,7 +8,7 @@ Futbol bilgi yarışması. Soruya en az bilinen doğru cevabı ver: Burun Dibi'n
 
 Soru bankası (1000 soru) `index.html` içinde. Soru üretme araçları `tools/`, elle yazılmış ve üretilmiş sorular `sorular/` klasöründe.
 
-Bir şey değiştirdikten sonra: `node tools/bank/test/test.mjs` (araçlar) , `node tools/bank/test/eslesme.mjs` (yazım toleransı) ve `node tools/bank/test/gunluk.mjs` (günlük sorular tekrarlanmasın).
+Bir şey değiştirdikten sonra: `node tools/bank/test/test.mjs` (araçlar), `node tools/bank/test/eslesme.mjs` (yazım toleransı), `node tools/bank/test/gunluk.mjs` (günlük sorular tekrarlanmasın) ve `node tools/bank/test/puan.mjs` (her soruda 100 puanlık cevap var).
 
 ## Turnuva sorularının kaynakları
 
