@@ -59,15 +59,6 @@ Barcelona|barca = 25
 Başakşehir|istanbul basaksehir|medipol basaksehir = 50
 Manisaspor|vestel manisaspor = 85
 
-## kr-hakan | Hakan Şükür'ün forma giydiği bir kulüp | kiralıklar dahil
-Galatasaray|cimbom = 10
-Inter|internazionale|inter milan = 35
-Parma = 50
-Blackburn Rovers|blackburn = 55
-Torino = 55
-Bursaspor = 60
-Sakaryaspor = 70
-
 ## kr-emre | Emre Belözoğlu'nun forma giydiği bir kulüp | kiralıklar dahil
 Fenerbahçe = 15
 Galatasaray|cimbom = 20
