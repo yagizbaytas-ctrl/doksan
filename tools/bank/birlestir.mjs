@@ -18,6 +18,7 @@ export function birlestir(bank, adaylar, { degistirme = false } = {}) {
     const keep = c.a.map((a, i) => [a, c.r[i]]).filter(([a]) => !a.split('|').some(x => sil.has(norm(x))));
     if (keep.length < 3) { rapor.atlandi.push(`${c.id} (3'ten az cevap kaldı)`); continue; }
     const row = { id: c.id, q: c.q, n: c.n, a: keep.map(x => x[0]), r: keep.map(x => x[1]), d: c.d };
+    if (c.t && !byId.has(c.id)) row.t = c.t;   // günlük sete giriş tarihi (yalnızca yeni sorular)
     const hedef = c._meta?.mevcut ?? (byId.has(c.id) ? c.id : null);
     if (hedef && byId.has(hedef)) {
       if (degistirme) { rapor.atlandi.push(`${c.id} (mevcut "${hedef}" ile aynı, --degistirme)`); continue; }
@@ -37,7 +38,7 @@ export function birlestir(bank, adaylar, { degistirme = false } = {}) {
       // oyun listeyi "az bilinene doğru" gösteriyor: puana göre yeniden sırala
       const ord = row.a.map((a, i) => [a, row.r[i]]).sort((x, y) => x[1] - y[1]);
       row.a = ord.map(x => x[0]); row.r = ord.map(x => x[1]);
-      row.id = hedef;
+      row.id = hedef; if (old.t) row.t = old.t;
       bank[byId.get(hedef)] = row;
       rapor.yenilendi.push(`${hedef} ← ${c.id} (${old.a.length} → ${row.a.length} cevap)`);
     } else {

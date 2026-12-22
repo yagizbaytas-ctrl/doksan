@@ -2015,6 +2015,7 @@ Alassane Pléa = 100
 İrfan Can Kahveci = 100
 
 ## eu-cl-final | Şampiyonlar Ligi finalinde gol atmış bir futbolcu | 2012–2026
+Ousmane Dembélé|dembele = 38
 Cristiano Ronaldo = 31
 Vinicius Junior = 32
 Neymar = 38
@@ -2045,6 +2046,9 @@ Senny Mayulu = 80
 Divock Origi = 81
 
 ## eu-el-final | Avrupa Ligi finalinde gol atmış bir futbolcu | 2012–2026
+Youri Tielemans|tielemans = 48
+Morgan Rogers|rogers = 52
+Emiliano Buendía|buendia = 62
 Eden Hazard = 31
 Paulo Dybala = 32
 Paul Pogba = 33

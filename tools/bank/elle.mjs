@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 // Elle yazılmış soru dosyasını (sorular/*.txt) birlestir.mjs'in okuduğu aday JSON'una çevirir.
 //   node elle.mjs ../../sorular/yaratici-1.txt   → out/elle-yaratici-1.json
+//   … --baslangic=2026-12-23   → sorular günlük sete bu tarihten önce girmez (o günün seti ortasında değişmesin)
 import fs from 'node:fs';
 import path from 'node:path';
 import { zorluk } from './lib/score.mjs';
@@ -34,6 +35,8 @@ export function oku(text) {
 if (process.argv[1] === import.meta.filename) {
   const f = process.argv[2];
   const qs = oku(fs.readFileSync(f, 'utf8'));
+  const t = process.argv.find(x => x.startsWith('--baslangic='))?.split('=')[1];
+  if (t) { if (!/^\d{4}-\d\d-\d\d$/.test(t)) throw new Error('--baslangic YYYY-AA-GG olmalı'); for (const q of qs) q.t = t; }
   const dir = path.join(import.meta.dirname, 'out'); fs.mkdirSync(dir, { recursive: true });
   const o = path.join(dir, `elle-${path.basename(f, '.txt')}.json`);
   fs.writeFileSync(o, JSON.stringify(qs, null, 1));

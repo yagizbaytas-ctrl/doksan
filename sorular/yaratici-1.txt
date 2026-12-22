@@ -20,19 +20,21 @@ Asmir Begović|begovic = 62
 Paul Robinson = 78
 Brad Friedel|friedel = 86
 
-## gkucl | Şampiyonlar Ligi'nde gol atmış bir kaleci | 2025'e kadar
+## gkucl | Şampiyonlar Ligi'nde gol atmış bir kaleci | 2026'ya kadar
+Anatoliy Trubin|trubin = 45
 Sinan Bolat|sinan = 30
 Hans-Jörg Butt|butt = 60
 Ivan Provedel|provedel = 85
 
-## wcfred | Dünya Kupası finalinde kırmızı kart görmüş bir futbolcu | 2022'ye kadar
+## wcfred | Dünya Kupası finalinde kırmızı kart görmüş bir futbolcu | 2026'ya kadar
+Enzo Fernández|enzo = 36
 Zinédine Zidane|zidane = 12
 Marcel Desailly|desailly = 55
 John Heitinga|heitinga = 66
 Pedro Monzón|monzon = 92
 Gustavo Dezotti|dezotti = 95
 
-## wcf2g | Tek bir Dünya Kupası finalinde en az 2 gol atmış bir futbolcu | 2022'ye kadar
+## wcf2g | Tek bir Dünya Kupası finalinde en az 2 gol atmış bir futbolcu | 2026'ya kadar
 Kylian Mbappé|mbappe = 12
 Lionel Messi|messi = 18
 Zinédine Zidane|zidane = 24
@@ -45,7 +47,8 @@ Helmut Rahn|rahn = 85
 Silvio Piola|piola = 90
 Gino Colaussi|colaussi = 98
 
-## wc8 | Tek bir Dünya Kupası'nda en az 8 gol atmış bir futbolcu | 2022'ye kadar
+## wc8 | Tek bir Dünya Kupası'nda en az 8 gol atmış bir futbolcu | 2026'ya kadar
+Lionel Messi|messi = 16
 Ronaldo Nazário|ronaldo|r9 = 15
 Kylian Mbappé|mbappe = 20
 Just Fontaine|fontaine = 40
@@ -55,7 +58,7 @@ Sándor Kocsis|kocsis = 82
 Ademir = 88
 Guillermo Stábile|stabile = 95
 
-## hostwin | Ev sahipliği yaptığı Dünya Kupası'nı kazanmış bir ülke | 2022'ye kadar
+## hostwin | Ev sahipliği yaptığı Dünya Kupası'nı kazanmış bir ülke | 2026'ya kadar
 Fransa|france = 18
 Arjantin|argentina = 30
 İngiltere|england = 32
@@ -63,22 +66,22 @@ Almanya|batı almanya|bati almanya|germany = 36
 İtalya|italy = 55
 Uruguay = 70
 
-## wc4 | Dünya Kupası'nı en az 4 kez kazanmış bir ülke | 2022'ye kadar
+## wc4 | Dünya Kupası'nı en az 4 kez kazanmış bir ülke | 2026'ya kadar
 Brezilya|brazil = 12
 Almanya|germany = 28
 İtalya|italy = 40
 
-## penfinal | Dünya Kupası finalini penaltılarla kazanmış bir ülke | 2022'ye kadar
+## penfinal | Dünya Kupası finalini penaltılarla kazanmış bir ülke | 2026'ya kadar
 Arjantin|argentina = 15
 İtalya|italy = 30
 Brezilya|brazil = 55
 
-## playcoachwc | Dünya Kupası'nı hem oyuncu hem teknik direktör olarak kazanmış biri | 2022'ye kadar
+## playcoachwc | Dünya Kupası'nı hem oyuncu hem teknik direktör olarak kazanmış biri | 2026'ya kadar
 Didier Deschamps|deschamps = 20
 Franz Beckenbauer|beckenbauer = 35
 Mário Zagallo|zagallo = 78
 
-## bdo2 | Ballon d'Or'u birden fazla kez kazanmış bir futbolcu | 2025'e kadar
+## bdo2 | Ballon d'Or'u birden fazla kez kazanmış bir futbolcu | 2026'ya kadar
 Lionel Messi|messi = 10
 Cristiano Ronaldo|ronaldo|cr7 = 14
 Johan Cruyff|cruyff = 40
@@ -90,7 +93,7 @@ Alfredo Di Stéfano|di stefano = 68
 Kevin Keegan|keegan = 80
 Karl-Heinz Rummenigge|rummenigge = 85
 
-## bdocoach | Teknik direktörlük de yapmış bir Ballon d'Or sahibi | 2025'e kadar
+## bdocoach | Teknik direktörlük de yapmış bir Ballon d'Or sahibi | 2026'ya kadar
 Zinédine Zidane|zidane = 10
 Johan Cruyff|cruyff = 24
 Franz Beckenbauer|beckenbauer = 30
