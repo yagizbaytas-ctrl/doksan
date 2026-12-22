@@ -8,7 +8,7 @@ Futbol bilgi yarışması. Soruya en az bilinen doğru cevabı ver: Burun Dibi'n
 
 Soru bankası (1000 soru) `index.html` içinde. Soru üretme araçları `tools/`, elle yazılmış ve üretilmiş sorular `sorular/` klasöründe.
 
-Bir şey değiştirdikten sonra: `node tools/bank/test/test.mjs` (araçlar), `node tools/bank/test/eslesme.mjs` (yazım toleransı), `node tools/bank/test/gunluk.mjs` (günlük sorular tekrarlanmasın) ve `node tools/bank/test/puan.mjs` (her soruda 100 puanlık cevap var).
+Bir şey değiştirdikten sonra: `node tools/bank/test/test.mjs` (araçlar), `node tools/bank/test/eslesme.mjs` (yazım toleransı), `node tools/bank/test/gunluk.mjs` (günlük sorular tekrarlanmasın) ve `node tools/bank/test/puan.mjs` (her soruda en az 5 cevap, 5 kademenin hepsi ve 100 puanlık cevap var).
 
 ## Turnuva sorularının kaynakları
 
@@ -32,6 +32,7 @@ Hat-trick, derbi golü, ilk 11 gibi maç maç kayıt isteyen sorular 2012 ve son
 
 - `sorular/sirali-1..3.txt`: elle yazılan 142 soru, "çok bilinenden az bilinene" sıralı. `tools/bank/sirali.mjs` ile çevrilir.
 - `sorular/binlik.txt`: `tools/binlik/` ile Wikidata ve Transfermarkt kaynaklı verilerden üretilen 35 soru (kaynaklar yukarıdaki bölümle aynı).
+- `tools/bakim/bescevap.mjs`: 5'ten az cevabı olan 55 soruyu çıkardı. Yerlerine `sorular/binlik-2.txt` (`python3 tools/binlik/uret.py 2`, 49 soru) ve `sorular/sirali-4.txt` (elle yazılan 6 soru) geldi.
 - `tools/bakim/tekille.mjs`: aynı şeyi soran 44 soruyu birleştirdi.
 - `tools/bakim/tamir2.mjs`, `tamir3.mjs`: eski listelere eksik efsaneleri ve 2026 transferlerini ekledi, yanlış kulüp kayıtlarını sildi.
 - `tools/tumzaman/temel.py` içindeki `GELMEDI` (Wikidata'daki yanlış kulüp kayıtları) ve `GELEN` (elle doğrulanan 2026 transferleri) yeni üretimlerde de geçerli.

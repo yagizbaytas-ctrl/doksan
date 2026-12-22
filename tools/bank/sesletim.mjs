@@ -8,6 +8,14 @@ import { bankaOku, bankaYaz } from './lib/banka.mjs';
 import { norm } from './lib/tr.mjs';
 
 const SES = {
+  'Marouane Fellaini': 'felayni|fellayni', 'René Higuita': 'igita|higita', 'Djibril Cissé': 'sise|sisse', 'Jack Grealish': 'griliş|grealiş', 'Gervinho': 'jervinyo|jervinho',
+  'Bacary Sagna': 'sanya', 'Esteban Cambiasso': 'kambiyaso|kambiasso', 'Andrea Cambiaso': 'kambiyaso|kambiaso', 'Pepe Reina': 'reyna|pepe reyna', 'Lionel Messi': 'mesi',
+  'Hakim Ziyech': 'ziyeş|ziyeç', 'Jamie Carragher': 'keragır|karagır|karager', 'Roy Keane': 'roy kin|kin', 'Abdülkerim Durmaz': 'apo', 'Giacinto Facchetti': 'fakketti|faketti',
+  'Kasper Schmeichel': 'şmaykel', 'Kelechi Iheanacho': 'inaço|iheanaço', 'James Maddison': 'meydisın|medison|madison', 'Marc Albrighton': 'olbrayton|albrayton', 'Harry Maguire': 'megvayır|maguayır|meguayır',
+  'Christian Fuchs': 'fuks', 'João Félix': 'feliks|joao feliks', 'Kingsley Coman': 'koman', 'Abdulrahman Ghareeb': 'garib', 'Adrien Rabiot': 'rabio|rabyo',
+  'Khéphren Thuram': 'turam', 'Marcus Thuram': 'turam', 'Weston McKennie': 'mekkeni|mekeni', 'Emmanuel Eboué': 'ebue|ebuye', 'Alex Oxlade-Chamberlain': 'çemberleyn|çembırleyn',
+  'Leandro Trossard': 'trosar|trossar', 'Pascal Nouma': 'numa', 'Thomas Meunier': 'münye|mönye', 'Scott McTominay': 'mektominey|mektominay', 'João Cancelo': 'kansello|kanselo',
+  'Virgil van Dijk': 'van dayk|vandayk|van dik',
   '4-1-2-1-2': '4-4-2 baklava|4-4-2 elmas|elmas', 'Kick Off': 'Kick Off 3', 'Mikel John Obi': 'obi mikel|john obi mikel', 'Fredrik Ljungberg': 'yungberg|lyungberg|lyunberg',
   '5 Ocak': 'Adana 5 Ocak', 'Bundesliga': '1. Bundesliga', 'FIFA': 'FC 24|FC 25|FC 26|FC 27|EA FC 24|EA FC 25|EA FC 26|EA FC 27',
   'Edin Džeko': 'çeko', 'Zico': 'ziko', 'Harald Schumacher': 'şumaher', 'José Mourinho': 'murinyo|morinyo', 'Pierre van Hooijdonk': 'hoydonk|van hoydonk',
@@ -37,7 +45,7 @@ const SES = {
   'Edwin van der Sar': 'van der sar|vandersar',
   'Louis van Gaal': 'van gal',
   'Yaya Touré': 'ture|yaya ture',
-  'Kolo Touré': 'kolo ture',
+  'Kolo Touré': 'kolo ture|ture',
   'Jordan Henderson': 'hendersın',
   'Ruud van Nistelrooy': 'nistelroy|van nistelroy|nistelruy',
   'Ruud Gullit': 'gulit|hulit',

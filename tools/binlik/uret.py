@@ -1,9 +1,10 @@
 # kume.json → sorular/binlik.txt (veriden çıkan yeni sorular). Adlandırma ve puanlama tumzaman/uret.py'den gelir.
 import os,sys
 H2=os.path.dirname(os.path.abspath(__file__))+'/';T_=H2+'../tumzaman/';B='/home/user/binlik/'
-__file__=T_+'uret.py';sys.argv=[sys.argv[0]]+[a for a in sys.argv[1:] if a.endswith('.html')]
+IKI='2' in sys.argv[1:];__file__=T_+'uret.py';sys.argv=[sys.argv[0]]+[a for a in sys.argv[1:] if a.endswith('.html')]
 exec(open(T_+'uret.py').read().split("KRAL=TZ=")[0])
 exec(open(H2+'duzelt.py').read().replace('\nAD={','\nAD2={').replace('AD={k:v for k,v in AD.items() if v}','AD.update({k:v for k,v in AD2.items() if v})'))
+SEC=SEC2 if IKI else SEC
 K=json.load(open(B+'kume.json'));S=K['S'];SORU=K['SORU']
 for q,v in K['WD'].items():
     if q not in WD or v[1]>=WD[q][1]:WD[q]=v
@@ -67,5 +68,5 @@ for i,d0 in S.items():
             g.add(n(a));al.append(a)
         cikti.append('|'.join(al)+f' = {round(r[k])}')
     cikti.append('');ozet.append((i,len(sec)))
-open(H2+'../../sorular/binlik.txt','w').write('\n'.join(cikti))
+open(H2+f'../../sorular/binlik{"-2" if IKI else ""}.txt','w').write('\n'.join(cikti))
 print(len(ozet),'soru ·',sum(x for _,x in ozet),'cevap · bilinirliği yazılmamış:',sorted(a for a in EKB if a.split('|')[0] not in SLN))

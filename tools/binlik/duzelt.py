@@ -11,6 +11,12 @@ EKLE={
 'ta-861410-418':['Toni Kroos','Nico Paz','Kepa Arrizabalaga','Jesús Vallejo','Álvaro Rodríguez','Víctor Muñoz','Bernardo Silva','Ibrahima Konaté','Marc Cucurella','Denzel Dumfries','Yan Diomande','Jacobo Ramón','Chema Andrés'],
 'ta-126414-46':['Juan Cuadrado','Andrea Ranocchia','Felipe Caicedo','Aleksandar Kolarov','Ionuț Radu','Emil Audero','Dalbert','Andy Diouf','Tomás Palacios','John Stones','Curtis Jones','Djed Spence','Valentín Carboni','Martín Satriano','Alex Cordaz'],
 'eu-kk-29-985':['Peter Beardsley'],
+'ct-bay':['Zvjezdan Misimović'],
+'ta-8198-18544':['João Félix','Kingsley Coman','Iñigo Martínez','Samu Costa','Angelo Gabriel','Gonzalo Martínez|Pity Martínez','Nawaf Al-Aqidi','Sultan Al-Ghannam','Abdulrahman Ghareeb','Abdullah Al-Khaibari','Ali Lajami','Sami Al-Najei','Ayman Yahya','Abdulelah Al-Amri','Abdullah Al-Hamdan'],
+'ta-21369-13':['Antoine Griezmann','Mario Mandžukić','Fernando Torres','Jan Oblak','José María Giménez','Saúl Ñíguez|Saúl','Raúl Jiménez','Emre Belözoğlu','Guilherme Siqueira','Miguel Ángel Moyà','Cristian Ansaldi','Sergio Asenjo','Lucas Hernández','Daniel Aranzubia'],
+'ta-845654-506':['Paul Pogba','Zeki Çelik','Guglielmo Vicario','Kerim Alajbegović','Pape Matar Sarr','Nick Woltemade','Jhon Lucumí','Jeff Ekhator','Kamil Grabara','Carlo Pinsoglio','Hans Nicolussi Caviglia','Facundo González','Mattia De Sciglio'],
+'lu-ES1-eng':['Stan Collymore','Dalian Atkinson','Kevin Richardson','Mark Draper'],
+'lu-L1-eng':['Ethan Nwaneri','Carney Chukwuemeka','Michael Mancienne'],
 'eu-kk-244-583':["Modeste M'Bami","Bruno N'Gotty"],
 'sm-pl-es':['Richard Witschge'],
 'sm-pl-it':['Maniche','Fikayo Tomori'],
@@ -51,19 +57,24 @@ CIK={
 'ck-ita3':['Savino Bellini'],
 'ck-big6':['John Gidman','Alf Hanson'],
 'sm-pl-es':['Jordi Cruyff','Quinton Fortune'],'sm-cl3':['Alberto Rivera','Álvaro Benito'],'sm-tr-b5':['Elvir Baljić','Stephen Appiah'],'dm-afr':['Sean Dundee','Edgar'],
-'dg-liverpool':['Ron Atkinson','Joe Fagan'],'dg-roma':['Andrea Stramaccioni'],'dg-trabzon':[],
+'ct-bay':['Barbaros Barut'],'eu-kk-141-244':['Bartuğ Elmaz'],'dg-liverpool':['Ron Atkinson','Joe Fagan'],'dg-roma':['Andrea Stramaccioni'],'dg-trabzon':[],
 }
 S1='Tüm zamanlar · o sezon en az bir maç oynamış'
 JUV=" · Juventus'un geri alınan 2005 şampiyonluğu dahil"
-NOT_={'ta-8198-985':'2003–2009 ve 2021–2022 · aynı dönemde takımda olmak yeterli','ta-3373-131':'2003–2008 · aynı dönemde takımda olmak yeterli','ta-3207-11':"1999–2007 ve 2012'deki kiralık dönemi · aynı dönemde takımda olmak yeterli",'ta-3924-631':'2004–2012 ve 2014–2015 · aynı dönemde takımda olmak yeterli',
+NOT_={'ta-197838-1003':'2012–2025 · aynı dönemde takımda olmak yeterli','ta-8198-18544':"2023'ten bugüne · aynı dönemde takımda olmak yeterli",'ta-21369-13':'2011–2015 · aynı dönemde takımda olmak yeterli','ta-845654-506':"2023'ten bugüne · aynı dönemde takımda olmak yeterli",'ta-8198-985':'2003–2009 ve 2021–2022 · aynı dönemde takımda olmak yeterli','ta-3373-131':'2003–2008 · aynı dönemde takımda olmak yeterli','ta-3207-11':"1999–2007 ve 2012'deki kiralık dönemi · aynı dönemde takımda olmak yeterli",'ta-3924-631':'2004–2012 ve 2014–2015 · aynı dönemde takımda olmak yeterli',
 'ta-861410-418':"2023'ten bugüne · aynı dönemde takımda olmak yeterli",'ta-126414-46':"2021'den bugüne · aynı dönemde takımda olmak yeterli",'sm-pl-es':S1,'sm-pl-it':S1,'sm-es-it':S1+JUV,'sm-pl-de':S1,'sm-es-de':S1,'sm-3lig':S1,'sm-it2':S1+JUV,'sm-es2':S1,'sm-tr-b5':S1,'sm-cl3':"Tüm zamanlar · 2026'ya kadar · Şampiyon Kulüpler Kupası dahil",
 'dg-0502':'Tüm zamanlar · üst düzey liglerde uzun süre oynamış'}
-SORU_={'ta-8198-985':"Cristiano Ronaldo'nun Manchester United'dan bir takım arkadaşı",'ta-3373-131':"Ronaldinho'nun Barcelona'dan bir takım arkadaşı",'ta-3207-11':"Thierry Henry'nin Arsenal'den bir takım arkadaşı",
+SORU_={'ta-197838-1003':"Jamie Vardy'nin Leicester City'den bir takım arkadaşı",'ta-8198-18544':"Cristiano Ronaldo'nun Al-Nassr'dan bir takım arkadaşı",'ta-21369-13':"Arda Turan'ın Atlético Madrid'den bir takım arkadaşı",'ta-845654-506':"Kenan Yıldız'ın Juventus'tan bir takım arkadaşı",'ta-8198-985':"Cristiano Ronaldo'nun Manchester United'dan bir takım arkadaşı",'ta-3373-131':"Ronaldinho'nun Barcelona'dan bir takım arkadaşı",'ta-3207-11':"Thierry Henry'nin Arsenal'den bir takım arkadaşı",
 'ta-3924-631':"Didier Drogba'nın Chelsea'den bir takım arkadaşı",'ta-861410-418':"Arda Güler'in Real Madrid'den bir takım arkadaşı",'ta-126414-46':"Hakan Çalhanoğlu'nun Inter'den bir takım arkadaşı",'sm-cl3':"Avrupa'nın en büyük kupasını en az 3 kez kazanmış bir futbolcu"}
 # 1000 sorunun veriden gelen 35'i; üretilen öteki kümeler (tekrar, eksik ya da sıkıcı) alınmaz
 SEC="""ck-ita3 ck-big6 ck-dort ck-dev4 sm-pl-es sm-pl-it sm-es-it sm-3lig sm-pl2 sm-tr-b5 sm-cl3 tr-mv100 tr-mvtur tr-suudi23
 ta-8198-985 ta-3373-131 ta-3207-11 ta-3924-631 ta-861410-418 ta-126414-46 ct-bar ct-mil ct-liv ct-che
 eu-kk-610-131 eu-kk-430-506 eu-kk-244-583 eu-kk-29-985 eu-kk-416-506 eu-kk-418-1049 eu-kk-762-31 eu-kk-162-418 eu-kk-631-583 eu-kk-36-244 eu-kk-141-610""".split()
+# 5'ten az cevaplı soruların yerine geçenler: python3 tools/binlik/uret.py 2 → sorular/binlik-2.txt
+SEC2="""tr-s-ben tr-s-por tr-s-aja tr-s-mon tr-s-bvb tr-s-spo tr-mil tr-int tr-new tr-nap tr-tot ct-int ct-ars ct-psg ct-bay
+ta-197838-1003 ta-8198-18544 ta-845654-506 ta-21369-13 sm-pl-de sm-es-de sm-es2 sm-it2 lu-ES1-eng lu-L1-eng lu-TR1-net lu-TR1-por dg-0502 dg-napoli
+eu-kk-610-985 eu-kk-610-5 eu-kk-244-631 eu-kk-244-11 eu-kk-162-131 eu-kk-162-985 eu-kk-383-131 eu-kk-294-418 eu-kk-294-583 eu-kk-720-631 eu-kk-720-418
+eu-kk-371-31 eu-kk-1050-13 eu-kk-281-418 eu-kk-336-985 eu-kk-141-244 eu-kk-114-294 eu-kk-405-631 eu-kk-33-27 eu-kk-130-506""".split()
 ATLA=[]
 NIS=[]
 PUAN={}

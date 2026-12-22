@@ -1,0 +1,46 @@
+# Elle yazılan sorular, 4. dosya: 5'ten az cevaplı soruların yerine geçenler. Çok bilinenden az bilinene sıralı (bkz. tools/bank/sirali.mjs).
+
+## golsevinci | Kendine has bir gol sevinciyle bilinen bir futbolcu | siu, kalp, takla, dans, maske…
+Cristiano Ronaldo, Kylian Mbappé, Mauro Icardi, Erling Haaland, Bafétimbi Gomis, Viktor Gyökeres, Gareth Bale, Antoine Griezmann, Paulo Dybala, Cole Palmer,
+Robert Lewandowski, Bebeto, Roger Milla, Jude Bellingham, Mohamed Salah, Mario Balotelli, Miroslav Klose, Pierre-Emerick Aubameyang, Luis Suárez, Peter Crouch,
+Raúl, Kaká, Éric Cantona, Alan Shearer, Gabriel Batistuta, Jürgen Klinsmann, Daniel Sturridge, Luca Toni, Nani, Roberto Firmino,
+Robbie Keane, Paul Gascoigne, Francesco Totti, Jesse Lingard, Marco Tardelli, Hugo Sánchez, Fabrizio Ravanelli, Tim Cahill, Robbie Fowler, Filippo Inzaghi,
+Carlos Tévez, Obafemi Martins, Emmanuel Adebayor, Julius Aghahowa, Brian Laudrup, Finidi George, Temuri Ketsbaia, Lomana LuaLua, Lee Sharpe, Kléber Pereira
+
+## sacstil | Saçıyla akıllara kazınan bir futbolcu | kıvırcık, boyalı, örgülü, kafanın yarısı kazılı…
+Carlos Valderrama, Ronaldo Nazário, Marouane Fellaini, David Luiz, Neymar, Paul Pogba, Taribo West, David Beckham, Carles Puyol, Roberto Baggio,
+Ronaldinho, Marek Hamšík, Marcelo, Ruud Gullit, Marc Cucurella, Djibril Cissé, Arturo Vidal, Abel Xavier, Fredrik Ljungberg, René Higuita,
+Raúl Meireles, Radja Nainggolan, Edgar Davids, Zlatan İbrahimović, Jack Grealish, Gareth Bale, Axel Witsel, Willian, Alex Song, Gervinho,
+Ümit Davala, Mattéo Guendouzi, Bacary Sagna, Rodrigo Palacio, Mario Balotelli, Claudio Caniggia, Pavel Nedvěd, Emmanuel Petit, Jorge Campos, Rigobert Song,
+Clarence Seedorf, Trifon Ivanov, Kevin Keegan, Chris Waddle, David Seaman, Rudi Völler, Nwankwo Kanu, Celestine Babayaro, Clint Mathis, Mário Jardel, Alexi Lalas, Barry Venison
+
+## kelfut | Kel ya da saçını kazıtmış haliyle hatırlanan bir futbolcu
+Zinédine Zidane, Ronaldo Nazário, Roberto Carlos, Arjen Robben, Fabien Barthez, Thierry Henry, Andrés Iniesta, Pepe, Jaap Stam, Felipe Melo,
+Esteban Cambiasso, Hasan Şaş, Martin Škrtel, Samuel Eto'o, Nicolas Anelka, Claude Makélélé, Éric Abidal, Juan Sebastián Verón, David Trezeguet, Lilian Thuram,
+Volkan Demirel, Nigel de Jong, Jan Koller, Pepe Reina, Vincent Kompany, William Gallas, Bobby Charlton, Thomas Gravesen, Simone Zaza, John Carew,
+Gianluca Vialli, Frédéric Kanouté, Pablo Zabaleta, Ashley Young, Sylvain Wiltord, Frank Leboeuf, Gökhan İnler, Mert Nobre, Sol Campbell, Alfredo Di Stéfano,
+Carsten Jancker, Attilio Lombardo, Jonjo Shelvey, Borja Valero, Yordan Letchkov, Wes Brown, Cris, Wes Morgan, Uwe Seeler, Grzegorz Lato, Aaron Mooy, Luigi Di Biagio
+
+## solakfut | Solak bir futbolcu | asıl ayağı sol
+Lionel Messi, Diego Maradona, Roberto Carlos, Mesut Özil, Arda Güler, Mohamed Salah, Arjen Robben, Erling Haaland, Gheorghe Hagi, Alex,
+Lamine Yamal, Gareth Bale, Ángel Di María, Robin van Persie, Antoine Griezmann, Sergen Yalçın, Romelu Lukaku, Lukas Podolski, Bukayo Saka, Rivaldo,
+Ryan Giggs, Raúl, Adriano Leite Ribeiro|Adriano|İmparator Adriano, Emre Belözoğlu, Phil Foden, David Silva, James Rodríguez, Paulo Dybala, Marcelo, Martin Ødegaard,
+Caner Erkin, Bernardo Silva, Riyad Mahrez, Hakim Ziyech, Dušan Tadić, Talisca, Jordi Alba, David Alaba, Patrice Évra, Ashley Cole,
+Cole Palmer, Raphinha, Giorgio Chiellini, Theo Hernández, Michael Olise, Dušan Vlahović, Hulk, Ferenc Puskás, Hristo Stoichkov, Davor Šuker,
+Antony, Dejan Kulusevski, Hakan Ünsal, Abdullah Ercan, Yusuf Yazıcı, Adrien Rabiot, Andrew Robertson, Marc Cucurella, Alejandro Grimaldo, Federico Dimarco,
+Alessandro Bastoni, Nuno Mendes, Gabriel Magalhães, Aymeric Laporte, Filip Kostić, Luke Shaw, Alex Sandro, Fábio Coentrão, Aleksandar Kolarov, Harry Kewell,
+Bixente Lizarazu, Siniša Mihajlović, Uğur Boral, John Arne Riise, José Antonio Reyes, Álvaro Recoba, Emmanuel Petit, Fernando Redondo, Giovanni van Bronckhorst, Thomas Vermaelen,
+İsmail Köybaşı, Marcos Rojo, Thomas Lemar, Geoffrey Kondogbia, Stewart Downing, Carlos Vela, Rivelino, Francisco Gento, Wolfgang Overath, Graeme Le Saux
+
+## yorumcufut | Futbolu bıraktıktan sonra televizyonda yorumculuk yapmış biri | futbolcu geçmişi olmalı
+Rıdvan Dilmen, Thierry Henry, Gary Neville, Nihat Kahveci, Tümer Metin, Sergen Yalçın, Gary Lineker, Jamie Carragher, Erman Toroğlu, Roy Keane,
+Alan Shearer, Rio Ferdinand, Micah Richards, Metin Tekin, Sinan Engin, Serhat Akın, Ümit Özat, Peter Crouch, Michael Owen, Ian Wright,
+Bastian Schweinsteiger, Oliver Kahn, Lothar Matthäus, Mustafa Denizli, Feyyaz Uçar, Batuhan Karadeniz, Evren Turhan, Ali Gültiken, Christian Vieri, Antonio Cassano,
+Graeme Souness, Alessandro Del Piero, Peter Schmeichel, Steve McManaman, Per Mertesacker, Marco van Basten, Ruud Gullit, Guti, Bixente Lizarazu, Christophe Dugarry,
+İlker Yağcıoğlu, Selçuk Yula, Abdülkerim Durmaz, Engin Verel, Jamie Redknapp, Paul Merson, Ally McCoist, Martin Keown, Jorge Valdano, Christoph Kramer,
+Giuseppe Bergomi, Mehmet Scholl, Clint Dempsey, Landon Donovan, Dion Dublin, Matt Le Tissier, Jermaine Jenas, Alan Hansen, Andy Gray, Lee Dixon, Alexi Lalas, Chris Kamara, Daniele Adani
+
+## emekliforma | Forma numarası bir kulüpte onun için emekli edilmiş bir futbolcu | numara sonradan geri dönmüş olabilir
+Diego Maradona, Paolo Maldini, Javier Zanetti, Jude Bellingham, Johan Cruyff, Pelé, Roberto Baggio, Franco Baresi, Bobby Moore, Davide Astori,
+Giacinto Facchetti, Marc-Vivien Foé, Emiliano Sala, Luigi Riva|Gigi Riva, Miklós Fehér, Ferenc Puskás, Aldair, Andrés Escobar, Piermario Morosini, Cobi Jones,
+Igor Protti, Dylan Tombides, Naoki Matsuda, Vittorio Mero

@@ -45,7 +45,8 @@ Kulüp, ülke ve ödül listesi `params.mjs` içindedir. Yeni kulüp eklemek tek
 `s = w/Σw`, puan `r = 33.3·log10(1/s)` (10–100). Her 10 kat nadirlik ≈ 33 puan. Oyundaki "1/N"
 göstergesi `10^(r/33.3)`. Bankadaki `r` cevabın listedeki sırasından ve
 listenin uzunluğundan bağımsız. Oyun bunu gösterirken soru içinde açar: en az bilinen cevap her soruda 100 puan
-verir, en bilinenin puanı aynı kalır (`index.html` → `scoreOf`).
+verir, en bilinenin puanı aynı kalır. Boş kalan kademeye en yakın cevap çekilir, sıra bozulmaz; o yüzden her sorunun
+en az 5 cevabı olmalı (`index.html` → `puanlar`).
 
 Normal soru: en az 15 cevap ve puanı 50'nin altında en az 5 cevap. Gerisi Niş.
 
