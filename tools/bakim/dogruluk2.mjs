@@ -46,7 +46,7 @@ const E={
 "alman3b":"Reinhard Saftig|Saftig=74;Reiner Hollmann|Hollmann=66;Sigi Held|Siegfried Held|Held=80;Hans-Peter Briegel|Briegel=64;Holger Osieck|Osieck=70;Friedel Rausch|Rausch=92",
 "trgk":"Cenk Gönen=50;Hakan Arıkan=66;Fevzi Tuncay=62",
 "ikiulke":"Brahim Díaz=30;Iñaki Williams=34;Nacer Chadli=60;Geoffrey Kondogbia=58;Houssem Aouar=62;Zvonimir Boban=50;Alen Bokšić=66;Raimundo Orsi|Orsi=92;Josef Bican|Bican=84",
-"sm-it2":"Giovanni Ferrari=90;Tarcisio Burgnich|Burgnich=80;Pietro Paolo Virdis|Virdis=84;Carlo Ancelotti=40;Claudio Garella|Garella=92;Massimo Mauro=90;Giuseppe Galderisi|Galderisi=92;Aldo Maldera|Maldera=93;Giorgio Ghezzi|Ghezzi=95;Sergio Cervato|Cervato=95;Luigi Allemandi|Allemandi=97;Guglielmo Gabetto|Gabetto=96",
+"sm-it2":"Giovanni Ferrari=90;Tarcisio Burgnich|Burgnich=80;Pietro Paolo Virdis|Virdis=84;Carlo Ancelotti=40;Claudio Garella|Garella=92;Massimo Mauro=90;Giuseppe Galderisi|Galderisi=92;Aldo Maldera|Maldera=93;Giorgio Ghezzi|Ghezzi=95;Sergio Cervato|Cervato=95;Guglielmo Gabetto|Gabetto=96",
 "hc-real":"Jacinto Quincoces|Quincoces=95;Enrique Fernández Viola|Enrique Fernández=94;Paco Bru=98",
 "hc-barca":"Josep Samitier=78;Lucien Muller=88;Joaquim Rifé|Rifé=86;Laureano Ruiz=90;Salvador Artigas=88;Enrique Fernández Viola|Enrique Fernández=94;Roque Olsen=92;Josep Planas=97",
 "hc-mu":"Jimmy Murphy=74;Walter Crickmer|Crickmer=88;Scott Duncan=92;Herbert Bamlett|Bamlett=95;Lal Hilditch|Hilditch=97;John Chapman=94",
