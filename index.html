@@ -852,7 +852,7 @@ $('dForm').onsubmit=e=>{e.preventDefault();const q=denemeSorusu(),t=$('dAns').va
   Sahne.oyna(Sahne.sec(sevNo(x.tier.k),q,r.i).k,()=>{
     $('dLis').innerHTML=sat(ad,x,'Senin cevabın')+sat(o.a,o,nadirdi?'En bilinen cevap':'En nadir cevap');
     $('dYazi').innerHTML=nadirdi?`<b>En nadir cevabı buldun.</b> Çoğu kişi ${esc(az.a)} yazardı.`:`İkisi de doğru. ${esc(en.a)} daha az kişinin aklına gelir, o yüzden daha çok puan verir.`;
-    $('dForm').classList.add('hide');$('dGec').classList.add('hide');$('dSon').classList.remove('hide');show('sD');$('dBasla').focus({preventScroll:true})})};
+    $('dForm').classList.add('hide');$('dGec').classList.add('hide');$('dSon').classList.remove('hide');show('sD');$('dBasla').focus({preventScroll:true})},x.tier.name)};
 // ================= MEYDAN OKUMA =================
 // Rakibin maçı bağlantının içinde taşınır, sunucu yoktur: #m=1.gün.sorular.cevaplar.ad
 // Sorular ve cevaplar sıra numarasıyla değil adın özetiyle yazılır: banka güncellense de doğru soruyu bulur, bağlantıya bakan cevabı okuyamaz.
