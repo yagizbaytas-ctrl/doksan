@@ -11,6 +11,7 @@ button,input{font:inherit;color:inherit}button{border:0;background:none;padding:
 :focus-visible{outline:3px solid currentColor;outline-offset:3px}
 [hidden]{display:none!important}
 #c{position:fixed;inset:0;width:100%;height:100%}
+#per{position:fixed;top:0;left:0;right:0;height:100vh;pointer-events:none}
 .ek{position:fixed;inset:0;max-width:480px;margin:auto;padding:calc(14px + env(safe-area-inset-top)) 20px calc(18px + env(safe-area-inset-bottom));display:flex;flex-direction:column;opacity:0;visibility:hidden;transition:opacity .25s,visibility 0s .25s}
 .ek.ac{opacity:1;visibility:visible;transition-delay:0s}
 h1{font:900 clamp(84px,29vw,132px)/.8 var(--B);letter-spacing:-.015em;margin-top:6px}
@@ -32,7 +33,7 @@ form .dug{width:auto;padding:0 22px;min-height:58px}
 .sal{animation:sal .3s}@keyframes sal{25%{transform:translateX(-7px)}60%{transform:translateX(6px)}}
 .mer{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;align-items:end;margin-top:16px}
 .mer canvas{width:100%;display:block;outline:2px solid var(--kag);outline-offset:-2px}
-.uc{display:flex;justify-content:space-between;font-weight:800;font-size:17px;margin-top:6px}.uc b{background:rgba(20,14,18,.62);color:#fff;padding:2px 8px;border-radius:3px}
+.mer b{display:block;background:rgba(20,14,18,.72);color:#fff;font:800 clamp(16px,4.9vw,20px)/1 var(--B);text-align:center;padding:4px 0 5px;white-space:nowrap}
 #son1{padding-left:0;padding-right:0;padding-bottom:0}#son1 .ust2{padding:0 20px}
 #sev,#gSev{font-size:19px;font-weight:800}
 #ad,#gAd{font:900 clamp(46px,14.5vw,64px)/.86 var(--B);margin-top:3px;text-wrap:balance}
@@ -54,9 +55,9 @@ form .dug{width:auto;padding:0 22px;min-height:58px}
 .ses{min-width:80px;min-height:44px;font-weight:700;text-align:right}
 .alt2{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}.kd{min-height:52px;border-radius:6px;font:800 24px/1 var(--B);background:rgba(20,14,18,.72);color:#fff;padding:0 10px}
 .dug small{display:block;font:700 16px/1.2 "Sofia Sans",sans-serif;margin-top:2px}.dug{padding:7px 14px 8px}
-.haf{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;background:rgba(20,14,18,.72);color:#fff;padding:9px 10px 8px;border-radius:0 4px 4px 4px}.haf[hidden]{display:none}.haf div{text-align:center;font:800 17px/1 var(--B)}.haf canvas,.haf i{display:block;width:100%;aspect-ratio:1/1.12;margin-bottom:4px;border-radius:2px}.haf i{background:rgba(255,247,230,.16)}.haf .bu i,.haf .bu canvas{outline:2px solid var(--dug);outline-offset:0}
+.haf{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;align-self:flex-start;width:208px;background:rgba(20,14,18,.72);color:#fff;padding:9px 10px 8px;border-radius:0 4px 4px 4px}.haf[hidden]{display:none}.haf div{text-align:center;font:800 17px/1 var(--B)}.haf i{display:block;width:100%;aspect-ratio:1;margin-bottom:4px;border-radius:2px}.haf i{background:rgba(255,247,230,.16)}.haf .bu i{outline:2px solid var(--dug);outline-offset:1px}
 .ser{font-weight:800;font-size:17px;margin-top:12px;align-self:flex-start;background:rgba(20,14,18,.72);color:#fff;padding:4px 10px;border-radius:4px 4px 0 0}.ser:empty{display:none}
-.alts{display:flex;gap:8px;justify-content:space-between}.alts .pas{flex:0 1 auto}.pas[aria-pressed=true]{background:var(--dug);color:#241708}.pas:disabled{display:none}
+.alts{display:flex;gap:8px;justify-content:space-between;margin-top:11px}#sQ:has(#choices:not(.hide)) .alts{display:none}#dGec{margin-top:16px}.alts .pas{flex:0 1 auto}.pas[aria-pressed=true]{background:var(--dug);color:#241708}.pas:disabled{display:none}
 .oyk{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.oyk span{background:rgba(20,14,18,.62);color:#fff;border-radius:4px;padding:4px 10px;font-weight:700;font-size:16px}.oyk .cv{background:var(--kag);color:#241708}
 .krem{background:var(--kag);color:#241708;overflow:auto}
 .pan{background:var(--kag);color:#241708;margin:0 -20px calc(-18px - env(safe-area-inset-bottom));padding:16px 20px calc(18px + env(safe-area-inset-bottom))}
@@ -67,11 +68,11 @@ form .dug{width:auto;padding:0 22px;min-height:58px}
 .notk{font-size:16px;line-height:1.25;color:#5B4B39;margin-top:12px}
 .tb{list-style:none;padding:0;margin:4px 0 14px}.tb li{display:grid;grid-template-columns:30px 1fr auto auto;gap:0 10px;align-items:baseline;padding:7px 0;border-top:2px solid rgba(36,23,8,.16)}.tb li:first-child{border:0}.tb b{font:900 28px/1 var(--B)}.tb em{font:900 30px/1 var(--B);min-width:52px;text-align:right}.tb i{font:800 19px/1 var(--B);color:#5B4B39;font-style:normal}.tb small{grid-column:2/-1;font-size:16px;color:#5B4B39;line-height:1.2}.tb .ben{background:#FFE08A;margin:0 -20px;padding-left:20px;padding-right:20px}.tb .tek{color:#A3122B;font-weight:800}
 .bas2{font:900 clamp(46px,14.5vw,64px)/.88 var(--B);text-wrap:balance}
-.al h3{font:900 28px/1 var(--B);margin:18px 0 7px}.alg{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.alg button{text-align:left;font:800 19px/1.05 var(--B)}.alg canvas{display:block;width:100%;margin-bottom:5px}.alg button:disabled{color:#6A5B49;cursor:default}.alg button:disabled canvas{filter:grayscale(1) brightness(.3)}
+.al h3{font:900 28px/1 var(--B);margin:18px 0 7px}.alg{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.alg button{text-align:left;font:800 19px/1.05 var(--B)}.alg canvas{display:block;width:100%;margin-bottom:5px}.alg small{display:block;font:700 15px/1.2 "Sofia Sans",sans-serif;color:#5B4B39}.als{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}.als i{aspect-ratio:1;background:#F3E9D3 top/cover}.alg{align-items:start}
 .kagit{display:block;max-width:100%;max-height:calc(100% - 4px);margin:auto;box-shadow:0 6px 0 rgba(0,0,0,.35)}.kab{flex:1;min-height:0;display:flex;margin:8px 0 16px}
 #pays{color:#fff}
 .an{grid-template-columns:repeat(var(--n,7),1fr)}
-@media (max-height:700px){.ser{margin-top:9px}.mer{margin-top:10px}.alt2{margin-top:10px}.haf canvas,.haf i{aspect-ratio:1/.8}}
+@media (max-height:700px){.ser{margin-top:9px}.mer{margin-top:10px}.alt2{margin-top:10px}.haf i{aspect-ratio:1/.8}}
 /* ---------- oyunun ek parçaları ---------- */
 .hide{display:none!important}
 .ek{overflow-y:auto;scrollbar-width:none}.ek::-webkit-scrollbar{display:none}
@@ -99,7 +100,7 @@ form .dug{width:auto;padding:0 22px;min-height:58px}
 @media (max-height:700px){.sg button{min-height:42px}.sg{gap:5px 12px;margin-bottom:9px}.kodu{font-size:76px}.tumu div{max-height:22vh}.pan{padding-top:12px}.tb li{padding:5px 0}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 /* ---------- seri: yedek oyuncu, bağlantı yapıştırma ---------- */
-.haf i.yed{display:flex;align-items:center;justify-content:center;font:700 11px/1 "Sofia Sans",sans-serif;font-style:normal;outline:2px dashed rgba(255,247,230,.6);outline-offset:-2px}
+.haf i.yed{outline:2px dashed rgba(255,247,230,.6);outline-offset:-2px}
 .cizgi{min-height:44px;font-weight:700;text-decoration:underline;text-underline-offset:3px;width:100%}
 #ekleKart{margin-top:8px}#ekleKart>div{max-height:none}#ekleKart ol{padding-left:22px;margin:0 0 12px}#ekleKart .kd{width:100%}
 /* ---------- deneme sorusu ---------- */
@@ -111,3 +112,12 @@ form .dug{width:auto;padding:0 22px;min-height:58px}
 .kiy{list-style:none;padding:0;margin:0}.kiy li{border-top:2px solid rgba(36,23,8,.16);padding:8px 0}.kiy li:first-child{border:0}.kiy small{font-size:16px;color:#5B4B39;line-height:1.2}.kiy p{display:grid;grid-template-columns:1fr auto;gap:0 12px;margin:3px 0 0;overflow-wrap:anywhere}.kiy em{font:900 24px/1 var(--B)}
 #gRakip:empty{display:none}#gRakip{border-top:2px solid rgba(36,23,8,.16);padding:8px 0 2px;margin-bottom:6px;font-size:17px;overflow-wrap:anywhere}#gRakip b{font-weight:800}
 #btnDailyShare.kd{min-height:52px}
+/* ---------- gol ekranı: zor seviyelerde seviye adı büyük, soru geçilince puan yok ---------- */
+#gSev{font:800 26px/1 var(--B)}
+#sG[data-sv="3"] #gSev{font:900 clamp(64px,21vw,92px)/.84 var(--B)}#sG[data-sv="4"] #gSev{font:900 clamp(78px,26vw,116px)/.84 var(--B);animation:buyu .45s cubic-bezier(.2,1.5,.4,1)}
+@keyframes buyu{from{transform:scale(.55);opacity:0}}#gSev{transform-origin:0 60%}
+#sG:is([data-sv="3"],[data-sv="4"]) #gAd{font-size:clamp(32px,9.8vw,42px);line-height:.95;margin-top:6px}#sG:is([data-sv="3"],[data-sv="4"]) .pu b{font-size:clamp(62px,19vw,84px)}
+#sG[data-sv=yok] .pu,#sG[data-sv=yok] #gYazi{display:none}#gOrn:empty{display:none}#gOrn{margin:2px 0 8px}#gOrn li:first-child{border:0}
+.krem .kd{background:#241708}
+@media (max-height:700px){#sQ h2{font-size:clamp(30px,8.8vw,36px)}#sQ .ust{margin-bottom:2px}#sQ form{margin-top:10px}#sQ .sur{margin-top:12px}}
+@media (max-height:600px){h1{font-size:clamp(64px,23vw,84px)}#sEnter .kur{font-size:17px;margin-top:8px}#sEnter .kd{font-size:21px}#sEnter .ust{margin-bottom:0}}
