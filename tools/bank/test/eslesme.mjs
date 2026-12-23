@@ -23,6 +23,14 @@ const DENEME = {
   'ct-che': { 'obi mikel': 'Mikel John Obi', 'drogba': 'Didier Drogba', 'ake': 'Nathan Aké' },
   'eu-kk-610-131': { 'de boer': '?', 'frenkie de jong': 'Frenkie de Jong', 'kruyf': 'Johan Cruyff' },
   'eu-kk-506-46': { 'baggio': 'Roberto Baggio', 'kapello': null },
+  // oynadığı ya da çalıştırdığı kulüpler
+  'oc-gerrard': { 'galaxy': 'LA Galaxy', 'glasgow rangers': 'Rangers', 'al ettifaq': 'Al-Ittifaq', 'al ittihad': null },
+  'oc-lenrique': { 'sporting gijon': 'Sporting Gijón', 'selta vigo': 'Celta Vigo', 'atletico madrid': null },
+  'oc-schuster': { 'şahtar': 'Shakhtar Donetsk', 'fortuna köln': 'Fortuna Köln', 'köln': 'Köln' },
+  'oc-klinsmann': { 'stuttgart': 'Stuttgart', 'stuttgarter kickers': 'Stuttgarter Kickers' },
+  'oc-mascherano': { 'inter miami': 'Inter Miami', 'inter': null, 'river': 'River Plate' },
+  'kl-mane': { 'el nasr': 'Al-Nassr' },
+  'kl-kante': { 'al ittihad': 'Al-Ittihad', 'lester': 'Leicester City', 'inter': null },
   // başka birinin / başka kulübün tam adı bu sorudaki benzerine sayılmasın
   'trcup': { '1461 trabzon': null, 'trabzonspor': 'Trabzonspor' },
   'villa': { 'york city': null, 'new york city': 'New York City' },

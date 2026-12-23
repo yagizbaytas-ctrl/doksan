@@ -1,0 +1,138 @@
+# "Oynadığı ya da çalıştırdığı kulüp" ve "oynadığı kulüp" soruları. Kulüpler Wikidata (P54, P6087) ile karşılaştırıldı, 2026'daki değişiklikler haberlerden doğrulandı.
+# B takımları ve altyapı yazılmadı. Biçim: tools/bank/sirali.mjs
+
+## oc-gerrard | Steven Gerrard'ın oynadığı ya da çalıştırdığı bir kulüp | Futbolcu ya da hoca olarak
+Liverpool, Aston Villa, Rangers, LA Galaxy, Al-Ittifaq|Al Ettifaq|Ettifaq
+## oc-guardiola | Pep Guardiola'nın oynadığı ya da çalıştırdığı bir kulüp | Futbolcu ya da hoca olarak
+Manchester City, Barcelona, Bayern Münih, Roma, Brescia, !Al-Ahli|al ahli|al ahli doha, Dorados|Dorados de Sinaloa|Sinaloa
+## oc-rooney | Wayne Rooney'nin oynadığı ya da çalıştırdığı bir kulüp | Futbolcu ya da hoca olarak
+Manchester United, Everton, Derby County, DC United, Birmingham City, Plymouth Argyle
+## oc-xabi | Xabi Alonso'nun oynadığı ya da çalıştırdığı bir kulüp | Futbolcu ya da hoca olarak, 2026'ya kadar
+Real Madrid, Liverpool, Bayer Leverkusen, Bayern Münih, Chelsea, Real Sociedad, Eibar
+## oc-gattuso | Gennaro Gattuso'nun oynadığı ya da çalıştırdığı bir kulüp | Futbolcu ya da hoca olarak, 2026'ya kadar
+Milan, Napoli, Marsilya, Valencia, Lazio, Rangers, Hajduk Split, Salernitana, Perugia, Palermo, Sion, Pisa, OFI Girit|OFI|OFI Crete
+## oc-seedorf | Clarence Seedorf'un oynadığı ya da çalıştırdığı bir kulüp | Futbolcu ya da hoca olarak, 2026'ya kadar
+Milan, Real Madrid, Ajax, Inter, Botafogo, Sampdoria, Deportivo La Coruña, Corinthians, Shenzhen|Shenzhen FC
+## oc-pinzaghi | Filippo Inzaghi'nin oynadığı ya da çalıştırdığı bir kulüp | Futbolcu ya da hoca olarak, 2026'ya kadar
+Milan, Juventus, Bologna, Atalanta, Parma, Salernitana, Venezia, Benevento, Brescia, Piacenza, Palermo, Pisa, Hellas Verona, Reggina, Leffe
+## oc-sinzaghi | Simone Inzaghi'nin oynadığı ya da çalıştırdığı bir kulüp | Futbolcu ya da hoca olarak, 2026'ya kadar
+Inter, Lazio, Al Hilal, Piacenza, Sampdoria, Atalanta, Novara, Carpi, Lumezzane, Brescello
+## oc-motta | Thiago Motta'nın oynadığı ya da çalıştırdığı bir kulüp | Futbolcu ya da hoca olarak, 2026'ya kadar
+PSG, Inter, Juventus, Barcelona, Bologna, Atlético Madrid, Genoa, Spezia
+## oc-vieira | Patrick Vieira'nın oynadığı ya da çalıştırdığı bir kulüp | Futbolcu ya da hoca olarak, 2026'ya kadar
+Arsenal, Inter, Juventus, Manchester City, Crystal Palace, Milan, Nice, New York City, Strasbourg, Genoa, Cannes|as cannes
+## oc-gullit | Ruud Gullit'in oynadığı ya da çalıştırdığı bir kulüp | Futbolcu ya da hoca olarak
+Milan, Chelsea, PSV, Feyenoord, Newcastle United, Sampdoria, LA Galaxy, Terek Grozni|Terek|Akhmat Grozny|Terek Grozny, Haarlem|HFC Haarlem
+## oc-koeman | Ronald Koeman'ın oynadığı ya da çalıştırdığı bir kulüp | Futbolcu ya da hoca olarak
+Barcelona, Ajax, PSV, Feyenoord, Everton, Valencia, Southampton, Benfica, Groningen, AZ, Vitesse|vitesse arnhem
+## oc-rijkaard | Frank Rijkaard'ın oynadığı ya da çalıştırdığı bir kulüp | Futbolcu ya da hoca olarak
+Milan, Barcelona, Galatasaray, Ajax, Real Zaragoza, Sparta Rotterdam, Sporting
+## oc-gunes | Şenol Güneş'in oynadığı ya da çalıştırdığı bir kulüp | Futbolcu ya da hoca olarak
+Trabzonspor, Beşiktaş, Bursaspor, FC Seoul|seul|seoul, Antalyaspor, İstanbulspor, Sakaryaspor, Boluspor, Akçaabat Sebatspor
+## oc-buruk | Okan Buruk'un oynadığı ya da çalıştırdığı bir kulüp | Futbolcu ya da hoca olarak, 2026'ya kadar
+Galatasaray, Inter, Başakşehir, Beşiktaş, Akhisarspor, Çaykur Rizespor, Göztepe, Sivasspor, Gaziantepspor, Elazığspor
+## oc-kocaman | Aykut Kocaman'ın oynadığı ya da çalıştırdığı bir kulüp | Futbolcu ya da hoca olarak
+Fenerbahçe, Konyaspor, Sakaryaspor, Başakşehir, İstanbulspor, Ankaraspor|Osmanlıspor, Malatyaspor, Giresunspor
+## oc-nsahin | Nuri Şahin'in oynadığı ya da çalıştırdığı bir kulüp | Futbolcu ya da hoca olarak, 2026'ya kadar
+Borussia Dortmund, Real Madrid, Antalyaspor, Liverpool, Başakşehir, Feyenoord, Werder Bremen
+## oc-rvp | Robin van Persie'nin oynadığı ya da çalıştırdığı bir kulüp | Futbolcu ya da hoca olarak, 2026'ya kadar
+Arsenal, Manchester United, Fenerbahçe, Feyenoord, Heerenveen
+## oc-gvb | Giovanni van Bronckhorst'un oynadığı ya da çalıştırdığı bir kulüp | Futbolcu ya da hoca olarak, 2026'ya kadar
+Beşiktaş, Barcelona, Feyenoord, Arsenal, Rangers, Guangzhou City|Guangzhou R&F|Guangzhou, RKC Waalwijk
+## oc-solskjaer | Ole Gunnar Solskjær'in oynadığı ya da çalıştırdığı bir kulüp | Futbolcu ya da hoca olarak
+Manchester United, Beşiktaş, Molde, Cardiff City, Clausenengen
+## oc-montella | Vincenzo Montella'nın oynadığı ya da çalıştırdığı bir kulüp | Futbolcu ya da hoca olarak
+Roma, Adana Demirspor, Milan, Fiorentina, Sampdoria, Sevilla, Catania, Fulham, Genoa, Empoli
+## oc-klinsmann | Jürgen Klinsmann'ın oynadığı ya da çalıştırdığı bir kulüp | Futbolcu ya da hoca olarak
+Bayern Münih, Tottenham, Inter, Stuttgart, Monaco, Hertha Berlin, Sampdoria, Stuttgarter Kickers|kickers, Orange County
+## oc-matthaus | Lothar Matthäus'un oynadığı ya da çalıştırdığı bir kulüp | Futbolcu ya da hoca olarak
+Bayern Münih, Inter, Borussia Mönchengladbach, Partizan, Rapid Wien, New York Red Bulls|MetroStars|New York MetroStars, Maccabi Netanya|netanya, Athletico Paranaense
+## oc-schuster | Bernd Schuster'in oynadığı ya da çalıştırdığı bir kulüp | Futbolcu ya da hoca olarak
+Real Madrid, Barcelona, Beşiktaş, Atlético Madrid, Bayer Leverkusen, Getafe, Köln, Shakhtar Donetsk|Şahtar Donetsk|shakhtar|sahtar, Málaga, Levante, Dalian Yifang, Xerez, Pumas, Fortuna Köln
+## oc-keane | Roy Keane'in oynadığı ya da çalıştırdığı bir kulüp | Futbolcu ya da hoca olarak
+Manchester United, Nottingham Forest, Celtic, Sunderland, Ipswich Town, Cobh Ramblers|cobh
+## oc-carrick | Michael Carrick'in oynadığı ya da çalıştırdığı bir kulüp | Futbolcu ya da hoca olarak, 2026'ya kadar
+Manchester United, Tottenham, Middlesbrough, West Ham United, Birmingham City, Swindon Town
+## oc-cannavaro | Fabio Cannavaro'nun oynadığı ya da çalıştırdığı bir kulüp | Futbolcu ya da hoca olarak, 2026'ya kadar
+Real Madrid, Juventus, Inter, Napoli, Parma, Guangzhou Evergrande, Al-Nassr, Udinese, Dinamo Zagreb, Benevento, !Al-Ahli|al ahli|al ahli dubai|Shabab Al-Ahli, Tianjin Quanjian|Tianjin Tianhai|Tianjin
+## oc-nesta | Alessandro Nesta'nın oynadığı ya da çalıştırdığı bir kulüp | Futbolcu ya da hoca olarak, 2026'ya kadar
+Milan, Lazio, Monza, Perugia, Frosinone, CF Montréal|Montreal Impact, Miami FC, Reggiana, Chennaiyin|Chennaiyin FC|Chennai
+## oc-blanc | Laurent Blanc'ın oynadığı ya da çalıştırdığı bir kulüp | Futbolcu ya da hoca olarak, 2026'ya kadar
+PSG, Manchester United, Barcelona, Marsilya, Inter, Lyon, Bordeaux, Montpellier, Napoli, Al-Ittihad|al ittihad|ittihad, Auxerre, Saint-Étienne, Al-Rayyan, Nîmes
+## oc-deschamps | Didier Deschamps'ın oynadığı ya da çalıştırdığı bir kulüp | Futbolcu ya da hoca olarak, 2026'ya kadar
+Juventus, Marsilya, Chelsea, Monaco, Valencia, Nantes, Bordeaux
+## oc-pochettino | Mauricio Pochettino'nun oynadığı ya da çalıştırdığı bir kulüp | Futbolcu ya da hoca olarak, 2026'ya kadar
+Tottenham, PSG, Chelsea, Manchester United, Espanyol, Southampton, Bordeaux, Newell's Old Boys
+## oc-lenrique | Luis Enrique'nin oynadığı ya da çalıştırdığı bir kulüp | Futbolcu ya da hoca olarak, 2026'ya kadar
+Barcelona, PSG, Real Madrid, Roma, Celta Vigo, Sporting Gijón
+## oc-kompany | Vincent Kompany'nin oynadığı ya da çalıştırdığı bir kulüp | Futbolcu ya da hoca olarak, 2026'ya kadar
+Manchester City, Bayern Münih, Burnley, Anderlecht, Hamburg
+## oc-kluivert | Patrick Kluivert'in oynadığı ya da çalıştırdığı bir kulüp | Futbolcu ya da hoca olarak
+Barcelona, Ajax, Milan, Newcastle United, Adana Demirspor, Valencia, PSV, Lille
+## oc-stam | Jaap Stam'ın oynadığı ya da çalıştırdığı bir kulüp | Futbolcu ya da hoca olarak
+Manchester United, Milan, Lazio, PSV, Ajax, Feyenoord, Reading, PEC Zwolle, Willem II, FC Cincinnati|cincinnati, Cambuur
+## oc-fdeboer | Frank de Boer'in oynadığı ya da çalıştırdığı bir kulüp | Futbolcu ya da hoca olarak
+Ajax, Barcelona, Galatasaray, Inter, Crystal Palace, Rangers, Atlanta United, Al-Rayyan, Al Jazira|al-jazira|aljazira, Al-Shamal|al shamal
+## oc-kovac | Niko Kovač'ın oynadığı ya da çalıştırdığı bir kulüp | Futbolcu ya da hoca olarak, 2026'ya kadar
+Bayern Münih, Borussia Dortmund, Eintracht Frankfurt, Monaco, Wolfsburg, Hertha Berlin, Bayer Leverkusen, Hamburg, Red Bull Salzburg
+## oc-klopp | Jürgen Klopp'un oynadığı ya da çalıştırdığı bir kulüp | Amatör yılları da sayılır
+Liverpool, Borussia Dortmund, Mainz 05, Eintracht Frankfurt, Rot-Weiss Frankfurt|rot weiss, Pforzheim|1. fc pforzheim, Viktoria Sindlingen|sindlingen
+## oc-mascherano | Javier Mascherano'nun oynadığı ya da çalıştırdığı bir kulüp | Futbolcu ya da hoca olarak, 2026'ya kadar
+Barcelona, Liverpool, Inter Miami, River Plate, West Ham United, Corinthians, Estudiantes, Hebei China Fortune|Hebei|Hebei FC
+## oc-acole | Ashley Cole'un oynadığı ya da çalıştırdığı bir kulüp | Futbolcu ya da hoca olarak, 2026'ya kadar
+Chelsea, Arsenal, Roma, LA Galaxy, Derby County, Crystal Palace, Cesena
+## oc-alex | Alex de Souza'nın oynadığı ya da çalıştırdığı bir kulüp | Futbolcu ya da hoca olarak
+Fenerbahçe, Antalyaspor, Cruzeiro, Palmeiras, Coritiba, Flamengo, Parma, Avaí, Operário|operario|operario ferroviario
+
+## kl-arteta | Mikel Arteta'nın oynadığı bir kulüp | Altyapı ve B takımı sayılmaz
+Arsenal, Everton, PSG, Rangers, Real Sociedad
+## kl-debruyne | Kevin De Bruyne'nin oynadığı bir kulüp | 2026'ya kadar
+Manchester City, Napoli, Chelsea, Wolfsburg, Werder Bremen, Genk
+## kl-kante | N'Golo Kanté'nin oynadığı bir kulüp | 2026'ya kadar
+Chelsea, Fenerbahçe, Leicester City, Al-Ittihad|al ittihad|ittihad, Caen, Boulogne|us boulogne
+## kl-mane | Sadio Mané'nin oynadığı bir kulüp | 2026'ya kadar
+Liverpool, Al-Nassr, Bayern Münih, Southampton, Red Bull Salzburg, Metz
+## kl-walker | Kyle Walker'ın oynadığı bir kulüp | 2026'ya kadar
+Manchester City, Tottenham, Milan, Burnley, Aston Villa, Sheffield United, Queens Park Rangers, Northampton Town|northampton
+## kl-tsilva | Thiago Silva'nın oynadığı bir kulüp | 2026'ya kadar
+PSG, Chelsea, Milan, Fluminense, Porto, Dinamo Moskova, Juventude
+## kl-vidal | Arturo Vidal'in oynadığı bir kulüp | 2026'ya kadar
+Juventus, Barcelona, Bayern Münih, Inter, Bayer Leverkusen, Flamengo, Colo-Colo, Athletico Paranaense
+## kl-mkhitaryan | Henrikh Mkhitaryan'ın oynadığı bir kulüp | 2026'ya kadar
+Manchester United, Inter, Borussia Dortmund, Arsenal, Roma, Shakhtar Donetsk|Şahtar Donetsk|shakhtar|sahtar, Pyunik, Metalurh Donetsk|Metalurg Donetsk
+## kl-pjanic | Miralem Pjanić'in oynadığı bir kulüp | 2026'ya kadar
+Juventus, Roma, Beşiktaş, Barcelona, Lyon, CSKA Moskova, Metz, Sharjah|al sharjah|şarika
+## kl-perisic | Ivan Perišić'in oynadığı bir kulüp | 2026'ya kadar
+Inter, Bayern Münih, Tottenham, Borussia Dortmund, PSV, Wolfsburg, Hajduk Split, Club Brugge, Sochaux, Roeselare|ksv roeselare
+## kl-vandersar | Edwin van der Sar'ın oynadığı bir kulüp | Futbolu bıraktıktan sonra döndüğü maç da sayılır
+Manchester United, Ajax, Juventus, Fulham, Noordwijk|vv noordwijk
+## kl-owen | Michael Owen'ın oynadığı bir kulüp |
+Liverpool, Real Madrid, Manchester United, Newcastle United, Stoke City
+## kl-ferdinand | Rio Ferdinand'ın oynadığı bir kulüp | Kiralık gittikleri de sayılır
+Manchester United, Leeds United, West Ham United, Queens Park Rangers, Bournemouth
+## kl-cantona | Eric Cantona'nın oynadığı bir kulüp | Kiralık gittikleri de sayılır
+Manchester United, Leeds United, Marsilya, Auxerre, Montpellier, Bordeaux, Nîmes, Martigues
+## kl-adriano | İmparator Adriano'nun oynadığı bir kulüp | Kiralık gittikleri de sayılır
+Inter, Parma, Flamengo, Roma, Fiorentina, São Paulo, Corinthians, Athletico Paranaense, Miami United
+## kl-cassano | Antonio Cassano'nun oynadığı bir kulüp | Kiralık gittikleri de sayılır
+Roma, Real Madrid, Milan, Inter, Sampdoria, Bari, Parma
+## kl-toni | Luca Toni'nin oynadığı bir kulüp | Kiralık gittikleri de sayılır
+Bayern Münih, Fiorentina, Juventus, Roma, Hellas Verona, Palermo, Genoa, Brescia, Vicenza, Empoli, Modena, Treviso, !Al-Nasr Dubai|al nasr|al-nasr, Lodigiani, Fiorenzuola
+## kl-dembaba | Demba Ba'nın oynadığı bir kulüp |
+Beşiktaş, Chelsea, Newcastle United, Başakşehir, Hoffenheim, West Ham United, Göztepe, Shanghai Shenhua, Lugano, Mouscron|excelsior mouscron, Rouen|fc rouen
+## kl-okocha | Jay-Jay Okocha'nın oynadığı bir kulüp |
+Fenerbahçe, Bolton Wanderers, PSG, Eintracht Frankfurt, Hull City, Qatar SC, Borussia Neunkirchen|neunkirchen
+## kl-kjaer | Simon Kjær'in oynadığı bir kulüp | Kiralık gittikleri de sayılır
+Fenerbahçe, Milan, Sevilla, Atalanta, Roma, Lille, Wolfsburg, Palermo, Midtjylland
+## kl-cenk | Cenk Tosun'un oynadığı bir kulüp | Kiralık gittikleri de sayılır, 2026'ya kadar
+Beşiktaş, Everton, Fenerbahçe, Gaziantepspor, Crystal Palace, Schalke 04, Kasımpaşa, Eintracht Frankfurt, Fatih Karagümrük
+## kl-talisca | Anderson Talisca'nın oynadığı bir kulüp | Kiralık gittikleri de sayılır, 2026'ya kadar
+Beşiktaş, Fenerbahçe, Al-Nassr, Benfica, Guangzhou Evergrande, Bahia, Al Jazira|al-jazira|aljazira
+## kl-crouch | Peter Crouch'un oynadığı bir kulüp | Kiralık gittikleri de sayılır
+Liverpool, Tottenham, Stoke City, Portsmouth, Aston Villa, Southampton, Queens Park Rangers, Burnley, Norwich City, Dulwich Hamlet|dulwich, Hässleholm|ifk hassleholm
+## kl-veron | Juan Sebastián Verón'un oynadığı bir kulüp | Kiralık gittikleri de sayılır
+Manchester United, Lazio, Chelsea, Inter, Estudiantes, Parma, Sampdoria, Boca Juniors
+## kl-aboubakar | Vincent Aboubakar'ın oynadığı bir kulüp | Kiralık gittikleri de sayılır, 2026'ya kadar
+Beşiktaş, Porto, Al-Nassr, Hatayspor, Lorient, Bodrum FK, Neftçi Bakü|neftci|neftchi baku, Valenciennes, Coton Sport
+## kl-gomis | Bafétimbi Gomis'in oynadığı bir kulüp | Kiralık gittikleri de sayılır
+Galatasaray, Lyon, Al Hilal, Marsilya, Swansea City, Saint-Étienne, Troyes, Kawasaki Frontale|kawasaki
