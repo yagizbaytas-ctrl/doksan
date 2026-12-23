@@ -125,3 +125,7 @@ form .dug{width:auto;padding:0 22px;min-height:58px}
 @media (max-height:600px){h1{font-size:clamp(64px,23vw,84px)}#sEnter .kur{font-size:17px;margin-top:8px}#sEnter .kd{font-size:21px}#sEnter .ust{margin-bottom:0}}
 /* kısa ekranda, odada: çıkış sağ üstte durur, yazıları aşağı itmez */
 @media (max-height:700px){#gUst{position:absolute;z-index:1;top:calc(14px + env(safe-area-inset-top));right:20px;margin:0}#gUst .cik{background:rgba(20,14,18,.78)}#sG[data-sv="4"]:has(#gUst:not([hidden])){--sv:22vw}}
+/* ---------- golden önce adı: zorlaştıkça büyür ---------- */
+#tip{position:fixed;inset:0;z-index:3;pointer-events:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:#FFF7E6;background:rgba(20,14,18,.5);text-align:center;padding:0 16px 12vh}
+#tip b{font:900 min(19vw,96px)/.86 var(--B);animation:buyu .3s cubic-bezier(.2,1.5,.4,1)}#tip[data-sv="2"] b{font-size:min(23vw,112px)}#tip[data-sv="3"] b{font-size:min(28vw,136px)}#tip[data-sv="4"] b{font-size:min(29vw,140px);color:var(--dug);animation-duration:.45s}
+#tip small{font-size:20px;font-weight:700}

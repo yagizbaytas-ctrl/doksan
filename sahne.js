@@ -463,12 +463,15 @@ const okut=()=>{
  const rk=a=>`rgba(${s.go.map(Math.round)},${a.toFixed(2)})`,b=A.at(-1);per.style.background=`linear-gradient(${A.map((a,i)=>rk(a)+' '+(i+.5)*BANT+'px').join()},${rk(b)} ${ny*BANT}px,${rk(b*.45)} ${ny*BANT+48}px,${rk(0)} ${ny*BANT+120}px)`};
 const flas=(o=.9)=>{if(!AZ)$('fla').animate([{opacity:o},{opacity:0}],{duration:260,easing:'ease-out'})};
 let uyku=false;const don=n=>{if(!uyku){g.setTransform(DP,0,0,DP,0,0);P.f(P.k,AZ?.9:Math.max(0,(n-P.t)/1000),P.x);if(olcum){olcum=false;okut()}}requestAnimationFrame(don)};
-/* golü üç planda anlatır: vuruş, kale, sevinç. Dokununca geçilir. */
+/* 0. plan: boş stat, üstünde golün adı (#tip) */
+const ilan=(k,t)=>ayna(()=>{zemin(k,1.04+t*.05,W*.5,H*.6);hava(k,t)}),ILAN=[800,800,850,950,1150];
+/* golü üç planda anlatır: vuruş, kale, sevinç. Dokununca geçilir. ad verilirse önce o yazar (alt: altındaki küçük satır). */
 const vurusA=(k,t)=>ayna(()=>vurus(k,t)),kaleA=(k,t)=>ayna(()=>kale(k,t));
 let kes=()=>{};
-const golAni=(k,f)=>{kes();zarla();uyku=false;const Y=YER[k],n=Y.n,z=Y.sv;let b=[],bitti=0;const kapa=()=>{bitti=1;b.forEach(clearTimeout);$('gecs').hidden=true;$('yer').classList.remove('ac')};kes=()=>{if(!bitti)kapa()};const son=()=>{if(bitti)return;kapa();plan(sevinc,k);flas(.7);f()};if(AZ)return son();
- $('yer').innerHTML=esc(Y.ad)+`<small>${esc(Y.alt)}</small>`;$('yer').classList.add('ac');$('gecs').hidden=false;$('gecs').onclick=son;plan(vurusA,k);flas();ug(VS[k]+.4,[.03,.04,.04,.03,.05][z]);const T=VS[k]*.8*1000;
+const golAni=(k,f,ad,alt='')=>{kes();zarla();uyku=false;const Y=YER[k],n=Y.n,z=Y.sv;let b=[],bitti=0;const kapa=()=>{bitti=1;b.forEach(clearTimeout);$('gecs').hidden=true;$('yer').classList.remove('ac');$('tip').hidden=true};kes=()=>{if(!bitti)kapa()};const son=()=>{if(bitti)return;kapa();plan(sevinc,k);flas(.7);f()};if(AZ)return son();
+ $('gecs').hidden=false;$('gecs').onclick=son;const vur=()=>{$('tip').hidden=true;$('yer').innerHTML=esc(Y.ad)+`<small>${esc(Y.alt)}</small>`;$('yer').classList.add('ac');plan(vurusA,k);flas();ug(VS[k]+.4,[.03,.04,.04,.03,.05][z]);const T=VS[k]*.8*1000;
  b.push(setTimeout(()=>{ton(140,0,.16,.32,'sine',48);ug(.12,.09);titre(20)},T),setTimeout(()=>{plan(kaleA,k);flas(.35)},VS[k]*1000),setTimeout(()=>{ug([1.6,2,2,2.2,3][z],[.12,.16,.16,.15,.24][z]);if(n===3)ton(320,0,.22,.12,'sawtooth',60);titre(z===4?[50,40,110]:40)},(VS[k]+GV[n])*1000),setTimeout(son,(VS[k]+KS[k])*1000))};
+ if(!ad)return vur();$('tip').dataset.sv=z;$('tip').innerHTML=`<b>${esc(ad)}</b>`+(alt?`<small>${esc(alt)}</small>`:'');$('tip').hidden=false;plan(ilan,k);b.push(setTimeout(vur,ILAN[z]))};
 
 const baska=(c,w,ol,kay,f)=>{const e=[g,W,H,DP,S,{...kat}],v0=V;V=V0;for(const q in kat)delete kat[q];g=c.getContext('2d');W=w;H=W*1.55;S=W/390;DP=ol;g.setTransform(DP,0,0,DP,0,kay(H*DP));f();[g,W,H,DP,S]=e;for(const q in kat)delete kat[q];Object.assign(kat,e[5]);V=v0};
 const rv=k=>YER[k].vur==='rov',an0=k=>VS[k]*(rv(k)?.78:['vole','kafa'].includes(tur(k))?.8:.815);
