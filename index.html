@@ -352,8 +352,8 @@ $('mute').onclick=()=>{muted=!muted;LS.set('doksan-mute',muted);sesYaz()};
 document.querySelectorAll('.ses:not(.sol)').forEach(b=>b.onclick=()=>$('mute').click());sesYaz();
 let wakeLock=null,wantWake=false;
 async function wake(on){wantWake=on;try{if(on&&!wakeLock&&navigator.wakeLock){wakeLock=await navigator.wakeLock.request('screen');wakeLock.addEventListener('release',()=>wakeLock=null)}if(!on&&wakeLock){await wakeLock.release();wakeLock=null}}catch(e){}}
-// cevabın ne kadar bilindiği: oyunculardan ölçülmedi, bizim tahminimiz; o yüzden sayı verilmez
-const nadir=k=>({t:'Çok bilinen cevap.',o:'Bilinen cevap.',s:'Kolay akla gelmeyen cevap.',p:'Az bilinen cevap.',d:'Çok az bilinen cevap.'})[k];
+// kaç kişiden birinin aklına gelir (oyunculardan ölçülmedi, bankadaki bilinirlik tahmininden)
+const nadir=n=>(n=Math.round(n))<=2?'Bunu herkes yazar.':`Yaklaşık her ${n.toLocaleString('tr')} kişiden biri yazar.`;
 function toast(t){const e=$('toast');e.textContent=t;e.style.opacity=1;clearTimeout(toast.h);toast.h=setTimeout(()=>e.style.opacity=0,2600)}
 let sonEkran='';
 const KREM=['sB','sA'];
@@ -640,7 +640,7 @@ function tabloBekle(ms){clearTimeout(tabloT);tabloT=ms?setTimeout(()=>{tabloT=0;
 function golHal(h){$('sG').dataset.sv=h;$('gOrn').innerHTML=''}
 function puanYaz(r,i,kim){
   golHal(sevNo(r.tier.k));  $('gSev').textContent=r.tier.name;$('gAd').textContent=canon(BY[V.pid].a[i]);const s=!kim&&myLocal?.s;$('gPuan').textContent='+'+r.pts*(s?2:1);
-  $('gNot').textContent=kim?`Bu golü ${kim} attı.`:(s?`${r.pts} puan, çift sayıldı. `:'')+nadir(r.tier.k);
+  $('gNot').textContent=kim?`Bu golü ${kim} attı.`:(s?`${r.pts} puan, çift sayıldı. `:'')+nadir(r.n);
   const Y=Sahne.YER[gol.k];$('gYer').textContent=Y.ad;$('gYazi').textContent=Y.an+(gol.yeni?' Albümüne eklendi.':'');
 }
 function puanSay(n){if(Sahne.AZ)return;const t0=performance.now();let sn=-1;$('gPuan').textContent='+0';(function f(){if(!$('sG').classList.contains('ac'))return void($('gPuan').textContent='+'+n);
