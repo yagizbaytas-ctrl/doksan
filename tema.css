@@ -94,7 +94,7 @@ form .dug{width:auto;padding:0 22px;min-height:58px}
 .an i{display:block;aspect-ratio:1/1.4;background:rgba(36,23,8,.14)}.an i.oyn{background:#241708}
 .alg i{display:block;width:100%;aspect-ratio:1/1.15;background:rgba(36,23,8,.12);margin-bottom:5px}
 .alg i+*{margin:0}
-#sQ .ust,#sR .ust{gap:14px}#sQ .nok{flex:1}#sQ .nok i{flex:1;max-width:24px;width:auto}.cik{min-width:0;white-space:nowrap}#rNo{margin-right:auto}
+#sQ .ust,#sR .ust{gap:14px}#sQ .nok{flex:1}#sQ .nok i{flex:1;max-width:24px;width:auto}.cik{min-width:0;white-space:nowrap;background:rgba(20,14,18,.62);color:#fff;padding:0 14px;border-radius:6px}#rNo{margin-right:auto}
 #wrong{overflow-wrap:anywhere}
 .cagri #btnJoin{background:var(--dug);color:#241708}.cagri #btnCreate{background:rgba(36,23,8,.1);box-shadow:none}
 @media (max-height:700px){.sg button{min-height:42px}.sg{gap:5px 12px;margin-bottom:9px}.kodu{font-size:76px}.tumu div{max-height:22vh}.pan{padding-top:12px}.tb li{padding:5px 0}}

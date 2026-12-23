@@ -78,7 +78,7 @@
 
 <!-- GOL -->
 <div id="yer" aria-live="polite"></div><button id="gecs" aria-label="Golü geç" hidden></button>
-<section class="ek" id="sG" style="padding-left:0;padding-right:0;padding-bottom:0"><div style="padding:0 20px"><p id="gSev"></p><p id="gAd"></p><div class="pu"><b id="gPuan"></b><span id="gNot"></span></div></div><div class="bos"></div>
+<section class="ek" id="sG" style="padding-left:0;padding-right:0;padding-bottom:0"><div style="padding:0 20px"><div class="ust" id="gUst" hidden><button class="ses sol cik" type="button">Çık</button></div><p id="gSev"></p><p id="gAd"></p><div class="pu"><b id="gPuan"></b><span id="gNot"></span></div></div><div class="bos"></div>
   <div class="kart"><h3 id="gYer"></h3><p id="gYazi"></p><ol class="lis" id="gOrn"></ol><div id="gRakip"></div><div class="oyk" id="gKisi"></div><details class="tumu" id="gTum"><summary>Bütün cevaplar</summary><div></div></details><button class="dug" id="btnNext"></button></div>
 </section>
 
@@ -637,7 +637,7 @@ function golDur(){Sahne.kes();oynuyor=false;gol=null;clearTimeout(tabloT);tabloT
 // arkadaş maçında puan ekranı biraz durur, sonra sıralama açılır
 function tabloBekle(ms){clearTimeout(tabloT);tabloT=ms?setTimeout(()=>{tabloT=0;render()},ms):0}
 // gol ekranının hâli: 0–4 seviye (zorlarda seviye adı büyür), 'yok' gol yok, '' albümden izleme
-function golHal(h){$('sG').dataset.sv=h;$('gOrn').innerHTML=''}
+function golHal(h){$('gUst').hidden=V?.mode!=='room';$('sG').dataset.sv=h;$('gOrn').innerHTML=''}
 function puanYaz(r,i,kim){
   golHal(sevNo(r.tier.k));  $('gSev').textContent=r.tier.name;$('gAd').textContent=canon(BY[V.pid].a[i]);const s=!kim&&myLocal?.s;$('gPuan').textContent='+'+r.pts*(s?2:1);
   $('gNot').textContent=kim?`Bu golü ${kim} attı.`:(s?`${r.pts} puan, çift sayıldı. `:'')+nadir(r.n);
