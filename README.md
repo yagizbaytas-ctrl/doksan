@@ -15,6 +15,8 @@ Soru bankası (1025 soru) `index.html` içinde. Soru üretme araçları `tools/`
 
 Bir şey değiştirdikten sonra: `node tools/bank/test/test.mjs` (araçlar), `node tools/bank/test/eslesme.mjs` (yazım toleransı), `node tools/bank/test/gunluk.mjs` (günlük sorular tekrarlanmasın), `node tools/bank/test/ozellik.mjs` (seri ve meydan okuma bağlantısı) ve `node tools/bank/test/puan.mjs` (her soruda en az 5 cevap, 5 kademenin hepsi ve 100 puanlık cevap var).
 
+Üretilen soruların cümleleri resmî kalıyor; bankaya soru ekledikten sonra `node tools/bakim/dil.mjs` onları konuşma diline çevirir (yalnızca soru metni ve not değişir).
+
 ## Turnuva sorularının kaynakları
 
 Dünya Kupası ve Avrupa Şampiyonası soruları (`sorular/turnuva.txt`, `sorular/turnuva-veri.txt`) `tools/turnuva/` ile üretildi:

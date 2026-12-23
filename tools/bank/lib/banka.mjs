@@ -12,4 +12,4 @@ export function bankaYaz(html, bank) {
   return html.replace(RE, (_, a, __, c) => a + json + c);
 }
 // "Galatasaray'da forma giymiş bir Brezilyalı" ile "... Brezilyalı futbolcu" aynı soru sayılır
-export const soruAnahtari = q => normT(q).replace(/\b(futbolcu|bir|forma|formasini|giymis|giydigi)\b/g, '').replace(/\s+/g, ' ').trim();
+export const soruAnahtari = q => normT(q).replace(/\b(futbolcu|bir|forma|formasini|giymis|giydigi|oynamis|oynadigi)\b/g, '').replace(/\s+/g, ' ').trim();
