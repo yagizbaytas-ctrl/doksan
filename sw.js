@@ -1,6 +1,6 @@
 // Röveşata service worker: oyun dosyalarını önbelleğe alır.
 // Sayfa önce ağdan istenir (güncelleme hemen gelsin), ağ yoksa önbellekteki sürüm açılır.
-const ONBELLEK = 'rovesata-v25';
+const ONBELLEK = 'rovesata-v26';
 const DOSYALAR = ['./', './index.html', './tema.css', './sahne.js', './yazi/sofia-latin.woff2', './yazi/sofia-ek.woff2', './yazi/sofia-dar-latin.woff2', './yazi/sofia-dar-ek.woff2', './manifest.webmanifest', './simge/simge-192.png', './simge/simge-512.png', './simge/apple-touch-icon.png'];
 
 self.addEventListener('install', e => {
