@@ -1,0 +1,143 @@
+# "Oynadığı kulüp" sorularının ikinci bölümü. Kulüpler Wikidata (P54) ile karşılaştırıldı, 2026'daki transferler haberlerden doğrulandı.
+# Sözleşmesi olup hiç maça çıkmadığı kulüpler, B takımları ve altyapı yazılmadı. Biçim: tools/bank/sirali.mjs
+
+## kl-ribery | Franck Ribéry'nin oynadığı bir kulüp
+Bayern Münih, Galatasaray, Marsilya, Fiorentina, Salernitana, Metz, Brest|Stade Brestois, Boulogne|us boulogne, Alès|ales|Olympique Alès
+## kl-giroud | Olivier Giroud'nun oynadığı bir kulüp | 2026'ya kadar
+Arsenal, Milan, Chelsea, Lille, Montpellier, Los Angeles FC|LAFC|la fc, Tours, Grenoble, Istres
+## kl-vardy | Jamie Vardy'nin oynadığı bir kulüp | 2026'ya kadar
+Leicester City, Cremonese, Burnley, Fleetwood Town|fleetwood, Halifax Town|halifax|FC Halifax, Stocksbridge Park Steels|stocksbridge
+## kl-sturridge | Daniel Sturridge'in oynadığı bir kulüp
+Liverpool, Chelsea, Trabzonspor, Manchester City, West Bromwich Albion, Bolton Wanderers, Perth Glory|perth
+## kl-sterling | Raheem Sterling'in oynadığı bir kulüp | 2026'ya kadar
+Manchester City, Liverpool, Chelsea, Arsenal, Feyenoord
+## kl-milner | James Milner'ın oynadığı bir kulüp | 2026'ya kadar
+Liverpool, Manchester City, Aston Villa, Newcastle United, Leeds United, Brighton|Brighton & Hove Albion|brayton, Swindon Town
+## kl-berbatov | Dimitar Berbatov'un oynadığı bir kulüp
+Manchester United, Tottenham, Bayer Leverkusen, Monaco, Fulham, CSKA Sofya|cska sofia, PAOK, Kerala Blasters|kerala, Pirin Blagoevgrad|pirin
+## kl-chicharito | Javier "Chicharito" Hernández'in oynadığı bir kulüp | 2026'ya kadar
+Manchester United, Real Madrid, Bayer Leverkusen, West Ham United, Sevilla, LA Galaxy, Guadalajara|Chivas|cd guadalajara
+## kl-memphis | Memphis Depay'ın oynadığı bir kulüp | 2026'ya kadar
+Barcelona, Manchester United, Lyon, Atlético Madrid, PSV, Corinthians
+## kl-gomez | Mario Gómez'in oynadığı bir kulüp
+Bayern Münih, Beşiktaş, Stuttgart, Fiorentina, Wolfsburg
+## oc-klose | Miroslav Klose'nin oynadığı ya da çalıştırdığı bir kulüp | Futbolcu ya da hoca olarak, 2026'ya kadar
+Bayern Münih, Lazio, Werder Bremen, Kaiserslautern, Nürnberg|1 fc nürnberg|nurnberg, Homburg|fc homburg, Altach|scr altach|rheindorf altach
+## kl-ballack | Michael Ballack'ın oynadığı bir kulüp
+Chelsea, Bayern Münih, Bayer Leverkusen, Kaiserslautern, Chemnitz|chemnitzer|chemnitzer fc
+## kl-pizarro | Claudio Pizarro'nun oynadığı bir kulüp
+Bayern Münih, Werder Bremen, Chelsea, Köln, Alianza Lima|alianza, Deportivo Pesquero|Deportivo Wanka|pesquero|wanka
+## kl-nasri | Samir Nasri'nin oynadığı bir kulüp
+Arsenal, Manchester City, Marsilya, Antalyaspor, Sevilla, West Ham United, Anderlecht
+## kl-payet | Dimitri Payet'nin oynadığı bir kulüp | 2026'ya kadar
+Marsilya, West Ham United, Lille, Saint-Étienne, Nantes, Vasco da Gama, Excelsior|as excelsior
+## kl-evra | Patrice Evra'nın oynadığı bir kulüp
+Manchester United, Juventus, Monaco, Marsilya, West Ham United, Nice, Monza, Marsala
+## oc-makelele | Claude Makélélé'nin oynadığı ya da çalıştırdığı bir kulüp | Futbolcu ya da hoca olarak
+Real Madrid, Chelsea, PSG, Marsilya, Celta Vigo, Nantes, Bastia|sc bastia, Eupen|kas eupen, Asteras Tripolis|asteras
+## kl-trezeguet | David Trezeguet'nin oynadığı bir kulüp
+Juventus, Monaco, River Plate, Hércules|hercules, Newell's Old Boys, Platense, Baniyas|bani yas, Pune City|fc pune city|pune
+## kl-weah | George Weah'nın oynadığı bir kulüp
+Milan, PSG, Monaco, Chelsea, Manchester City, Marsilya, Al Jazira, Tonnerre Yaoundé|tonnerre|tonnerre yaounde, Invincible Eleven, Mighty Barrolle
+## kl-immobile | Ciro Immobile'nin oynadığı bir kulüp | 2026'ya kadar
+Lazio, Beşiktaş, Borussia Dortmund, Juventus, Sevilla, Torino, Bologna, Genoa, Paris FC, Pescara, Siena, Grosseto
+## kl-bonucci | Leonardo Bonucci'nin oynadığı bir kulüp
+Juventus, Milan, Fenerbahçe, Inter, Union Berlin|1 fc union berlin, Bari, Pisa, Treviso
+## kl-zaniolo | Nicolò Zaniolo'nun oynadığı bir kulüp | 2026'ya kadar
+Galatasaray, Roma, Aston Villa, Atalanta, Fiorentina, Udinese, Virtus Entella|entella
+## kl-reina | Pepe Reina'nın oynadığı bir kulüp
+Liverpool, Napoli, Milan, Barcelona, Bayern Münih, Lazio, Villarreal, Aston Villa, Como
+## kl-mata | Juan Mata'nın oynadığı bir kulüp | 2026'ya kadar
+Manchester United, Chelsea, Valencia, Galatasaray, Vissel Kobe|kobe, Western Sydney Wanderers|western sydney, Melbourne Victory
+## kl-isco | Isco'nun oynadığı bir kulüp | 2026'ya kadar
+Real Madrid, Real Betis|Betis, Málaga, Sevilla, Valencia
+## kl-soldado | Roberto Soldado'nun oynadığı bir kulüp
+Fenerbahçe, Valencia, Tottenham, Real Madrid, Villarreal, Getafe, Granada, Levante, Osasuna
+## kl-negredo | Álvaro Negredo'nun oynadığı bir kulüp
+Beşiktaş, Manchester City, Sevilla, Valencia, Middlesbrough, Almería|almeria, Cádiz|cadiz, Real Valladolid|Valladolid, Al-Nasr Dubai, Rayo Vallecano
+## kl-morientes | Fernando Morientes'in oynadığı bir kulüp
+Real Madrid, Liverpool, Monaco, Valencia, Marsilya, Real Zaragoza, Albacete
+## kl-deco | Deco'nun oynadığı bir kulüp
+Barcelona, Porto, Chelsea, Fluminense, Corinthians, Salgueiros, Alverca, CSA|Centro Sportivo Alagoano
+## kl-cancelo | João Cancelo'nun oynadığı bir kulüp | 2026'ya kadar
+Manchester City, Barcelona, Juventus, Bayern Münih, Inter, Al Hilal, Valencia, Benfica
+## kl-felix | João Félix'in oynadığı bir kulüp | 2026'ya kadar
+Atlético Madrid, Barcelona, Chelsea, Benfica, Al-Nassr, Milan
+## kl-bruno | Bruno Fernandes'in oynadığı bir kulüp | 2026'ya kadar
+Manchester United, Sporting, Sampdoria, Udinese, Novara
+## kl-pato | Alexandre Pato'nun oynadığı bir kulüp
+Milan, Chelsea, Villarreal, Corinthians, São Paulo, Internacional, Orlando City, Tianjin Quanjian
+## kl-diego | Diego Ribas'ın oynadığı bir kulüp
+Fenerbahçe, Werder Bremen, Juventus, Atlético Madrid, Wolfsburg, Porto, Flamengo, Santos
+## kl-dluiz | David Luiz'in oynadığı bir kulüp | 2026'ya kadar
+Chelsea, PSG, Arsenal, Benfica, Flamengo, Fortaleza, Pafos, Vitória|Vitoria Bahia|ec vitoria
+## kl-romario | Romário'nun oynadığı bir kulüp
+Barcelona, PSV, Flamengo, Vasco da Gama, Valencia, Fluminense, Miami FC, Adelaide United|adelaide, Al Sadd|sadd, America RJ|América|america
+## kl-jardel | Mário Jardel'in oynadığı bir kulüp
+Galatasaray, Porto, Sporting, Bolton Wanderers, Grêmio, Vasco da Gama, Newell's Old Boys, Ancona, Goiás|goias, Anorthosis|anorthosis famagusta, Beira-Mar|beira mar, Newcastle Jets, Criciúma|criciuma, Cherno More|cherno more varna, Ferroviário|ferroviario
+## kl-cavani | Edinson Cavani'nin oynadığı bir kulüp | 2026'ya kadar
+PSG, Manchester United, Napoli, Boca Juniors, Valencia, Palermo, Danubio
+## kl-cuadrado | Juan Cuadrado'nun oynadığı bir kulüp | 2026'ya kadar
+Juventus, Chelsea, Inter, Fiorentina, Atalanta, Udinese, Lecce, Pisa, Millonarios, Independiente Medellín|medellin|independiente medellin
+## kl-matic | Nemanja Matić'in oynadığı bir kulüp | 2026'ya kadar
+Chelsea, Manchester United, Benfica, Roma, Lyon, Rennes|ren|stade rennais, Sassuolo, Vitesse, Košice|kosice|mfk kosice, Kolubara
+## kl-mandzukic | Mario Mandžukić'in oynadığı bir kulüp
+Juventus, Bayern Münih, Atlético Madrid, Milan, Wolfsburg, Dinamo Zagreb, Al-Duhail, NK Zagreb, Marsonia
+## kl-rakitic | Ivan Rakitić'in oynadığı bir kulüp
+Barcelona, Sevilla, Schalke 04, Basel, Hajduk Split, Al-Shabab|al shabab|el şebab
+## kl-tadic | Dušan Tadić'in oynadığı bir kulüp | 2026'ya kadar
+Fenerbahçe, Ajax, Southampton, Twente, Groningen, NEC Nijmegen|NEC|nijmegen, Al-Wahda|al wahda|el vahda, Vojvodina
+## kl-eriksen | Christian Eriksen'in oynadığı bir kulüp | 2026'ya kadar
+Tottenham, Manchester United, Inter, Ajax, Brentford, Wolfsburg
+## kl-ljungberg | Freddie Ljungberg'in oynadığı bir kulüp
+Arsenal, West Ham United, Celtic, Seattle Sounders|seattle, Chicago Fire|chicago, Halmstad|halmstads, Shimizu S-Pulse|shimizu, Mumbai City
+## kl-vandervaart | Rafael van der Vaart'ın oynadığı bir kulüp
+Real Madrid, Tottenham, Ajax, Hamburg, Real Betis|Betis, Midtjylland, Esbjerg
+## kl-huntelaar | Klaas-Jan Huntelaar'ın oynadığı bir kulüp
+Schalke 04, Ajax, Real Madrid, Milan, PSV, Heerenveen, De Graafschap|graafschap, AGOVV Apeldoorn|agovv|apeldoorn
+## oc-kuyt | Dirk Kuyt'ın oynadığı ya da çalıştırdığı bir kulüp | Futbolcu ya da hoca olarak, 2026'ya kadar
+Fenerbahçe, Liverpool, Feyenoord, Utrecht, OH Leuven|leuven|oud heverlee leuven, ADO Den Haag|den haag|ado, Beerschot, Dordrecht|fc dordrecht, Quick Boys
+## kl-wijnaldum | Georginio Wijnaldum'un oynadığı bir kulüp | 2026'ya kadar
+Liverpool, PSG, Roma, Newcastle United, PSV, Feyenoord, Al-Ittifaq, Al-Ittihad
+## kl-babel | Ryan Babel'in oynadığı bir kulüp
+Beşiktaş, Galatasaray, Liverpool, Ajax, Kasımpaşa, Fulham, Hoffenheim, Eyüpspor, Deportivo La Coruña, Al Ain|al-ain|el ayn
+## kl-yaya | Yaya Touré'nin oynadığı bir kulüp
+Manchester City, Barcelona, Monaco, Olympiakos, Metalurh Donetsk, Beveren, ASEC Mimosas|asec, Qingdao Huanghai|qingdao
+## kl-essien | Michael Essien'in oynadığı bir kulüp
+Chelsea, Real Madrid, Milan, Lyon, Bastia|sc bastia, Panathinaikos, Persib Bandung|persib, Sabail|sebail
+## kl-ziyech | Hakim Ziyech'in oynadığı bir kulüp | 2026'ya kadar
+Chelsea, Galatasaray, Ajax, Twente, Heerenveen, Wydad Casablanca|wydad|vidad, Botafogo, Al-Duhail
+## kl-mahrez | Riyad Mahrez'in oynadığı bir kulüp | 2026'ya kadar
+Manchester City, Leicester City, !Al-Ahli|al ahli|el ehli|al ahli cidde, Le Havre|havre, Al-Shamal, Quimper
+## kl-hamit | Hamit Altıntop'un oynadığı bir kulüp
+Galatasaray, Bayern Münih, Real Madrid, Schalke 04, Darmstadt|darmstadt 98, Wattenscheid|wattenscheid 09
+## kl-cengiz | Cengiz Ünder'in oynadığı bir kulüp | 2026'ya kadar
+Fenerbahçe, Roma, Beşiktaş, Marsilya, Başakşehir, Leicester City, Los Angeles FC|LAFC|la fc, Altınordu, Çorum FK|çorum|çorumspor|arca çorum
+## kl-caner | Caner Erkin'in oynadığı bir kulüp | Kadrosuna girip maça çıkmadığı kulüp de sayılır
+Fenerbahçe, Galatasaray, Beşiktaş, Inter, CSKA Moskova, Manisaspor, Eyüpspor, Fatih Karagümrük
+## kl-kazim | Colin Kazım-Richards'ın oynadığı bir kulüp
+Fenerbahçe, Galatasaray, Bursaspor, Feyenoord, Celtic, Olympiakos, Corinthians, Derby County, Blackburn Rovers|blackburn, Toulouse, Fatih Karagümrük, Brighton|Brighton & Hove Albion|brayton, Sheffield United, Pachuca, Coritiba, Veracruz, Lobos BUAP|lobos, Bury
+## kl-abraham | Tammy Abraham'ın oynadığı bir kulüp | 2026'ya kadar
+Chelsea, Beşiktaş, Roma, Milan, Aston Villa, Swansea City, Bristol City|bristol
+## kl-szczesny | Wojciech Szczęsny'nin oynadığı bir kulüp | 2026'ya kadar
+Barcelona, Juventus, Arsenal, Roma, Brentford
+## kl-shaqiri | Xherdan Shaqiri'nin oynadığı bir kulüp | 2026'ya kadar
+Liverpool, Bayern Münih, Inter, Stoke City, Basel, Lyon, Chicago Fire|chicago
+## kl-kvara | Khvicha Kvaratskhelia'nın oynadığı bir kulüp | 2026'ya kadar
+PSG, Napoli, Rubin Kazan|rubin, Dinamo Batum|dinamo batumi|batumi|batum, Lokomotiv Moskova|lokomotiv|lokomotif moskova, Dinamo Tiflis|dinamo tbilisi, Rustavi
+## kl-hojlund | Rasmus Højlund'un oynadığı bir kulüp | 2026'ya kadar
+Manchester United, Napoli, Atalanta, Kopenhag|fc kopenhag|copenhagen|fc copenhagen, Sturm Graz
+## kl-gyokeres | Viktor Gyökeres'in oynadığı bir kulüp | 2026'ya kadar
+Arsenal, Sporting, Coventry City, Brighton|Brighton & Hove Albion|brayton, Swansea City, St. Pauli|sankt pauli|fc st pauli, Brommapojkarna|bromma
+## kl-isak | Alexander Isak'ın oynadığı bir kulüp | 2026'ya kadar
+Newcastle United, Liverpool, Real Sociedad, Borussia Dortmund, AIK|aik solna, Willem II
+## kl-odegaard | Martin Ødegaard'ın oynadığı bir kulüp | 2026'ya kadar
+Arsenal, Real Madrid, Real Sociedad, Heerenveen, Vitesse, Strømsgodset|stromsgodset
+## kl-sorloth | Alexander Sørloth'un oynadığı bir kulüp | 2026'ya kadar
+Trabzonspor, Atlético Madrid, Villarreal, Real Sociedad, RB Leipzig|leipzig, Crystal Palace, Gent, Midtjylland, Groningen, Bodø/Glimt|bodo glimt|bodo, Rosenborg
+## kl-dcosta | Diego Costa'nın oynadığı bir kulüp
+Atlético Madrid, Chelsea, Wolverhampton, Rayo Vallecano, Celta Vigo, Braga, Real Valladolid|Valladolid, Atlético Mineiro, Botafogo, Grêmio, Albacete, Penafiel
+## kl-ilkay | İlkay Gündoğan'ın oynadığı bir kulüp | 2026'ya kadar
+Manchester City, Galatasaray, Barcelona, Borussia Dortmund, Nürnberg|1 fc nürnberg|nurnberg
+## kl-torreira | Lucas Torreira'nın oynadığı bir kulüp | 2026'ya kadar
+Galatasaray, Arsenal, Atlético Madrid, Fiorentina, Sampdoria, Pescara

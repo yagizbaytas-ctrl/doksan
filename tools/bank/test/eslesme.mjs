@@ -29,6 +29,10 @@ const DENEME = {
   'oc-schuster': { 'şahtar': 'Shakhtar Donetsk', 'fortuna köln': 'Fortuna Köln', 'köln': 'Köln' },
   'oc-klinsmann': { 'stuttgart': 'Stuttgart', 'stuttgarter kickers': 'Stuttgarter Kickers' },
   'oc-mascherano': { 'inter miami': 'Inter Miami', 'inter': null, 'river': 'River Plate' },
+  'kl-mahrez': { 'el ehli': 'Al-Ahli', 'al ahli': 'Al-Ahli', 'lester': 'Leicester City' },
+  'kl-cengiz': { 'lafc': 'Los Angeles FC', 'çorum': 'Çorum FK', 'marsilya': 'Marsilya' },
+  'kl-kvara': { 'lokomotiv': 'Lokomotiv Moskova', 'dinamo batumi': 'Dinamo Batum' },
+  'kl-tadic': { 'nec': 'NEC Nijmegen', 'al vahda': 'Al-Wahda' },
   'kl-mane': { 'el nasr': 'Al-Nassr' },
   'kl-kante': { 'al ittihad': 'Al-Ittihad', 'lester': 'Leicester City', 'inter': null },
   // başka birinin / başka kulübün tam adı bu sorudaki benzerine sayılmasın
