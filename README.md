@@ -9,7 +9,7 @@ Futbol bilgi oyunu. Soruya bir isim yaz; ne kadar az kişinin aklına gelirse go
 
 Her doğru cevapta o seviyeye uyan bir efsane gol oynar (`sahne.js`, 100 gol). Goller rastgele çekilir, soru ya da cevap bir takımla ilgiliyse o takımın golü öne geçer. Görünüm `tema.css`, yazı tipleri `yazi/` içinde (Sofia Sans ve Sofia Sans Extra Condensed, SIL Open Font License). Yeni gol eklerken `TKG` tablosuna takımını da yaz.
 
-Soru bankası (1162 soru) `index.html` içinde. Soru üretme araçları `tools/`, elle yazılmış ve üretilmiş sorular `sorular/` klasöründe.
+Soru bankası (1294 soru) `index.html` içinde. Soru üretme araçları `tools/`, elle yazılmış ve üretilmiş sorular `sorular/` klasöründe.
 
 İlk maçtan önceki deneme sorusu (`ilkDakika`), seriyi koruyan yedek oyuncu (`yedek`) ve meydan okuma (`meydan`) `index.html` içindeki `OZELLIK` satırında tek tek kapatılabilir.
 

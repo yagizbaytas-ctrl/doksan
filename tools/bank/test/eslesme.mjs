@@ -41,6 +41,13 @@ const DENEME = {
   'kr-zlatan': { 'paris fc': null, 'juventus stadium': null, 'psg': 'PSG' },
   'dk-penkac': { 'frank de boer': null, 'ronald de boer': 'Ronald de Boer' },
   'trcoach': { 'papara park': null },
+  // hocalar, bonservissizler, kiralıklar
+  'hc-nap': { 'sari': 'Maurizio Sarri', 'konte': 'Antonio Conte', 'mourinho': null },
+  'hc-new': { 'hau': 'Eddie Howe', 'şirer': 'Alan Shearer', 'kigan': 'Kevin Keegan' },
+  'hc-isp': { 'luis suarez': 'Luis Suárez', 'luis enrike': 'Luis Enrique', 'guardiola': null },
+  'hf-ferguson': { 'giks': 'Ryan Giggs', 'solksjer': 'Ole Gunnar Solskjær', 'fernando torres': null },
+  'bd-psg': { 'mesi': 'Lionel Messi', 'neymar': null },
+  'kg-27': { 'gerd müller': 'Gerd Müller', 'thomas müller': 'Thomas Müller', 'kimmich': null },
   'finalstad': { 'johan cruyff stadyumu': 'Johan Cruyff Arena' },
 };
 let n = 0; const hata = [];
